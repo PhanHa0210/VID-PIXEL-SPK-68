@@ -1,0 +1,24 @@
+---
+name: rhythmic-sfx-pixel-art
+description: Phân tích BGM thật, tạo thư viện và phối SFX theo nhịp cho video khoa học pixel art 8-bit/16-bit của dự án. Dùng khi cần beat sync, cụm hiệu ứng, cao độ theo tông nhạc, nhiều bản phối để duyệt hoặc lưu lại bản phối đã duyệt. Chỉ phối BGM và SFX.
+---
+
+# Rhythmic Sound Design & Beat Synchronization
+
+Chạy cục bộ bằng Python, NumPy, SciPy, FFmpeg, Node, Chipgen và sfx-tool. Giữ chung bảng sự kiện với skill Camera & Shot Direction. Âm thanh của cơ chế là minh họa, chọn chất liệu và tiết tấu để người xem đọc được hành động.
+
+Dùng [Vòng tránh thai hoạt động thế nào?](../tao-video-pixel-art-y-khoa/references/mau-vong-tranh-thai.md#xây-câu-nhịp-và-dẫn-mắt) làm mốc nghe mặc định. Dùng âm trụ dễ nhận ra qua các lần lặp, âm đáp dày dần và điểm chốt rõ. Chọn các điểm đặt âm từ hành động thật trong cảnh, như lượt xuất hiện, lượt vượt qua hoặc cụm khoanh → đường chỉ → chữ. Khi chọn nhạc, thử điểm xuất phát trong [preset vòng tránh thai](../tao-video-pixel-art-y-khoa/assets/vong-tranh-thai-style.json) cùng SFX của bài mới.
+
+Với hai hành động đối đáp xảy ra đồng thời, đặt tiếng trụ và tiếng đáp ở cùng mốc hình. Dùng khác chất âm hoặc pan nhẹ để phân vai, rồi kiểm mono. Chọn biến thể cùng họ cho chuỗi khoanh → đường chỉ → chữ. Dùng tiếng khác cho đà máy và nối phần đuôi của hành động với cú chuyển sau khoảng giữ kết quả. [Mốc tiếng trụ, tiếng đáp và tiếng chốt](../tao-video-pixel-art-y-khoa/references/mau-vong-tranh-thai.md#xây-câu-nhịp-và-dẫn-mắt)
+
+Với biến chứng cần nhịp tăng dần, tách các tiếng theo ba vai là dồn căng, nhấn tại khung đổi trạng thái và tiếng đáp của hậu quả. Chừa không gian nghe và đọc ở câu chỉ dẫn cấp cứu. [Mẫu thai ngoài tử cung V05](../tao-video-pixel-art-y-khoa/references/mau-thai-ngoai-tu-cung.md)
+
+1. **Phân tích BGM sẽ dùng.** Đọc BPM, pha đầu, dãy beat, onset phân dải, ứng viên phách đầu ô nhịp, tông và cấu trúc năng lượng. Kiểm BPM nửa hoặc gấp đôi và tông tương đối khi độ tin cậy thấp. Với nhạc xác định được nguồn và ô nhịp, khóa mốc đã xác minh. [Kỹ thuật và đối chiếu mẫu](references/nghien-cuu.md)
+2. **Chấm mốc hình trước.** Đánh dấu chạm, phát, phản xạ, thu, đi qua cổng, hiện kết quả, cử động, chuyển cảnh và lớp chữ. Dùng `locked` cho quan hệ vật lý hoặc sinh học. Chỉ cho mốc phụ dịch vài khung khi `causality` vẫn hợp lệ. Chiếu lại timeline có mốc đã chỉnh vào shot list trước khi render.
+3. **Dựng câu âm thanh có vai trò.** Chọn tiếng trụ theo chất liệu, tiếng đáp theo phân nhịp và lớp môi trường kéo qua điểm nối. Dùng độ dài, âm sắc, cường độ, pan và nốt trong tông để phân biệt từng chức năng. Đặt tiếng chạm vào đúng khung. Tiếng lướt có thể dẫn trước nếu đang mô tả cú máy tiến vào. [Thư viện mẫu nhịp](assets/patterns.json)
+   Với một câu hoạt ảnh đã có `motion_phrases`, thêm tên pattern vào từng nhấn trong shot list. Bộ phối tự nhận các mốc này và khóa tiếng trụ đúng frame với hình. [Mẫu sóng đi và vọng về](../camera-shot-direction-pixel-art/references/hoat-anh-theo-nhip.md)
+   Đặt tiếng chạm, tiếng lướt và tiếng chốt theo ba vai khác nhau. Chọn âm sắc theo vật liệu, ví dụ tiếng nước khi nhúng và tiếng thấm mềm trong giấy. Khi hai lớp tiếng cùng rơi một khung, dành lực cho tiếng chính và làm nhẹ tiếng phụ. [Chuẩn từ hai video](../tao-video-pixel-art-y-khoa/references/chuan-san-xuat-sieu-am-que-thu.md)
+4. **Chọn mật độ qua đoạn cao trào.** So profile B và C trên cùng hình khi đang chọn độ dày. Dùng các bus lead/reply/air, canh mức và hạ nhạc quanh tiếng trụ. Nghe đoạn dồn ở tốc độ phát thật và trên loa nhỏ. Đo true peak trên bản tổng, rồi kiểm lại bản AAC và mono. [Lệnh chạy và cách phối cụm dày](references/quy-trinh.md)
+5. **Lưu bản phối khi người dùng duyệt.** Ghi ID, hash WAV, profile, họ hiệu ứng, các biến thể và nhận xét bằng [lệnh lưu phương án duyệt](scripts/luu-phoi-duyet.py). Chọn một bản phối mẫu làm ứng viên vẫn giữ trạng thái chờ duyệt.
+
+[Thư viện 384 WAV tại 48 kHz](assets/bank/index.json) có 24 họ, mỗi họ 16 biến thể. [Công cụ tạo lại thư viện](scripts/tao-thu-vien.py) dùng seed cố định và hai công cụ âm thanh dự án.

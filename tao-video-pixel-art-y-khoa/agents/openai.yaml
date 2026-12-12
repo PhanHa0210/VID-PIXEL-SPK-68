@@ -1,0 +1,4 @@
+interface:
+  display_name: "Video y khoa 8-bit tiếng Việt"
+  short_description: "Dựng video sản phụ khoa theo chuyển động mẫu"
+  default_prompt: "Dùng $tao-video-pixel-art-y-khoa dựng video pixel art dọc về một chủ đề sản phụ khoa, kể bằng hình, chữ ngắn, nhạc và hiệu ứng."

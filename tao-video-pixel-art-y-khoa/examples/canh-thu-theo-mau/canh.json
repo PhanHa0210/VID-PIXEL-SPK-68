@@ -1,0 +1,60 @@
+{
+  "fps": 30,
+  "frames": 240,
+  "bpm": 146,
+  "beat_offset": 0.015,
+  "seed": 46,
+  "marks": {
+    "touch": 22,
+    "scan": 35,
+    "plate": 46,
+    "first_pass": 65,
+    "rewind": 78,
+    "reset": 96,
+    "slow_end": 154,
+    "return": 206,
+    "slow_pass": 130
+  },
+  "cues": [
+    {
+      "frame": 22,
+      "sound": "touch",
+      "gain": 0.44
+    },
+    {
+      "frame": 35,
+      "sound": "scan",
+      "gain": 0.28
+    },
+    {
+      "frame": 65,
+      "sound": "pass",
+      "gain": 0.3
+    },
+    {
+      "frame": 78,
+      "sound": "rewind",
+      "gain": 0.38
+    },
+    {
+      "frame": 96,
+      "sound": "scan",
+      "gain": 0.12
+    },
+    {
+      "frame": 130,
+      "sound": "pass",
+      "gain": 0.27
+    },
+    {
+      "frame": 161,
+      "sound": "resolve",
+      "gain": 0.33
+    },
+    {
+      "frame": 206,
+      "sound": "scan",
+      "gain": 0.24
+    }
+  ]
+}

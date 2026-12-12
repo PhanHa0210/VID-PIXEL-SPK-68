@@ -1,0 +1,29 @@
+{
+  "reference": "Thai ngoài tử cung V05",
+  "canvas": [216, 384],
+  "master": [1080, 1920],
+  "upscale": "nearest",
+  "palette": {
+    "paper": "#f5eddd",
+    "cool_accent": "#3a6766",
+    "dark_contour": "#4b2942",
+    "warm_tissue": "#d67d76",
+    "light_tissue": "#f4b28d",
+    "tissue_shadow": "#8c4656",
+    "ivory": "#fff4cb",
+    "gold": "#ffdc78"
+  },
+  "typography": {
+    "font": "Nunito.ttf",
+    "grid": 1,
+    "title_origin": [36, 71],
+    "title_line_gap": 5,
+    "safe_x": [33, 183],
+    "roles": {
+      "title": {"size": 29, "width": 145, "style": "black-white", "plate": false},
+      "critical": {"size": 26, "width": 133, "style": "yellow-black", "plate": true},
+      "label": {"size": 14, "width": 64, "style": "black-white", "plate": false},
+      "minor": {"size": 13, "width": 64, "style": "yellow-black", "plate": false}
+    }
+  }
+}

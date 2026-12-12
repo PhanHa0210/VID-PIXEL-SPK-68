@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "presets": {
+    "locked": {
+      "engine": "fixed",
+      "curve": "linear",
+      "goal": "Cho người xem đọc một hành động hoặc so hai trạng thái trong cùng bố cục."
+    },
+    "push-in": {
+      "engine": "interpolate",
+      "curve": "smooth",
+      "zoom": [
+        1,
+        1.38
+      ],
+      "goal": "Đưa sự chú ý từ cảnh chung tới một điểm đang đổi trạng thái."
+    },
+    "pull-out": {
+      "engine": "interpolate",
+      "curve": "smooth",
+      "zoom": [
+        1.55,
+        1
+      ],
+      "goal": "Trả chi tiết về đúng vị trí trong cảnh đã thấy."
+    },
+    "macro-zoom": {
+      "engine": "interpolate",
+      "curve": "smoother",
+      "zoom": [
+        1.05,
+        2.15
+      ],
+      "goal": "Mở chi tiết nhỏ trên lớp có đủ độ phân giải, giữ mốc tiếp xúc."
+    },
+    "tracking": {
+      "engine": "track",
+      "curve": "smooth",
+      "lead": 0.044,
+      "zoom": [
+        1.93,
+        1.93
+      ],
+      "goal": "Bám xung, dây hoặc dụng cụ theo quãng đường trên tuyến đã vẽ."
+    },
+    "pan": {
+      "engine": "interpolate",
+      "curve": "smoother",
+      "zoom": [
+        1.2,
+        1.2
+      ],
+      "goal": "Nối hai điểm cùng mặt phẳng bằng một cú lia ngang hoặc dọc."
+    },
+    "reveal": {
+      "engine": "matte",
+      "curve": "smooth",
+      "axis": "y",
+      "goal": "Lộ lớp mô hoặc ảnh kết quả tuần tự theo đường biên đã chọn."
+    },
+    "parallax": {
+      "engine": "layers",
+      "curve": "smoother",
+      "layer_factors": [
+        0.32,
+        1,
+        1.36
+      ],
+      "goal": "Tách độ sâu của nền, nhóm hành động và tiền cảnh khi có lớp vẽ riêng."
+    },
+    "match-cut": {
+      "engine": "match",
+      "curve": "smooth",
+      "goal": "Nối hai cảnh bằng một vật mốc trùng vị trí, hướng và kích cỡ biểu kiến."
+    }
+  }
+}

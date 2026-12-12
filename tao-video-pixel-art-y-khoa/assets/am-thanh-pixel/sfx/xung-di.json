@@ -1,0 +1,18 @@
+{
+  "name": "xung-di",
+  "family": "soft",
+  "model": "bubble",
+  "seed": 108,
+  "description": "Xung phát đi, tròn và thấp.",
+  "params": {
+    "variation": 0,
+    "loudness": -24,
+    "pitch": 329.63,
+    "length": 0.19,
+    "rise": 0.18,
+    "riseTime": 0.8,
+    "softness": 8,
+    "muffle": 1900,
+    "ring": 3.8
+  }
+}

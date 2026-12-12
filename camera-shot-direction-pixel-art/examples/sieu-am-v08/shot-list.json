@@ -1,0 +1,402 @@
+{
+  "fps": 30,
+  "frames": 558,
+  "canvas": [
+    1080,
+    1920
+  ],
+  "source_grid": [
+    216,
+    384
+  ],
+  "music": {
+    "bpm": 142,
+    "meter": 4,
+    "offset_s": 0,
+    "source_offset_s": 0.061,
+    "seed": 663611
+  },
+  "markers": {
+    "open": 0,
+    "dip": {
+      "beat": 2
+    },
+    "zoom": {
+      "beat": 4
+    },
+    "lock": {
+      "beat": 5
+    },
+    "reveal_start": 68,
+    "slice": {
+      "beat": 6
+    },
+    "wave": {
+      "beat": 7
+    },
+    "outgoing_second": {
+      "beat": 8
+    },
+    "reflection_first": 149,
+    "echo": {
+      "beat": 12
+    },
+    "echo_one": {
+      "beat": 12.5
+    },
+    "echo_two": {
+      "beat": 12.75
+    },
+    "echo_three": {
+      "beat": 13
+    },
+    "receive_one": {
+      "beat": 14,
+      "offset_frames": 3
+    },
+    "receive_two": 198,
+    "wire": {
+      "beat": 16
+    },
+    "wire_tag": 207,
+    "wire_tag_end": 243,
+    "focus": 211,
+    "launch": {
+      "beat": 18
+    },
+    "bend": {
+      "beat": 19
+    },
+    "launch_two": {
+      "beat": 19.5
+    },
+    "approach": {
+      "beat": 20
+    },
+    "port": {
+      "beat": 20.5
+    },
+    "chip_one": {
+      "beat": 21
+    },
+    "receive_wire_two": 268,
+    "scan_start": 269,
+    "chip_two": {
+      "beat": 21.25
+    },
+    "chip_three": {
+      "beat": 21.5
+    },
+    "receive_wire_three": {
+      "beat": 22
+    },
+    "glass_focus_end": 298,
+    "scan_end": {
+      "beat": 23
+    },
+    "screen_one": {
+      "beat": 23.5
+    },
+    "screen_two": {
+      "beat": 23.75
+    },
+    "screen_three": {
+      "beat": 24
+    },
+    "match_in": 298,
+    "match_out": 310,
+    "compare": {
+      "beat": 25
+    },
+    "kick_one": 329,
+    "kick_one_peak": {
+      "beat": 28
+    },
+    "kick_one_hold": 361,
+    "kick_one_rest": 385,
+    "kick_two": 405,
+    "kick_two_peak": {
+      "beat": 34
+    },
+    "kick_two_hold": 437,
+    "kick_two_rest": 468,
+    "kick_three": {
+      "beat": 38
+    },
+    "kick_three_peak": {
+      "beat": 40
+    },
+    "kick_three_hold": 513,
+    "kick_three_rest": 544,
+    "tail": {
+      "beat": 43
+    },
+    "end": 558
+  },
+  "shots": [
+    {
+      "id": "01-cham-dau-do",
+      "in": "open",
+      "out": "zoom",
+      "move": "locked",
+      "goal": "Cho thấy đầu dò chuẩn bị chạm bụng và thiết lập chỗ sẽ phóng vào.",
+      "framing": "Trung cận mẹ và đầu dò",
+      "angle": "Ngang hông, nhìn nghiêng",
+      "subject": "Bàn tay hạ đầu dò lên điểm có gel.",
+      "anchor": "Mặt đầu dò và điểm tì.",
+      "rest": "Hướng nhân vật, hình thể mẹ và bố cục phòng.",
+      "hits": [
+        "dip"
+      ]
+    },
+    {
+      "id": "02-bat-diem-tiep-xuc",
+      "in": "zoom",
+      "out": "reveal_start",
+      "move": "macro-zoom",
+      "goal": "Dẫn mắt từ mặt mẹ tới đúng điểm đầu dò áp xuống.",
+      "framing": "Cận macro đầu dò",
+      "angle": "Giữ ngang và cùng phía",
+      "subject": "Khung góc vuông bám điểm tiếp xúc.",
+      "anchor": "Tâm mặt đầu dò.",
+      "rest": "Đường viền bụng và hướng đầu dò.",
+      "hits": [
+        "lock"
+      ]
+    },
+    {
+      "id": "03-mo-lat-cat",
+      "in": "reveal_start",
+      "out": "wave",
+      "move": "reveal",
+      "goal": "Lộ vị trí bé bên dưới đầu dò.",
+      "framing": "Cận lát cắt",
+      "angle": "Mặt cắt bên",
+      "subject": "Lớp mô mở từ nơi đầu dò chạm.",
+      "anchor": "Mặt dò và lớp da.",
+      "rest": "Đường nối dụng cụ và tỷ lệ mô.",
+      "hits": [
+        "slice"
+      ]
+    },
+    {
+      "id": "04-song-am-di",
+      "in": "wave",
+      "out": "echo",
+      "move": "locked",
+      "goal": "Cho thấy mặt sóng mở khi đi từ đầu dò xuống mô.",
+      "framing": "Cận lớp mô",
+      "angle": "Mặt cắt bên",
+      "subject": "Hai xung xanh tới mặt mô.",
+      "anchor": "Mặt dò và điểm phản xạ.",
+      "rest": "Camera và gốc đặt bé.",
+      "hits": [
+        "wave",
+        "outgoing_second"
+      ]
+    },
+    {
+      "id": "05-song-am-ve",
+      "in": "echo",
+      "out": "wire",
+      "move": "locked",
+      "goal": "Cho thấy tiếng vọng quay lại đầu dò trước khi tín hiệu đi trong dây.",
+      "framing": "Cận lớp mô",
+      "angle": "Cùng mặt cắt",
+      "subject": "Vệt vàng co về đầu dò từ mô.",
+      "anchor": "Điểm phản xạ và đầu dò.",
+      "rest": "Camera, chiều tay và lớp mô.",
+      "hits": [
+        "echo",
+        "echo_one",
+        "echo_two",
+        "echo_three",
+        "receive_one",
+        "receive_two"
+      ]
+    },
+    {
+      "id": "06-bam-xung-trong-day",
+      "in": "wire",
+      "out": "port",
+      "move": "tracking",
+      "goal": "Theo một xung từ đầu dây qua khúc cong tới cổng vào máy.",
+      "framing": "Toàn thiết bị → đặc tả dây",
+      "angle": "Ngang tầm dây",
+      "subject": "Camera đón xung rồi bám theo quãng đường trong dây.",
+      "anchor": "Chốt dây, xung sáng và cổng vào.",
+      "rest": "Cả hai đầu nối, chân trời và hình dáng đầu dò.",
+      "hits": [
+        "launch",
+        "bend",
+        "launch_two",
+        "approach"
+      ]
+    },
+    {
+      "id": "07-mach-va-anh",
+      "in": "port",
+      "out": "match_in",
+      "move": "pan",
+      "goal": "Đưa mắt từ cổng, qua chip, đến mặt kính đang hiện ảnh.",
+      "framing": "Đặc tả cổng → cận màn hình",
+      "angle": "Nhìn ngang thiết bị",
+      "subject": "Mạch sáng lần lượt. Hàng ảnh hiện theo vệt quét.",
+      "anchor": "Cổng máy, chip và tâm khung ảnh.",
+      "rest": "Thân máy, hình bé và thứ tự xử lý.",
+      "hits": [
+        "port",
+        "chip_one",
+        "chip_two",
+        "chip_three",
+        "receive_wire_three",
+        "scan_end"
+      ]
+    },
+    {
+      "id": "08-khop-mat-kinh",
+      "in": "match_in",
+      "out": "compare",
+      "move": "match-cut",
+      "goal": "Ghép cửa sổ ảnh của máy vào ô dưới để so với cảnh trong bụng.",
+      "framing": "Cận kính → khung đôi dọc",
+      "angle": "Ngang chính diện hai ô",
+      "subject": "Đưa tâm ảnh về đúng vị trí ô dưới.",
+      "anchor": "Tâm ảnh siêu âm.",
+      "rest": "Hướng bé, dáng và vị trí phần đang cử động.",
+      "hits": [
+        "screen_one",
+        "screen_two",
+        "screen_three"
+      ]
+    },
+    {
+      "id": "09-so-cap-chuyen-dong",
+      "in": "compare",
+      "out": "end",
+      "move": "locked",
+      "goal": "So cùng một động tác thai nhi trong hai ô.",
+      "framing": "Hai cận cảnh xếp dọc",
+      "angle": "Mặt cắt và màn hình",
+      "subject": "Ba cử động nhẹ hiện đồng thời trong hai ô.",
+      "anchor": "Cùng ID tư thế và mốc gối.",
+      "rest": "Gốc đặt ảnh, tỷ lệ giữa các khung và nhãn.",
+      "hits": [
+        "compare",
+        "kick_one_peak",
+        "kick_two_peak",
+        "kick_three_peak",
+        "tail"
+      ]
+    }
+  ],
+  "review": [
+    "launch",
+    "bend",
+    "port",
+    "chip_one",
+    "scan_end",
+    "match_out",
+    "kick_two_peak"
+  ],
+  "engine": {
+    "dip": "dip",
+    "zoom": "zoom",
+    "lock": "lock",
+    "slice": "slice",
+    "wave": "wave",
+    "echo": "echo",
+    "wire": "wire",
+    "display": "port",
+    "scan_start": "scan_start",
+    "scan_end": "scan_end",
+    "compare": "compare",
+    "wire_label": [
+      "wire_tag",
+      "wire_tag_end"
+    ],
+    "wire_focus": [
+      "focus",
+      "launch"
+    ],
+    "glass_focus": [
+      "scan_start",
+      "glass_focus_end"
+    ],
+    "screen_match": [
+      "match_in",
+      "match_out"
+    ],
+    "pulse_pairs": [
+      [
+        "wave",
+        "reflection_first",
+        "receive_one",
+        109,
+        206
+      ],
+      [
+        "outgoing_second",
+        "echo",
+        "receive_two",
+        113,
+        211
+      ]
+    ],
+    "wire_pulses": [
+      [
+        "launch",
+        "port"
+      ],
+      [
+        "launch_two",
+        "receive_wire_two"
+      ],
+      [
+        "port",
+        "receive_wire_three"
+      ]
+    ],
+    "leg": [
+      [
+        "kick_one",
+        "kick_one_peak",
+        "kick_one_hold",
+        "kick_one_rest"
+      ],
+      [
+        "kick_two",
+        "kick_two_peak",
+        "kick_two_hold",
+        "kick_two_rest"
+      ],
+      [
+        "kick_three",
+        "kick_three_peak",
+        "kick_three_hold",
+        "kick_three_rest"
+      ]
+    ],
+    "phrases": {
+      "echo": [
+        "echo",
+        "echo_one",
+        "echo_two",
+        "echo_three"
+      ],
+      "board": [
+        "port",
+        "chip_one",
+        "chip_two",
+        "chip_three"
+      ],
+      "glass": [
+        "scan_end",
+        "screen_one",
+        "screen_two",
+        "screen_three"
+      ]
+    },
+    "musical_bpm": 142
+  }
+}

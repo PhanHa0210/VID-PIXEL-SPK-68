@@ -1,0 +1,17 @@
+{
+  "name": "tiep-diem",
+  "family": "tick",
+  "model": "tap",
+  "seed": 129,
+  "description": "Tiếng khấc nhỏ tại đầu nối hoặc chip.",
+  "params": {
+    "variation": 0,
+    "loudness": -24,
+    "pitch": 523.25,
+    "length": 0.065,
+    "softness": 2.4,
+    "settle": 0.16,
+    "noise": 0.15,
+    "muffle": 2900
+  }
+}

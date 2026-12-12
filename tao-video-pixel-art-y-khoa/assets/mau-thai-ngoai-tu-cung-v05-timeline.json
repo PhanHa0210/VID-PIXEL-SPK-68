@@ -1,0 +1,1260 @@
+{
+  "camera_track": [
+    {
+      "at": 73,
+      "x": 108,
+      "y": 192,
+      "scale": 1,
+      "lead_frames": 0,
+      "move": "locked"
+    },
+    {
+      "at": 86,
+      "x": 108,
+      "y": 192,
+      "scale": 1,
+      "lead_frames": 0,
+      "move": "locked"
+    },
+    {
+      "at": 106,
+      "x": 108,
+      "y": 192,
+      "scale": 1.02,
+      "lead_frames": 4,
+      "move": "push-in"
+    },
+    {
+      "at": 114,
+      "x": 106,
+      "y": 191,
+      "scale": 1.115,
+      "lead_frames": 8,
+      "move": "push-in"
+    },
+    {
+      "at": 136,
+      "x": 106,
+      "y": 191,
+      "scale": 1.115,
+      "lead_frames": 0,
+      "move": "locked"
+    },
+    {
+      "at": 139,
+      "x": 107,
+      "y": 191,
+      "scale": 1.135,
+      "lead_frames": 4,
+      "move": "push-in"
+    },
+    {
+      "at": 171,
+      "x": 111,
+      "y": 193,
+      "scale": 1.16,
+      "lead_frames": 12,
+      "move": "pan"
+    },
+    {
+      "at": 187,
+      "x": 115,
+      "y": 195,
+      "scale": 1.19,
+      "lead_frames": 6,
+      "move": "push-in"
+    },
+    {
+      "at": 206,
+      "x": 122,
+      "y": 198,
+      "scale": 1.265,
+      "lead_frames": 15,
+      "move": "push-in"
+    },
+    {
+      "at": 212,
+      "x": 123,
+      "y": 198,
+      "scale": 1.29,
+      "lead_frames": 6,
+      "move": "push-in"
+    },
+    {
+      "at": 225,
+      "x": 124,
+      "y": 199,
+      "scale": 1.325,
+      "lead_frames": 5,
+      "move": "push-in"
+    },
+    {
+      "at": 228,
+      "x": 122,
+      "y": 197,
+      "scale": 1.24,
+      "lead_frames": 1,
+      "move": "pull-out"
+    },
+    {
+      "at": 231,
+      "x": 121,
+      "y": 195,
+      "scale": 1.085,
+      "lead_frames": 3,
+      "move": "pull-out"
+    },
+    {
+      "at": 250,
+      "x": 124,
+      "y": 203,
+      "scale": 1.085,
+      "lead_frames": 11,
+      "move": "pan"
+    },
+    {
+      "at": 254,
+      "x": 124,
+      "y": 205,
+      "scale": 1.105,
+      "lead_frames": 3,
+      "move": "push-in"
+    },
+    {
+      "at": 260,
+      "x": 124,
+      "y": 205,
+      "scale": 1.105,
+      "lead_frames": 0,
+      "move": "locked"
+    },
+    {
+      "at": 285,
+      "x": 108,
+      "y": 198,
+      "scale": 1.045,
+      "lead_frames": 12,
+      "move": "pull-out"
+    },
+    {
+      "at": 311,
+      "x": 108,
+      "y": 197,
+      "scale": 1.045,
+      "lead_frames": 0,
+      "move": "locked"
+    },
+    {
+      "at": 342,
+      "x": 108,
+      "y": 164,
+      "scale": 1.045,
+      "lead_frames": 12,
+      "move": "pan"
+    },
+    {
+      "at": 469,
+      "x": 108,
+      "y": 164,
+      "scale": 1.045,
+      "lead_frames": 0,
+      "move": "locked"
+    }
+  ],
+  "social_safe": {
+    "left": 33,
+    "right": 183,
+    "top": 71
+  },
+  "sources": [
+    "https://www.nhs.uk/conditions/ectopic-pregnancy/symptoms/",
+    "https://www.rcog.org.uk/for-the-public/browse-our-patient-information/ectopic-pregnancy/"
+  ],
+  "illustrative": true,
+  "caption_cues": [
+    {
+      "stop": 43,
+      "start": 0,
+      "lines": [
+        "Thai ngoài",
+        "tử cung"
+      ],
+      "accent": 1
+    },
+    {
+      "start": 86,
+      "stop": 177,
+      "lines": [
+        "Thai làm tổ",
+        "trong vòi trứng"
+      ]
+    },
+    {
+      "start": 177,
+      "stop": 228,
+      "lines": [
+        "Vòi trứng",
+        "có thể vỡ"
+      ]
+    },
+    {
+      "start": 228,
+      "stop": 292,
+      "lines": [
+        "Vỡ vòi trứng",
+        "Chảy máu trong"
+      ],
+      "accent": 1
+    },
+    {
+      "start": 292,
+      "stop": 342,
+      "lines": [
+        "Có thể đe dọa",
+        "tính mạng"
+      ],
+      "accent": 1
+    },
+    {
+      "start": 342,
+      "stop": 469,
+      "lines": [
+        "Nếu nghi có thai",
+        "mà đau bụng dữ dội",
+        "hoặc choáng, ngất",
+        "Đi cấp cứu ngay"
+      ],
+      "sizes": [
+        19,
+        19,
+        19,
+        22
+      ],
+      "accent": 3,
+      "accent_confirm": 418
+    },
+    {
+      "start": 482,
+      "stop": 507,
+      "lines": [
+        "Thai ngoài",
+        "tử cung"
+      ],
+      "sizes": [
+        29,
+        26
+      ],
+      "accent": 1
+    }
+  ],
+  "camera_shake": [
+    {
+      "at": 163,
+      "amplitude": 1.0,
+      "frames": 8
+    },
+    {
+      "at": 181,
+      "amplitude": 1.45,
+      "frames": 8
+    },
+    {
+      "at": 209,
+      "amplitude": 2.15,
+      "frames": 9
+    },
+    {
+      "at": 212,
+      "amplitude": 2.0,
+      "frames": 7
+    },
+    {
+      "at": 219,
+      "amplitude": 2.3,
+      "frames": 7
+    },
+    {
+      "at": 225,
+      "amplitude": 2.9,
+      "frames": 4
+    }
+  ],
+  "bleeding_label": "Máu chảy ra ổ bụng",
+  "fps": 30,
+  "frames": 507,
+  "canvas": [
+    1080,
+    1920
+  ],
+  "markers": {
+    "open": 0,
+    "site_one": 13,
+    "site_two": 29,
+    "site_three": 38,
+    "target": 24,
+    "push": 30,
+    "track_ping": 46,
+    "lock": 60,
+    "slice": 73,
+    "slice_sweep": 79,
+    "slice_done": 86,
+    "sac": 114,
+    "tube_label": 120,
+    "nest_reply": 127,
+    "grow_one": 139,
+    "grow_two": 158,
+    "strain_one": 165,
+    "grow_three": 177,
+    "strain_two": 184,
+    "strain_three": 193,
+    "grow_four": 203,
+    "taut": 212,
+    "suction": 222,
+    "rupture": 228,
+    "tear_reply": 231,
+    "blood_one": 235,
+    "blood_two": 241,
+    "blood_three": 244,
+    "blood_four": 247,
+    "blood_land": 254,
+    "blood_spread": 266,
+    "danger": 292,
+    "settle": 311,
+    "symptoms": 342,
+    "symptom_reply": 368,
+    "urgent": 418,
+    "urgent_reply": 431,
+    "hold": 469,
+    "site_trace": 35,
+    "zoom_prepare": 21,
+    "zoom_sac": 106,
+    "sac_edge_left": 133,
+    "sac_edge_right": 136,
+    "wall_wave_one": 149,
+    "wall_wave_two": 155,
+    "wall_catch": 171,
+    "zoom_wall": 187,
+    "wall_lock": 206,
+    "before_snap": 225,
+    "tear_spark": 233,
+    "blood_trail": 238,
+    "track_blood": 250,
+    "pool_near": 257,
+    "pool_reply": 260,
+    "widen_start": 273,
+    "pool_wide": 285,
+    "last_drops": 304,
+    "hook_title_out": 43,
+    "shake_a": 163,
+    "shake_b": 181,
+    "shake_c": 209,
+    "hold_breath": 219,
+    "stream_sustain": 263,
+    "drip_a": 279,
+    "drip_b": 301,
+    "return_start": 420,
+    "return_reveal": 444,
+    "return_close": 469,
+    "return_land": 494,
+    "return_title": 482
+  },
+  "shots": [
+    {
+      "id": "locate",
+      "move": "push-in",
+      "goal": "Zoom sớm theo tâm thai ngoài tử cung, có swoosh dẫn và nhịp khóa nét.",
+      "framing": "Toàn sơ đồ hệ sinh sản, rồi cận điểm bám",
+      "angle": "Chính diện lát cắt",
+      "subject": "Tử cung, vòi trứng và ổ làm tổ ở một bên",
+      "anchor": "Túi thai nhỏ trên vòi",
+      "rest": "Khóa điểm đã thấy trước khi mở rộng",
+      "hits": [
+        13,
+        24,
+        30,
+        60
+      ],
+      "in": 0,
+      "out": 73
+    },
+    {
+      "id": "tube",
+      "move": "reveal",
+      "goal": "Thấy thành vòi phình, rung nhẹ theo từng đợt căng.",
+      "framing": "Cận lớp cắt vòi trứng",
+      "angle": "Giữ trục ngang của vòi",
+      "subject": "Túi thai và thành vòi",
+      "anchor": "Vùng thai làm tổ",
+      "rest": "Camera giữ khi vòi giãn",
+      "hits": [
+        73,
+        114,
+        139,
+        203,
+        212
+      ],
+      "in": 73,
+      "out": 228
+    },
+    {
+      "id": "rupture",
+      "move": "pan",
+      "goal": "Camera bật ra một nấc ở nhịp vỡ. Theo rồi giữ dòng máu và vùng tụ.",
+      "framing": "Cận một mặt cắt tiếp tục diễn",
+      "angle": "Cùng hướng và vị trí vết vỡ",
+      "subject": "Thành vòi và dòng máu bên ngoài",
+      "anchor": "Mé dưới của vòi",
+      "rest": "Giữ hình để đọc cảnh báo",
+      "hits": [
+        228,
+        231,
+        235,
+        247,
+        254,
+        266,
+        292,
+        342,
+        418
+      ],
+      "in": 228,
+      "out": 420
+    },
+    {
+      "id": "return",
+      "move": "pull-out",
+      "in": 420,
+      "out": 507,
+      "goal": "Lùi khỏi mặt cắt và trở về bố cục mở đầu.",
+      "framing": "Cận vòi trứng về toàn cảnh tử cung",
+      "angle": "Giữ cùng hướng",
+      "subject": "Túi thai ở vòi trứng trong toàn bộ hệ sinh sản",
+      "anchor": "Điểm thai làm tổ bên phải",
+      "rest": "Dừng đúng cỡ và vị trí tiêu đề mở đầu.",
+      "hits": [
+        420,
+        444,
+        469,
+        482,
+        494
+      ]
+    }
+  ],
+  "review_frames": [
+    0,
+    13,
+    21,
+    24,
+    29,
+    30,
+    35,
+    36,
+    38,
+    46,
+    60,
+    72,
+    73,
+    79,
+    86,
+    106,
+    114,
+    120,
+    127,
+    133,
+    136,
+    139,
+    149,
+    150,
+    155,
+    158,
+    163,
+    165,
+    171,
+    177,
+    181,
+    184,
+    187,
+    193,
+    203,
+    206,
+    209,
+    212,
+    219,
+    222,
+    225,
+    227,
+    228,
+    231,
+    233,
+    235,
+    238,
+    241,
+    244,
+    247,
+    250,
+    254,
+    257,
+    260,
+    263,
+    266,
+    273,
+    279,
+    285,
+    292,
+    301,
+    304,
+    311,
+    323,
+    342,
+    368,
+    418,
+    419,
+    420,
+    431,
+    444,
+    463,
+    469,
+    482,
+    494,
+    506
+  ],
+  "motion_phrases": [
+    {
+      "id": "locate",
+      "hits": [
+        {
+          "marker": "site_one",
+          "visual": "Vệt sáng bật đúng ổ làm tổ",
+          "sound": "ecto-soft",
+          "gain_db": 0.55,
+          "pan": 0.09,
+          "frame": 13
+        },
+        {
+          "marker": "zoom_prepare",
+          "visual": "Khung tiến một nấc để chọn điểm bám",
+          "sound": "ecto-zoom-soft",
+          "gain_db": 0.6,
+          "pan": 0.04,
+          "frame": 21
+        },
+        {
+          "marker": "target",
+          "visual": "Bốn góc bám vào vòi",
+          "sound": "ecto-lock",
+          "gain_db": 1.6,
+          "pan": 0.14,
+          "frame": 24
+        },
+        {
+          "marker": "site_two",
+          "visual": "Vòng định vị đáp bên vòi",
+          "sound": "ecto-tick-soft",
+          "gain_db": 0.65,
+          "pan": 0.14,
+          "frame": 29
+        },
+        {
+          "marker": "push",
+          "visual": "Máy tiến theo điểm bám",
+          "sound": "ecto-hook-swoosh",
+          "gain_db": 2.8,
+          "pan": 0.11,
+          "frame": 30
+        },
+        {
+          "marker": "site_trace",
+          "visual": "Dải soi đi theo thân vòi tới điểm làm tổ",
+          "sound": "ecto-echo-soft",
+          "gain_db": 0.5,
+          "pan": 0.13,
+          "frame": 35
+        },
+        {
+          "marker": "site_three",
+          "visual": "Chấm sáng dẫn mắt",
+          "sound": "ecto-echo-soft",
+          "gain_db": 0.7,
+          "pan": 0.16,
+          "frame": 38
+        },
+        {
+          "marker": "track_ping",
+          "visual": "Góc bám khép lại",
+          "sound": "ecto-tick-soft",
+          "gain_db": 0.55,
+          "pan": 0.06,
+          "frame": 46
+        },
+        {
+          "marker": "lock",
+          "visual": "Máy khóa cận tại vị trí thai",
+          "sound": "ecto-lock-soft",
+          "gain_db": 2.0,
+          "pan": 0.03,
+          "frame": 60
+        },
+        {
+          "marker": "slice",
+          "visual": "Một mặt cắt mở quanh ổ làm tổ",
+          "sound": "ecto-open",
+          "gain_db": 2.1,
+          "pan": 0,
+          "frame": 73
+        },
+        {
+          "marker": "slice_sweep",
+          "visual": "Viền mở lướt qua",
+          "sound": "ecto-echo-soft",
+          "gain_db": 0.55,
+          "pan": 0.05,
+          "frame": 79
+        }
+      ]
+    },
+    {
+      "id": "stretch",
+      "hits": [
+        {
+          "marker": "zoom_sac",
+          "visual": "Ống kính tiến vào vùng túi thai",
+          "sound": "ecto-zoom-whoosh",
+          "gain_db": 1.4,
+          "pan": -0.04,
+          "frame": 106
+        },
+        {
+          "marker": "sac",
+          "visual": "Nhãn túi thai chỉ đúng mô",
+          "sound": "ecto-soft",
+          "gain_db": 0.35,
+          "pan": -0.12,
+          "frame": 114
+        },
+        {
+          "marker": "tube_label",
+          "visual": "Nhãn thành vòi vào nhịp đáp",
+          "sound": "ecto-tick",
+          "gain_db": 0,
+          "pan": 0.09,
+          "frame": 120
+        },
+        {
+          "marker": "nest_reply",
+          "visual": "Viền quanh túi thai sáng nhẹ",
+          "sound": "ecto-rim-soft",
+          "gain_db": 0.5,
+          "pan": -0.04,
+          "frame": 127
+        },
+        {
+          "marker": "sac_edge_left",
+          "visual": "Viền bám vào mô sáng nhịp trái",
+          "sound": "ecto-rim-soft",
+          "gain_db": 0.3,
+          "pan": -0.17,
+          "frame": 133
+        },
+        {
+          "marker": "sac_edge_right",
+          "visual": "Một nhịp đáp bên phải của điểm bám",
+          "sound": "ecto-tick-soft",
+          "gain_db": 0.3,
+          "pan": 0.16,
+          "frame": 136
+        },
+        {
+          "marker": "grow_one",
+          "visual": "Túi thai và thành vòi nới nhẹ",
+          "sound": "ecto-pull",
+          "gain_db": 1.4,
+          "pan": -0.07,
+          "frame": 139
+        },
+        {
+          "marker": "wall_wave_one",
+          "visual": "Vệt căng chạy trên thành trên",
+          "sound": "ecto-wick-soft",
+          "gain_db": 0.6,
+          "pan": -0.1,
+          "frame": 149
+        },
+        {
+          "marker": "wall_wave_two",
+          "visual": "Vệt căng đáp ở thành dưới",
+          "sound": "ecto-tear-soft",
+          "gain_db": 0.45,
+          "pan": 0.11,
+          "frame": 155
+        },
+        {
+          "marker": "grow_two",
+          "visual": "Thành vòi giãn thêm",
+          "sound": "ecto-wall-throb",
+          "gain_db": 1.45,
+          "pan": 0.05,
+          "frame": 158
+        },
+        {
+          "marker": "shake_a",
+          "visual": "Rung nhẹ ở nhịp thành vòi bắt đầu căng",
+          "sound": "ecto-wall-throb",
+          "gain_db": 1.25,
+          "pan": -0.06,
+          "frame": 163
+        },
+        {
+          "marker": "strain_one",
+          "visual": "Dấu kéo thứ nhất",
+          "sound": "ecto-wall-creak",
+          "gain_db": 0.45,
+          "pan": 0.13,
+          "frame": 165
+        },
+        {
+          "marker": "wall_catch",
+          "visual": "Máy bắt sang thành dưới",
+          "sound": "ecto-lock-soft",
+          "gain_db": 0.9,
+          "pan": 0.08,
+          "frame": 171
+        },
+        {
+          "marker": "grow_three",
+          "visual": "Thành vòi bầu lên",
+          "sound": "ecto-wall-throb",
+          "gain_db": 1.8,
+          "pan": 0,
+          "frame": 177
+        },
+        {
+          "marker": "shake_b",
+          "visual": "Một nhịp căng ngắn, thành vòi vẫn cùng trục",
+          "sound": "ecto-wall-creak",
+          "gain_db": 1.45,
+          "pan": 0.07,
+          "frame": 181
+        },
+        {
+          "marker": "strain_two",
+          "visual": "Sức căng dồn vào thành dưới",
+          "sound": "ecto-wick",
+          "gain_db": 0.5,
+          "pan": 0.12,
+          "frame": 184
+        },
+        {
+          "marker": "zoom_wall",
+          "visual": "Tiếng lướt dẫn máy tới chỗ thành mỏng",
+          "sound": "ecto-zoom-whoosh",
+          "gain_db": 1.6,
+          "pan": 0.1,
+          "frame": 187
+        },
+        {
+          "marker": "strain_three",
+          "visual": "Viền thành mỏng nhấn đáp",
+          "sound": "ecto-warm",
+          "gain_db": 0.5,
+          "pan": 0.1,
+          "frame": 193
+        },
+        {
+          "marker": "grow_four",
+          "visual": "Cú tiến tới vùng thành đang căng",
+          "sound": "ecto-wick-soft",
+          "gain_db": 0.8,
+          "pan": 0,
+          "frame": 203
+        },
+        {
+          "marker": "wall_lock",
+          "visual": "Cú khóa cận thành vòi",
+          "sound": "ecto-lock-soft",
+          "gain_db": 1.1,
+          "pan": 0.05,
+          "frame": 206
+        },
+        {
+          "marker": "shake_c",
+          "visual": "Cú phình căng và nhấn tối hơn",
+          "sound": "ecto-wall-throb",
+          "gain_db": 1.5,
+          "pan": 0.08,
+          "frame": 209
+        },
+        {
+          "marker": "taut",
+          "visual": "Các điểm căng gom về một chỗ",
+          "sound": "ecto-wall-creak",
+          "gain_db": 1.15,
+          "pan": 0.1,
+          "frame": 212
+        },
+        {
+          "marker": "hold_breath",
+          "visual": "Máy nén nhẹ ở vùng thành vòi sắp vỡ",
+          "sound": "ecto-hold-breath",
+          "gain_db": 1.0,
+          "pan": 0,
+          "frame": 219
+        },
+        {
+          "marker": "suction",
+          "visual": "Tiếng rút vào trước khoảnh khắc vỡ",
+          "sound": "ecto-intake-soft",
+          "gain_db": 0.45,
+          "pan": 0.06,
+          "frame": 222
+        },
+        {
+          "marker": "before_snap",
+          "visual": "Vệt căng gom ngay chỗ sắp vỡ",
+          "sound": "ecto-wall-throb",
+          "gain_db": 1.1,
+          "pan": 0.03,
+          "frame": 225
+        }
+      ]
+    },
+    {
+      "id": "rupture",
+      "hits": [
+        {
+          "marker": "rupture",
+          "visual": "Thành vòi mở khe, máu bắt đầu thoát",
+          "sound": "ecto-rupture-pop",
+          "gain_db": 3.25,
+          "pan": 0.03,
+          "frame": 228
+        },
+        {
+          "marker": "tear_reply",
+          "visual": "Cú bật ra hoàn tất, lộ dòng máu và khoảng ổ bụng bên dưới",
+          "sound": "ecto-out-swoosh",
+          "gain_db": 1.65,
+          "pan": 0.12,
+          "frame": 231
+        },
+        {
+          "marker": "tear_spark",
+          "visual": "Tia nhỏ đi dọc hai mép vừa tách",
+          "sound": "ecto-tick-soft",
+          "gain_db": 0.9,
+          "pan": 0.14,
+          "frame": 233
+        },
+        {
+          "marker": "blood_one",
+          "visual": "Đợt máu đầu đi xuống ổ bụng",
+          "sound": "ecto-flow-wet",
+          "gain_db": 1.9,
+          "pan": 0.06,
+          "frame": 235
+        },
+        {
+          "marker": "blood_trail",
+          "visual": "Vệt đỏ kéo dài xuống dưới khe",
+          "sound": "ecto-flow-loop",
+          "gain_db": 1.2,
+          "pan": 0.04,
+          "frame": 238
+        },
+        {
+          "marker": "blood_two",
+          "visual": "Dòng máu tiếp tục thoát",
+          "sound": "ecto-flow-wet",
+          "gain_db": 1.55,
+          "pan": 0.08,
+          "frame": 241
+        },
+        {
+          "marker": "blood_three",
+          "visual": "Nhấn ngắn vào giọt kế",
+          "sound": "ecto-flow-drip",
+          "gain_db": 1.4,
+          "pan": -0.04,
+          "frame": 244
+        },
+        {
+          "marker": "blood_four",
+          "visual": "Đợt dồn trong cùng dòng",
+          "sound": "ecto-flow-wet",
+          "gain_db": 1.5,
+          "pan": 0.1,
+          "frame": 247
+        },
+        {
+          "marker": "track_blood",
+          "visual": "Máy lia theo giọt đang đi xuống",
+          "sound": "ecto-zoom-soft",
+          "gain_db": 1.35,
+          "pan": 0.02,
+          "frame": 250
+        },
+        {
+          "marker": "blood_land",
+          "visual": "Máu chạm vùng thấp và loang ra",
+          "sound": "ecto-flow-sink",
+          "gain_db": 2.0,
+          "pan": 0,
+          "frame": 254
+        },
+        {
+          "marker": "pool_near",
+          "visual": "Vòng nhỏ bật nơi dòng máu chạm vùng thấp",
+          "sound": "ecto-flow-drip",
+          "gain_db": 0.7,
+          "pan": -0.06,
+          "frame": 257
+        },
+        {
+          "marker": "pool_reply",
+          "visual": "Vòng loang đáp ra ngoài",
+          "sound": "ecto-flow-drip",
+          "gain_db": 0.6,
+          "pan": 0.12,
+          "frame": 260
+        },
+        {
+          "marker": "stream_sustain",
+          "visual": "Một dải máu tiếp tục rơi và loang",
+          "sound": "ecto-flow-loop",
+          "gain_db": 0.9,
+          "pan": 0.04,
+          "frame": 263
+        },
+        {
+          "marker": "blood_spread",
+          "visual": "Bờ vùng máu lan rộng",
+          "sound": "ecto-warm",
+          "gain_db": 0.45,
+          "pan": -0.13,
+          "frame": 266
+        },
+        {
+          "marker": "widen_start",
+          "visual": "Nới khung để thấy khe và vùng máu cùng lúc",
+          "sound": "ecto-zoom-whoosh",
+          "gain_db": 1.3,
+          "pan": 0,
+          "frame": 273
+        },
+        {
+          "marker": "drip_a",
+          "visual": "Giọt nhỏ rơi theo tiếng lỏng",
+          "sound": "ecto-flow-drip",
+          "gain_db": 0.4,
+          "pan": -0.03,
+          "frame": 279
+        },
+        {
+          "marker": "pool_wide",
+          "visual": "Khóa cỡ cảnh mới, giữ đủ hai mốc",
+          "sound": "ecto-lock-soft",
+          "gain_db": 0.75,
+          "pan": 0,
+          "frame": 285
+        },
+        {
+          "marker": "danger",
+          "visual": "Câu cảnh báo vào, hình giữ thành vòi và vùng máu",
+          "sound": "ecto-warning-soft",
+          "gain_db": 1.05,
+          "pan": 0,
+          "frame": 292
+        },
+        {
+          "marker": "drip_b",
+          "visual": "Giọt sau nhẹ hơn, vùng máu vẫn hiện",
+          "sound": "ecto-flow-drip",
+          "gain_db": 0.3,
+          "pan": 0.08,
+          "frame": 301
+        },
+        {
+          "marker": "last_drops",
+          "visual": "Vệt loang cuối lắng dần",
+          "sound": "ecto-flow-drip",
+          "gain_db": 0.4,
+          "pan": -0.02,
+          "frame": 304
+        },
+        {
+          "marker": "settle",
+          "visual": "Dải âm thấp lắng, máu vẫn còn",
+          "sound": "ecto-tail",
+          "gain_db": -0.4,
+          "pan": 0,
+          "frame": 311
+        }
+      ]
+    },
+    {
+      "id": "action",
+      "hits": [
+        {
+          "marker": "symptoms",
+          "visual": "Đưa text triệu chứng vào vùng trống",
+          "sound": "ecto-soft",
+          "gain_db": -0.4,
+          "pan": 0,
+          "frame": 342
+        },
+        {
+          "marker": "symptom_reply",
+          "visual": "Đầu đường chỉ nhấn nhẹ vùng máu",
+          "sound": "ecto-echo-soft",
+          "gain_db": -0.45,
+          "pan": 0.12,
+          "frame": 368
+        },
+        {
+          "marker": "urgent",
+          "visual": "Hiện yêu cầu đi cấp cứu",
+          "sound": "ecto-action",
+          "gain_db": 1.25,
+          "pan": 0,
+          "frame": 418
+        },
+        {
+          "marker": "urgent_reply",
+          "visual": "Một tiếng đáp mềm, giữ chữ",
+          "sound": "ecto-tail",
+          "gain_db": 0.25,
+          "pan": 0,
+          "frame": 431
+        },
+        {
+          "marker": "hold",
+          "visual": "Giữ khung để đọc",
+          "sound": "ecto-tail",
+          "gain_db": -0.9,
+          "pan": 0,
+          "frame": 469
+        }
+      ]
+    },
+    {
+      "id": "return",
+      "hits": [
+        {
+          "marker": "return_start",
+          "visual": "Máy bắt đầu lùi khỏi mặt cắt",
+          "sound": "ecto-return-air",
+          "gain_db": 0.6,
+          "pan": 0,
+          "frame": 420
+        },
+        {
+          "marker": "return_reveal",
+          "visual": "Vùng nhìn thu dần theo điểm thai làm tổ",
+          "sound": "ecto-return-fold",
+          "gain_db": 0.2,
+          "pan": 0.07,
+          "frame": 444
+        },
+        {
+          "marker": "return_title",
+          "visual": "Tên chủ đề trở lại khi toàn cảnh lộ ra",
+          "sound": "ecto-return-land",
+          "gain_db": 0,
+          "pan": 0,
+          "frame": 482
+        }
+      ]
+    }
+  ],
+  "scale_reveals": [
+    {
+      "shot": "tube",
+      "at": "slice",
+      "scale": "Cận vòi trứng",
+      "anchor": "Túi thai cùng bên",
+      "reveals": "Túi thai làm tổ trong vòi trứng, ở ngoài buồng tử cung.",
+      "action": "Mở lớp cắt để thấy túi thai, lòng vòi và thành vòi xung quanh.",
+      "sources": [
+        "https://www.rcog.org.uk/for-the-public/browse-our-patient-information/ectopic-pregnancy/"
+      ],
+      "frame": 73
+    }
+  ],
+  "music": {
+    "mood": "battle",
+    "root": "D",
+    "mode": "minor",
+    "bpm": 142,
+    "meter": 4,
+    "seed": 77316,
+    "bars": 16,
+    "channel_gain": {
+      "pulse1_lead": 0.16,
+      "pulse2_harmony": 0.56,
+      "triangle_bass": 1,
+      "noise_drums": 0.78
+    },
+    "source_offset_s": 0.05,
+    "offset_s": 0
+  },
+  "beat_grid": [
+    {
+      "beat": 0,
+      "frame": 0
+    },
+    {
+      "beat": 1,
+      "frame": 13
+    },
+    {
+      "beat": 2,
+      "frame": 25
+    },
+    {
+      "beat": 3,
+      "frame": 38
+    },
+    {
+      "beat": 4,
+      "frame": 51
+    },
+    {
+      "beat": 5,
+      "frame": 63
+    },
+    {
+      "beat": 6,
+      "frame": 76
+    },
+    {
+      "beat": 7,
+      "frame": 89
+    },
+    {
+      "beat": 8,
+      "frame": 101
+    },
+    {
+      "beat": 9,
+      "frame": 114
+    },
+    {
+      "beat": 10,
+      "frame": 127
+    },
+    {
+      "beat": 11,
+      "frame": 139
+    },
+    {
+      "beat": 12,
+      "frame": 152
+    },
+    {
+      "beat": 13,
+      "frame": 165
+    },
+    {
+      "beat": 14,
+      "frame": 177
+    },
+    {
+      "beat": 15,
+      "frame": 190
+    },
+    {
+      "beat": 16,
+      "frame": 203
+    },
+    {
+      "beat": 17,
+      "frame": 215
+    },
+    {
+      "beat": 18,
+      "frame": 228
+    },
+    {
+      "beat": 19,
+      "frame": 241
+    },
+    {
+      "beat": 20,
+      "frame": 254
+    },
+    {
+      "beat": 21,
+      "frame": 266
+    },
+    {
+      "beat": 22,
+      "frame": 279
+    },
+    {
+      "beat": 23,
+      "frame": 292
+    },
+    {
+      "beat": 24,
+      "frame": 304
+    },
+    {
+      "beat": 25,
+      "frame": 317
+    },
+    {
+      "beat": 26,
+      "frame": 330
+    },
+    {
+      "beat": 27,
+      "frame": 342
+    },
+    {
+      "beat": 28,
+      "frame": 355
+    },
+    {
+      "beat": 29,
+      "frame": 368
+    },
+    {
+      "beat": 30,
+      "frame": 380
+    },
+    {
+      "beat": 31,
+      "frame": 393
+    },
+    {
+      "beat": 32,
+      "frame": 406
+    },
+    {
+      "beat": 33,
+      "frame": 418
+    },
+    {
+      "beat": 34,
+      "frame": 431
+    },
+    {
+      "beat": 35,
+      "frame": 444
+    },
+    {
+      "beat": 36,
+      "frame": 456
+    },
+    {
+      "beat": 37,
+      "frame": 469
+    },
+    {
+      "beat": 38,
+      "frame": 482
+    },
+    {
+      "beat": 39,
+      "frame": 494
+    }
+  ]
+}

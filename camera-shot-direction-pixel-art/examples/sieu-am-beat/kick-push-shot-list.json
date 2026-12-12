@@ -1,0 +1,52 @@
+{
+  "fps": 30,
+  "frames": 108,
+  "canvas": [1080, 1920],
+  "music": {"bpm": 142, "meter": 4, "offset_s": 0, "source_offset_s": 0.061},
+  "markers": {
+    "kick_1": {"beat": 1},
+    "kick_2": {"beat": 2},
+    "kick_3": {"beat": 4},
+    "kick_4": {"beat": 4.5},
+    "kick_5": {"beat": 5},
+    "kick_6": {"beat": 5.5},
+    "kick_7": {"beat": 6}
+  },
+  "shots": [
+    {
+      "id": "dap-va-anh-sieu-am",
+      "in": 0,
+      "out": 108,
+      "move": "push-in",
+      "goal": "Hai cú đạp, một phách trống, rồi năm cú cách nửa phách.",
+      "framing": "Hai ô so sánh cùng tiến theo một camera.",
+      "angle": "Mặt cắt nghiêng và ảnh siêu âm.",
+      "subject": "Cùng một tư thế chân và điểm duỗi ở cả hai ô.",
+      "anchor": "Vùng giữa hai ô, dịch nhẹ theo chân.",
+      "rest": "Giữ cỡ đã tới giữa các cụm và sau cú cuối.",
+      "hits": ["kick_1", "kick_2", "kick_3", "kick_4", "kick_5", "kick_6", "kick_7"]
+    }
+  ],
+  "engine": {
+    "beat_push_start": {"x": 108, "y": 160, "scale": 1}
+  },
+  "motion_phrases": [
+    {
+      "id": "hai-cu-mo",
+      "hits": [
+        {"marker":"kick_1","visual":"Hai ô cùng đổi sang tư thế duỗi, vệt bật ngắn ở bàn chân.","sound":"motion-impact-push","camera_step":{"x":106,"y":159,"scale":1.04,"lead_frames":5}},
+        {"marker":"kick_2","visual":"Chân duỗi lại, vệt bật rõ hơn một nấc.","sound":"motion-impact-push","gain_db":0.5,"camera_step":{"x":105.7,"y":158.15,"scale":1.077,"lead_frames":5}}
+      ]
+    },
+    {
+      "id": "nam-cu-dap",
+      "hits": [
+        {"marker":"kick_3","visual":"Bàn chân duỗi ở cả hai ô, vệt bật ngắn.","sound":"motion-impact-push","camera_step":{"x":105.4,"y":157.3,"scale":1.101,"lead_frames":3}},
+        {"marker":"kick_4","visual":"Chân co rồi duỗi, vệt bật lệch lên theo chân.","sound":"motion-impact-push","camera_step":{"x":105.1,"y":156.45,"scale":1.124,"lead_frames":3}},
+        {"marker":"kick_5","visual":"Hai ô cùng tới điểm duỗi thứ ba.","sound":"motion-impact-push","gain_db":0.4,"camera_step":{"x":104.8,"y":155.6,"scale":1.148,"lead_frames":3}},
+        {"marker":"kick_6","visual":"Vệt bật và đầu bàn chân dịch nhẹ sang trước.","sound":"motion-impact-push","gain_db":0.6,"camera_step":{"x":104.5,"y":154.75,"scale":1.173,"lead_frames":3}},
+        {"marker":"kick_7","visual":"Cú duỗi cuối có vệt bật rõ, cả hai ô giữ cỡ mới.","sound":"motion-impact-push-final","camera_step":{"x":104.2,"y":153.9,"scale":1.199,"lead_frames":3}}
+      ]
+    }
+  ]
+}

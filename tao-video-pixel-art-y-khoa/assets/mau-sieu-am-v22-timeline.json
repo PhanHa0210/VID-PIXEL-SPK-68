@@ -1,0 +1,1237 @@
+{
+  "dip": 25,
+  "zoom": 51,
+  "lock": 63,
+  "slice": 76,
+  "wave": 89,
+  "echo": 152,
+  "wire": 190,
+  "display": 228,
+  "scan_start": 239,
+  "scan_end": 260,
+  "compare": 279,
+  "pulse_pairs": [
+    [
+      89,
+      149,
+      177,
+      102,
+      206
+    ],
+    [
+      101,
+      152,
+      190,
+      110,
+      211
+    ]
+  ],
+  "wire_segments": [
+    [
+      190,
+      202
+    ],
+    [
+      202,
+      228
+    ],
+    [
+      228,
+      239
+    ]
+  ],
+  "leg": [
+    [
+      312,
+      317,
+      318,
+      323
+    ],
+    [
+      325,
+      330,
+      331,
+      336
+    ],
+    [
+      352,
+      355,
+      356,
+      358
+    ],
+    [
+      358,
+      361,
+      362,
+      364
+    ],
+    [
+      365,
+      368,
+      369,
+      371
+    ],
+    [
+      371,
+      374,
+      375,
+      377
+    ],
+    [
+      377,
+      380,
+      381,
+      386
+    ]
+  ],
+  "kick_peaks": [
+    317,
+    330,
+    355,
+    361,
+    368,
+    374,
+    380
+  ],
+  "musical_bpm": 142,
+  "fps": 30,
+  "frames": 406,
+  "canvas": [
+    1080,
+    1920
+  ],
+  "markers": {
+    "open": 0,
+    "dip": 25,
+    "zoom": 51,
+    "lock": 63,
+    "reveal_start": 68,
+    "slice": 76,
+    "wave": 89,
+    "outgoing_second": 101,
+    "echo_first": 149,
+    "echo": 152,
+    "echo_accent": 161,
+    "receive_one": 177,
+    "receive": 190,
+    "cable_start": 202,
+    "cable_bend": 215,
+    "port": 228,
+    "scan_start": 239,
+    "scan_end": 260,
+    "compare": 279,
+    "end": 406,
+    "camera_wave_hold": 114,
+    "camera_sweep": 194,
+    "camera_sweep_end": 230,
+    "camera_screen_match": 260,
+    "camera_match_pickup": 273,
+    "out_main": 89,
+    "out_1": 101,
+    "out_2": 108,
+    "out_3": 114,
+    "echo_main": 152,
+    "echo_second": 165,
+    "echo_1": 177,
+    "echo_2": 181,
+    "echo_3": 184,
+    "scan_one": 246,
+    "scan_two": 253,
+    "kick_1_1": 317,
+    "kick_1_2": 330,
+    "kick_2_1": 355,
+    "kick_2_2": 361,
+    "kick_2_3": 368,
+    "kick_2_4": 374,
+    "kick_2_5": 380,
+    "tissue_label_in": 107,
+    "tissue_label_full": 111,
+    "tissue_label_out": 151
+  },
+  "shots": [
+    {
+      "id": "01-cham-dau-do",
+      "in": 0,
+      "out": 51,
+      "move": "locked",
+      "goal": "Cho thấy đầu dò chuẩn bị chạm bụng và thiết lập chỗ sẽ phóng vào.",
+      "framing": "Trung cận mẹ và đầu dò, dành khoảng tường trống cho tựa.",
+      "angle": "Ngang hông, nhìn nghiêng",
+      "subject": "Bàn tay hạ đầu dò lên điểm có gel.",
+      "anchor": "Mặt đầu dò và điểm tì.",
+      "rest": "Hướng nhân vật, hình thể mẹ và bố cục phòng.",
+      "hits": [
+        25
+      ]
+    },
+    {
+      "id": "02-bat-diem-tiep-xuc",
+      "in": 51,
+      "out": 68,
+      "move": "macro-zoom",
+      "goal": "Đưa điểm tì vào khung ngắm đúng phách, giữ lại trước khi mở lát cắt.",
+      "framing": "Cận macro đầu dò",
+      "angle": "Giữ ngang và cùng phía",
+      "subject": "Khung góc vuông bám điểm tiếp xúc.",
+      "anchor": "Tâm mặt đầu dò.",
+      "rest": "Đường viền bụng và hướng đầu dò.",
+      "hits": [
+        51,
+        63
+      ]
+    },
+    {
+      "id": "03-mo-lat-cat",
+      "in": 68,
+      "out": 89,
+      "move": "reveal",
+      "goal": "Lộ vị trí bé bên dưới đầu dò.",
+      "framing": "Cận lát cắt",
+      "angle": "Mặt cắt bên",
+      "subject": "Lớp mô mở từ nơi đầu dò chạm.",
+      "anchor": "Mặt dò và lớp da.",
+      "rest": "Đường nối dụng cụ và tỷ lệ mô.",
+      "hits": [
+        76
+      ]
+    },
+    {
+      "id": "04-song-di",
+      "in": 89,
+      "out": 152,
+      "move": "push-in",
+      "goal": "Đưa mắt từ đầu dò đến nơi sóng chạm mô.",
+      "framing": "Cận lát cắt, vẫn thấy đầu dò và thai",
+      "angle": "Giữ trục ngang của lát cắt",
+      "subject": "Sóng đi xuống",
+      "anchor": "Lát cắt giữa đầu dò và vùng phản xạ",
+      "rest": "Dừng khung trước khi sóng đổi hướng. Chữ đứng trong lề.",
+      "hits": [
+        89,
+        101,
+        108,
+        111,
+        114,
+        127
+      ],
+      "rhythm": "song-di"
+    },
+    {
+      "id": "05-song-ve",
+      "in": 152,
+      "out": 190,
+      "move": "pan",
+      "goal": "Lia ngược về chỗ sóng vừa quay lại.",
+      "framing": "Cận theo cùng cỡ cảnh",
+      "angle": "Giữ trục ngang của lát cắt",
+      "subject": "Vệt vàng phản xạ",
+      "anchor": "Mặt đầu dò",
+      "rest": "Giữ nguyên tỷ lệ trong cú lia.",
+      "hits": [
+        152,
+        165,
+        177,
+        181,
+        184
+      ],
+      "rhythm": "song-ve"
+    },
+    {
+      "id": "06-theo-tin-hieu",
+      "in": 190,
+      "out": 239,
+      "move": "tracking",
+      "goal": "Nối điểm thu và màn hình qua cùng sợi dây.",
+      "framing": "Từ lát cắt đến cận máy",
+      "angle": "Giữ trục ngang của lát cắt",
+      "subject": "Điểm sáng trong đầu dò, dây và cổng màn hình",
+      "anchor": "Tuyến đầu dò tới cổng",
+      "rest": "Hãm cú lia đúng lúc tín hiệu vào cổng. Giữ cỡ để thấy điểm sáng chạy vào trong máy.",
+      "hits": [
+        190,
+        202,
+        215,
+        228
+      ],
+      "rhythm": "tin-hieu-trong-day"
+    },
+    {
+      "id": "07-anh-hien-len",
+      "in": 239,
+      "out": 279,
+      "move": "match-cut",
+      "goal": "Cho ảnh siêu âm thành hình rồi nối vào ô dưới.",
+      "framing": "Cận mặt màn hình, giữ kết quả trước chỗ cắt",
+      "angle": "Giữ trục ngang của lát cắt",
+      "subject": "Ảnh xám xuất hiện",
+      "anchor": "Tâm vùng ảnh, cùng hướng và tọa độ với ô dưới",
+      "rest": "Tiến đều trong khi ảnh mở theo các nhấn quét. Khóa cỡ khi ảnh đầy trước chỗ cắt.",
+      "hits": [
+        239,
+        246,
+        253,
+        260,
+        273
+      ],
+      "rhythm": "man-hinh-hien-anh"
+    },
+    {
+      "id": "08-be-dap-hai-nam",
+      "in": 279,
+      "out": 406,
+      "move": "push-in",
+      "goal": "Thấy bé đạp cùng lúc trong hai ô theo hai cụm 2–5.",
+      "framing": "Cả hai ô tiến nhẹ một nấc ở từng cú đạp, giữ cỡ cảnh giữa các cụm.",
+      "angle": "Mặt cắt nghiêng và màn hình chính diện",
+      "subject": "Hai cú, nghỉ, năm cú nhanh gấp đôi.",
+      "anchor": "Trọng tâm giữa hai ô, dẫn nhẹ về phía chân khi duỗi.",
+      "rest": "Giữ cỡ cảnh mới giữa các cú đạp và sau cú cuối. Hai ô, chữ và minh họa cùng đi theo camera.",
+      "hits": [
+        279,
+        317,
+        330,
+        355,
+        361,
+        368,
+        374,
+        380
+      ]
+    }
+  ],
+  "review_frames": [
+    0,
+    25,
+    32,
+    50,
+    51,
+    59,
+    67,
+    68,
+    69,
+    78,
+    88,
+    89,
+    91,
+    95,
+    100,
+    101,
+    103,
+    106,
+    107,
+    108,
+    110,
+    111,
+    112,
+    113,
+    114,
+    116,
+    117,
+    119,
+    127,
+    134,
+    137,
+    145,
+    149,
+    151,
+    152,
+    154,
+    160,
+    164,
+    165,
+    167,
+    168,
+    172,
+    176,
+    177,
+    179,
+    180,
+    181,
+    183,
+    184,
+    186,
+    190,
+    194,
+    202,
+    207,
+    215,
+    220,
+    228,
+    234,
+    239,
+    245,
+    246,
+    253,
+    259,
+    260,
+    270,
+    276,
+    278,
+    279,
+    302,
+    315,
+    317,
+    319,
+    328,
+    330,
+    332,
+    344,
+    353,
+    355,
+    357,
+    359,
+    361,
+    363,
+    366,
+    368,
+    370,
+    372,
+    374,
+    376,
+    378,
+    380,
+    382,
+    400,
+    405
+  ],
+  "music": {
+    "bpm": 142,
+    "meter": 4,
+    "offset_s": 0,
+    "source_offset_s": 0.061,
+    "seed": 663611
+  },
+  "beat_grid": [
+    {
+      "beat": 0,
+      "frame": 0
+    },
+    {
+      "beat": 1,
+      "frame": 13
+    },
+    {
+      "beat": 2,
+      "frame": 25
+    },
+    {
+      "beat": 3,
+      "frame": 38
+    },
+    {
+      "beat": 4,
+      "frame": 51
+    },
+    {
+      "beat": 5,
+      "frame": 63
+    },
+    {
+      "beat": 6,
+      "frame": 76
+    },
+    {
+      "beat": 7,
+      "frame": 89
+    },
+    {
+      "beat": 8,
+      "frame": 101
+    },
+    {
+      "beat": 9,
+      "frame": 114
+    },
+    {
+      "beat": 10,
+      "frame": 127
+    },
+    {
+      "beat": 11,
+      "frame": 139
+    },
+    {
+      "beat": 12,
+      "frame": 152
+    },
+    {
+      "beat": 13,
+      "frame": 165
+    },
+    {
+      "beat": 14,
+      "frame": 177
+    },
+    {
+      "beat": 15,
+      "frame": 190
+    },
+    {
+      "beat": 16,
+      "frame": 203
+    },
+    {
+      "beat": 17,
+      "frame": 215
+    },
+    {
+      "beat": 18,
+      "frame": 228
+    },
+    {
+      "beat": 19,
+      "frame": 241
+    },
+    {
+      "beat": 20,
+      "frame": 254
+    },
+    {
+      "beat": 21,
+      "frame": 266
+    },
+    {
+      "beat": 22,
+      "frame": 279
+    },
+    {
+      "beat": 23,
+      "frame": 292
+    },
+    {
+      "beat": 24,
+      "frame": 304
+    },
+    {
+      "beat": 25,
+      "frame": 317
+    },
+    {
+      "beat": 26,
+      "frame": 330
+    },
+    {
+      "beat": 27,
+      "frame": 342
+    },
+    {
+      "beat": 28,
+      "frame": 355
+    },
+    {
+      "beat": 29,
+      "frame": 368
+    },
+    {
+      "beat": 30,
+      "frame": 380
+    },
+    {
+      "beat": 31,
+      "frame": 393
+    }
+  ],
+  "accents": {
+    "gel": 26,
+    "layer": [
+      112,
+      127
+    ],
+    "echo_lock": 177,
+    "plug": 228,
+    "rail": [
+      202,
+      215
+    ],
+    "scan_marks": [
+      246,
+      253,
+      260
+    ],
+    "monitor_hold": 270,
+    "pair": 279,
+    "kick_peaks": [
+      317,
+      330,
+      355,
+      361,
+      368,
+      374,
+      380
+    ]
+  },
+  "contact_fx": {
+    "gel_settle": 32,
+    "send": [
+      89,
+      101
+    ],
+    "turn": [
+      149,
+      152
+    ],
+    "catch": [
+      177,
+      190
+    ]
+  },
+  "kick_camera": [
+    {
+      "peak": 317,
+      "lead": 5,
+      "scale": 1.04,
+      "focus": [
+        106.0,
+        159.0
+      ]
+    },
+    {
+      "peak": 330,
+      "lead": 5,
+      "scale": 1.077,
+      "focus": [
+        105.7,
+        158.15
+      ]
+    },
+    {
+      "peak": 355,
+      "lead": 3,
+      "scale": 1.101,
+      "focus": [
+        105.4,
+        157.3
+      ]
+    },
+    {
+      "peak": 361,
+      "lead": 3,
+      "scale": 1.124,
+      "focus": [
+        105.1,
+        156.45
+      ]
+    },
+    {
+      "peak": 368,
+      "lead": 3,
+      "scale": 1.148,
+      "focus": [
+        104.8,
+        155.6
+      ]
+    },
+    {
+      "peak": 374,
+      "lead": 3,
+      "scale": 1.173,
+      "focus": [
+        104.5,
+        154.75
+      ]
+    },
+    {
+      "peak": 380,
+      "lead": 3,
+      "scale": 1.199,
+      "focus": [
+        104.2,
+        153.9
+      ]
+    }
+  ],
+  "camera_shot": {
+    "scope": "full_frame",
+    "approach": "push-in",
+    "screen_anchor": [
+      106.0,
+      159.0
+    ],
+    "shots": [
+      {
+        "peak": 317,
+        "lead": 5,
+        "scale": 1.04,
+        "focus": [
+          106.0,
+          159.0
+        ]
+      },
+      {
+        "peak": 330,
+        "lead": 5,
+        "scale": 1.077,
+        "focus": [
+          105.7,
+          158.15
+        ]
+      },
+      {
+        "peak": 355,
+        "lead": 3,
+        "scale": 1.101,
+        "focus": [
+          105.4,
+          157.3
+        ]
+      },
+      {
+        "peak": 361,
+        "lead": 3,
+        "scale": 1.124,
+        "focus": [
+          105.1,
+          156.45
+        ]
+      },
+      {
+        "peak": 368,
+        "lead": 3,
+        "scale": 1.148,
+        "focus": [
+          104.8,
+          155.6
+        ]
+      },
+      {
+        "peak": 374,
+        "lead": 3,
+        "scale": 1.173,
+        "focus": [
+          104.5,
+          154.75
+        ]
+      },
+      {
+        "peak": 380,
+        "lead": 3,
+        "scale": 1.199,
+        "focus": [
+          104.2,
+          153.9
+        ]
+      }
+    ],
+    "hold_between_kicks": true
+  },
+  "caption_style": {
+    "font": "Nunito pixel hóa, dùng mặt nạ giữ dấu tiếng Việt",
+    "wave": "Chữ trắng viền đen. Phân chiều bằng vệt xanh liền đi xuống và vệt vàng đứt đoạn về đầu dò.",
+    "compare": "Chừa khoảng trống riêng cho mỗi nhãn ở trên ô tương ứng.",
+    "ink": {
+      "fill": "#ffffff",
+      "outline": "#000000"
+    }
+  },
+  "section_camera": {
+    "anchor": [
+      107,
+      153
+    ],
+    "hook": {
+      "from": [
+        118,
+        225,
+        1.1
+      ],
+      "to": [
+        82,
+        147,
+        1.57
+      ],
+      "in": "zoom",
+      "out": "lock"
+    },
+    "wave": {
+      "view": [
+        106,
+        159,
+        1.165
+      ],
+      "in": "wave",
+      "out": "camera_wave_hold"
+    },
+    "echo": {
+      "view": [
+        101,
+        148,
+        1.165
+      ],
+      "in": "echo",
+      "out": "echo_3"
+    },
+    "cable": {
+      "path": [
+        [
+          101,
+          148
+        ],
+        [
+          103,
+          137
+        ],
+        [
+          113,
+          124
+        ],
+        [
+          129,
+          112
+        ],
+        [
+          142,
+          99
+        ]
+      ],
+      "scale": 1.78,
+      "in": "receive",
+      "out": "scan_start",
+      "move_out": "port"
+    },
+    "result": {
+      "screen_anchor": [
+        98.5,
+        204
+      ],
+      "scale": 2.25,
+      "in": "scan_start",
+      "out": "scan_end"
+    }
+  },
+  "camera_audio": [
+    {
+      "id": "lock-rise",
+      "family": "dash-07",
+      "start": "zoom",
+      "duration_frames": 13,
+      "peak_dbfs": -12,
+      "pan": [
+        -0.13,
+        0.02
+      ],
+      "crest": 1.42,
+      "role": "Tiếng lướt dâng vào điểm khóa n63"
+    },
+    {
+      "id": "outward-move",
+      "family": "air-12",
+      "start": "outgoing_second",
+      "duration_frames": 14,
+      "peak_dbfs": -18,
+      "pan": [
+        -0.13,
+        0.04
+      ],
+      "crest": 0.91,
+      "role": "Tiếng lướt ngắn khi máy bám theo sóng xuống"
+    },
+    {
+      "id": "echo-pan",
+      "family": "air-05",
+      "start": "echo",
+      "duration_frames": 13,
+      "peak_dbfs": -17,
+      "pan": [
+        0.12,
+        -0.1
+      ],
+      "crest": 0.76,
+      "role": "Tiếng đáp đảo chiều khi máy lia về đầu dò"
+    },
+    {
+      "id": "wire-sweep",
+      "family": "air-08",
+      "start": "camera_sweep",
+      "end": "camera_sweep_end",
+      "peak_dbfs": -14.4,
+      "pan": [
+        -0.22,
+        0.2
+      ],
+      "crest": 1.28,
+      "role": "Một đường âm đi theo điểm sáng trong dây"
+    },
+    {
+      "id": "screen-push",
+      "family": "phase-09",
+      "start": "port",
+      "duration_frames": 13,
+      "peak_dbfs": -15,
+      "pan": [
+        0.14,
+        0
+      ],
+      "crest": 1.25,
+      "role": "Rít điện ngắn, kết thúc đúng lúc bắt đầu hiện ảnh"
+    },
+    {
+      "id": "picture-match",
+      "family": "phase-05",
+      "start": "camera_match_pickup",
+      "duration_frames": 7,
+      "peak_dbfs": -12.6,
+      "pan": [
+        0.04,
+        0
+      ],
+      "crest": 1.45,
+      "role": "Dẫn vào phách cắt và tiếng bật sẵn có ở ô so sánh"
+    }
+  ],
+  "motion_phrases": [
+    {
+      "id": "song-di",
+      "hits": [
+        {
+          "marker": "out_main",
+          "visual": "phat-vet-xanh",
+          "sound": "wave-motion-out",
+          "frame": 89
+        },
+        {
+          "marker": "out_1",
+          "visual": "nhan-xanh-gan",
+          "sound": "wave-motion-out",
+          "gain_db": -5,
+          "frame": 101
+        },
+        {
+          "marker": "out_2",
+          "visual": "nhan-xanh-giua",
+          "sound": "wave-motion-out",
+          "gain_db": -4,
+          "frame": 108
+        },
+        {
+          "marker": "out_3",
+          "visual": "nhan-xanh-xa",
+          "sound": "wave-motion-out",
+          "gain_db": -3,
+          "frame": 114
+        }
+      ]
+    },
+    {
+      "id": "song-ve",
+      "hits": [
+        {
+          "marker": "echo_main",
+          "visual": "vet-vang-sau-phan-xa",
+          "sound": "wave-motion-return",
+          "frame": 152
+        },
+        {
+          "marker": "echo_second",
+          "visual": "nhan-vang-tren-duong-ve",
+          "sound": "wave-motion-return",
+          "gain_db": -3,
+          "frame": 165
+        },
+        {
+          "marker": "echo_1",
+          "visual": "nhan-vang-xa",
+          "sound": "wave-motion-return",
+          "gain_db": -5,
+          "frame": 177
+        },
+        {
+          "marker": "echo_2",
+          "visual": "nhan-vang-giua",
+          "sound": "wave-motion-return",
+          "gain_db": -4,
+          "frame": 181
+        },
+        {
+          "marker": "echo_3",
+          "visual": "nhan-vang-gan-dau-do",
+          "sound": "wave-motion-return",
+          "gain_db": -2,
+          "frame": 184
+        }
+      ]
+    },
+    {
+      "id": "tin-hieu-trong-day",
+      "hits": [
+        {
+          "marker": "cable_start",
+          "visual": "xung-roi-dau-do",
+          "sound": "wire-motion-hop",
+          "frame": 202,
+          "gain_db": -1.5
+        },
+        {
+          "marker": "cable_bend",
+          "visual": "xung-qua-khuc-cong",
+          "sound": "wire-motion-hop",
+          "frame": 215,
+          "gain_db": -2.8
+        },
+        {
+          "marker": "port",
+          "visual": "cong-nhan-tin-hieu",
+          "sound": "screen-motion-lock",
+          "frame": 228,
+          "gain_db": -2.2
+        }
+      ]
+    },
+    {
+      "id": "man-hinh-hien-anh",
+      "hits": [
+        {
+          "marker": "scan_start",
+          "visual": "bat-dau-quet",
+          "sound": "screen-motion-scan",
+          "frame": 239,
+          "gain_db": -2.2
+        },
+        {
+          "marker": "scan_one",
+          "visual": "quet-phan-tren",
+          "sound": "screen-motion-scan",
+          "frame": 246,
+          "gain_db": -3.4
+        },
+        {
+          "marker": "scan_two",
+          "visual": "quet-phan-duoi",
+          "sound": "screen-motion-scan",
+          "frame": 253,
+          "gain_db": -2.8
+        },
+        {
+          "marker": "scan_end",
+          "visual": "hien-du-anh",
+          "sound": "screen-motion-lock",
+          "frame": 260,
+          "gain_db": 0.1
+        }
+      ]
+    },
+    {
+      "id": "cum-dap-1",
+      "hits": [
+        {
+          "marker": "kick_1_1",
+          "frame": 317,
+          "beat": 25,
+          "visual": "duoi-chan",
+          "pose": 15,
+          "pose_start": 312,
+          "pose_hold": 318,
+          "pose_end": 323,
+          "impact": 1,
+          "burst_frames": 9,
+          "audio": {
+            "preset": "single",
+            "pitch_ratio": 1.0,
+            "gain_db": 0.45,
+            "zoom_sample": "fabric-08"
+          }
+        },
+        {
+          "marker": "kick_1_2",
+          "frame": 330,
+          "beat": 26,
+          "visual": "duoi-chan",
+          "pose": 17,
+          "pose_start": 325,
+          "pose_hold": 331,
+          "pose_end": 336,
+          "impact": 2,
+          "burst_frames": 9,
+          "audio": {
+            "preset": "third",
+            "pitch_ratio": 0.944,
+            "gain_db": 0.85,
+            "zoom_sample": "dash-10"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cum-dap-2",
+      "hits": [
+        {
+          "marker": "kick_2_1",
+          "frame": 355,
+          "beat": 28,
+          "visual": "duoi-chan",
+          "pose": 12,
+          "pose_start": 352,
+          "pose_hold": 356,
+          "pose_end": 358,
+          "impact": 0,
+          "burst_frames": 6,
+          "audio": {
+            "preset": "primo",
+            "pitch_ratio": 1.059,
+            "gain_db": 0.24,
+            "zoom_sample": "fabric-06"
+          }
+        },
+        {
+          "marker": "kick_2_2",
+          "frame": 361,
+          "beat": 28.5,
+          "visual": "duoi-chan",
+          "pose": 14,
+          "pose_start": 358,
+          "pose_hold": 362,
+          "pose_end": 364,
+          "impact": 1,
+          "burst_frames": 6,
+          "audio": {
+            "preset": "second",
+            "pitch_ratio": 0.98,
+            "gain_db": 0.34,
+            "zoom_sample": "dash-04"
+          }
+        },
+        {
+          "marker": "kick_2_3",
+          "frame": 368,
+          "beat": 29,
+          "visual": "duoi-chan",
+          "pose": 13,
+          "pose_start": 365,
+          "pose_hold": 369,
+          "pose_end": 371,
+          "impact": 1,
+          "burst_frames": 6,
+          "audio": {
+            "preset": "primo",
+            "pitch_ratio": 1.19,
+            "gain_db": 0.48,
+            "zoom_sample": "fabric-10"
+          }
+        },
+        {
+          "marker": "kick_2_4",
+          "frame": 374,
+          "beat": 29.5,
+          "visual": "duoi-chan",
+          "pose": 15,
+          "pose_start": 371,
+          "pose_hold": 375,
+          "pose_end": 377,
+          "impact": 2,
+          "burst_frames": 6,
+          "audio": {
+            "preset": "second",
+            "pitch_ratio": 1.122,
+            "gain_db": 0.65,
+            "zoom_sample": "dash-03"
+          }
+        },
+        {
+          "marker": "kick_2_5",
+          "frame": 380,
+          "beat": 30,
+          "visual": "duoi-chan",
+          "pose": 17,
+          "pose_start": 377,
+          "pose_hold": 381,
+          "pose_end": 386,
+          "impact": 3,
+          "burst_frames": 9,
+          "audio": {
+            "preset": "third",
+            "pitch_ratio": 1.0,
+            "gain_db": 1.05,
+            "zoom_sample": "dash-07"
+          }
+        }
+      ]
+    }
+  ],
+  "mix_focus": "Hai cụm đạp rõ trên nhạc, có bảy cú bật và bảy tiếng lướt.",
+  "tissue_callouts": {
+    "in": "tissue_label_in",
+    "out": "tissue_label_out",
+    "fade_frames": 4,
+    "labels": [
+      {
+        "text": "Da",
+        "xy": [
+          27,
+          114
+        ],
+        "width": 33,
+        "lead": [
+          38,
+          129
+        ],
+        "anchor_x": 47,
+        "depth": 5
+      },
+      {
+        "text": "Mỡ dưới da",
+        "xy": [
+          110,
+          121
+        ],
+        "width": 61,
+        "lead": [
+          138,
+          136
+        ],
+        "anchor_x": 151,
+        "depth": 23.8
+      },
+      {
+        "text": "Buồng ối",
+        "xy": [
+          28,
+          275
+        ],
+        "width": 57,
+        "lead": [
+          85,
+          283
+        ],
+        "elbow": [
+          94,
+          283
+        ],
+        "point": [
+          92,
+          248
+        ]
+      }
+    ]
+  },
+  "scale_reveals": [
+    {
+      "shot": "04-song-di",
+      "at": "tissue_label_full",
+      "scale": "Mặt cắt nông của thành bụng",
+      "anchor": "Mặt đầu dò áp lên bụng",
+      "reveals": "Da và mỡ dưới da nằm ở thành bụng. Buồng ối là khoảng chứa nước ối quanh bé.",
+      "action": "Sóng đi qua các lớp ở đầu cảnh. Nhãn định vị da và mỡ tại hai điểm tĩnh ngoài vùng sóng.",
+      "labels": [
+        "Da",
+        "Mỡ dưới da",
+        "Buồng ối"
+      ],
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8058126/",
+        "https://www.fda.gov/radiation-emitting-products/medical-imaging/ultrasound-imaging",
+        "https://my.clevelandclinic.org/health/body/amniotic-sac"
+      ],
+      "frame": 111
+    }
+  ],
+  "probe_match": {
+    "face": [
+      82,
+      148
+    ],
+    "stem": [
+      87,
+      67
+    ],
+    "face_width": 51,
+    "goal": "Khớp cỡ và điểm chạm giữa cảnh ngoài và mặt cắt."
+  }
+}

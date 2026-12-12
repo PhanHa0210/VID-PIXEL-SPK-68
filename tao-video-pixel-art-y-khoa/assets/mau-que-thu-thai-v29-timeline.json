@@ -1,0 +1,1082 @@
+{
+  "camera_foley": [
+    {
+      "at": 13,
+      "sample": "tap-ui-05",
+      "gain": -6.0,
+      "pan": 0.07,
+      "length": 0.067
+    },
+    {
+      "at": 19,
+      "sample": "chip-08",
+      "gain": -5.8,
+      "pan": -0.05,
+      "length": 0.075
+    },
+    {
+      "at": 35,
+      "sample": "fabric-10",
+      "gain": -3.3,
+      "pan": -0.11,
+      "length": 0.135
+    },
+    {
+      "at": 40,
+      "sample": "chip-03",
+      "gain": -3.1,
+      "pan": 0.07,
+      "length": 0.085
+    },
+    {
+      "at": 58,
+      "sample": "dash-07",
+      "gain": -2.9,
+      "pan": -0.04,
+      "length": 0.162
+    },
+    {
+      "at": 64,
+      "sample": "drop-03",
+      "gain": 0.9,
+      "pan": 0.025,
+      "length": 0.15
+    },
+    {
+      "at": 71,
+      "sample": "gel-09",
+      "gain": -4.2,
+      "pan": 0.11,
+      "length": 0.1
+    },
+    {
+      "at": 77,
+      "sample": "wick-12",
+      "gain": -4.45,
+      "pan": -0.1,
+      "length": 0.091
+    },
+    {
+      "at": 80,
+      "sample": "air-08",
+      "gain": -2.2,
+      "pan": -0.065,
+      "length": 0.25
+    },
+    {
+      "at": 87,
+      "sample": "fabric-11",
+      "gain": -5.2,
+      "pan": 0.08,
+      "length": 0.126
+    },
+    {
+      "at": 96,
+      "sample": "tap-ui-11",
+      "gain": 0.25,
+      "pan": 0.02,
+      "length": 0.071
+    },
+    {
+      "at": 103,
+      "sample": "phase-05",
+      "gain": -3.15,
+      "pan": 0.07,
+      "length": 0.145
+    },
+    {
+      "at": 109,
+      "sample": "wick-08",
+      "gain": 0.0,
+      "pan": -0.09,
+      "length": 0.142
+    },
+    {
+      "at": 112,
+      "sample": "gel-04",
+      "gain": -3.8,
+      "pan": 0.08,
+      "length": 0.087
+    },
+    {
+      "at": 116,
+      "sample": "wick-04",
+      "gain": -2,
+      "pan": -0.055,
+      "length": 0.11
+    },
+    {
+      "at": 119,
+      "sample": "gel-13",
+      "gain": -1.5,
+      "pan": 0.07,
+      "length": 0.093
+    },
+    {
+      "at": 125,
+      "sample": "wick-14",
+      "gain": -0.5,
+      "pan": -0.065,
+      "length": 0.146
+    },
+    {
+      "at": 129,
+      "sample": "drop-07",
+      "gain": -2.9,
+      "pan": 0.085,
+      "length": 0.081
+    },
+    {
+      "at": 167,
+      "sample": "air-12",
+      "gain": -2.55,
+      "pan": 0.07,
+      "length": 0.215
+    },
+    {
+      "at": 174,
+      "sample": "chip-09",
+      "gain": -3.75,
+      "pan": -0.04,
+      "length": 0.068
+    },
+    {
+      "at": 193,
+      "sample": "latch-06",
+      "gain": -2.8,
+      "pan": 0.035,
+      "length": 0.09
+    },
+    {
+      "at": 209,
+      "sample": "tap-ui-07",
+      "gain": -5.1,
+      "pan": 0.05,
+      "length": 0.07
+    },
+    {
+      "at": 225,
+      "sample": "bell-soft-01",
+      "gain": -3.0,
+      "pan": -0.03,
+      "length": 0.15
+    },
+    {
+      "at": 270,
+      "sample": "gel-08",
+      "gain": -3.35,
+      "pan": -0.06,
+      "length": 0.11
+    },
+    {
+      "at": 283,
+      "sample": "tap-ui-05",
+      "gain": -4.5,
+      "pan": 0.08,
+      "length": 0.066
+    },
+    {
+      "at": 296,
+      "sample": "bell-soft-03",
+      "gain": -2.25,
+      "pan": -0.035,
+      "length": 0.16
+    },
+    {
+      "at": 399,
+      "sample": "gate-08",
+      "gain": -3.8,
+      "pan": 0.06,
+      "length": 0.098
+    },
+    {
+      "at": 431,
+      "sample": "glass-03",
+      "gain": -2.8,
+      "pan": 0.08,
+      "length": 0.145
+    },
+    {
+      "at": 482,
+      "sample": "air-05",
+      "gain": -3.4,
+      "pan": 0.06,
+      "length": 0.18
+    },
+    {
+      "at": 489,
+      "sample": "fabric-08",
+      "gain": -2.9,
+      "pan": -0.09,
+      "length": 0.145
+    }
+  ],
+  "contrast_explanation": {
+    "in": 321,
+    "out": 392,
+    "fact": "Que có sẵn kháng thể gắn hạt màu. T chỉ giữ được phức hợp mang hCG.",
+    "sources": [
+      "https://www.accessdata.fda.gov/cdrh_docs/pdf21/K210341.pdf#page=7"
+    ]
+  },
+  "fps": 30,
+  "frames": 585,
+  "canvas": [
+    1080,
+    1920
+  ],
+  "markers": {
+    "open": 0,
+    "hook_result": 13,
+    "hook_echo": 19,
+    "dip_in": 35,
+    "text_up": 35,
+    "line_clear": 40,
+    "line_away": 45,
+    "drop": 47,
+    "fall": 58,
+    "dip_touch": 64,
+    "dip_ripple": 71,
+    "dip_low": 74,
+    "dip_reply": 77,
+    "push": 80,
+    "zoom_reply": 87,
+    "click": 96,
+    "optic_change": 103,
+    "cutaway": 106,
+    "wet": 109,
+    "wet_echo": 112,
+    "wet_again": 116,
+    "wet_three": 119,
+    "wet_four": 125,
+    "wet_tail": 129,
+    "reagent": 148,
+    "zoom_pores": 167,
+    "pore_whoosh": 167,
+    "pore_reply": 174,
+    "micro": 193,
+    "pore_lock": 193,
+    "meet": 209,
+    "attach": 225,
+    "rise": 244,
+    "capture": 270,
+    "capture_more": 276,
+    "capture_many": 283,
+    "t_visible": 296,
+    "route_c": 392,
+    "transfer_reply": 399,
+    "c_visible": 431,
+    "return": 476,
+    "pull_reply": 482,
+    "loop_rise": 489,
+    "result": 527,
+    "loop_hold": 546,
+    "end": 585,
+    "contrast": 321,
+    "keep_dye": 339,
+    "pass_dye": 354,
+    "contrast_read": 368
+  },
+  "shots": [
+    {
+      "id": "01-que-hai-vach",
+      "in": 0,
+      "out": 35,
+      "move": "locked",
+      "goal": "Mở bằng đúng khung kết quả của vòng lặp.",
+      "framing": "Que phía trên cốc và chữ C, T trên nền bàn",
+      "angle": "Nhìn cùng trục từ đầu nhúng lên các vạch",
+      "subject": "Hai vạch gần đầu cầm",
+      "anchor": "Dấu T và C",
+      "rest": "Giữ chiều giấy, màu vật liệu và vị trí dấu T/C.",
+      "hits": [
+        13,
+        19
+      ]
+    },
+    {
+      "id": "00-nhung-que",
+      "in": 35,
+      "out": 80,
+      "move": "tracking",
+      "goal": "Chữ bay lên, vạch mờ đi, que rơi đúng vào mặt mẫu trong cùng một cảnh.",
+      "framing": "Camera hạ theo que để thấy điểm chạm",
+      "angle": "Nghiêng nhẹ, giữ que thẳng",
+      "subject": "Hai vạch, que thử và cốc mẫu",
+      "anchor": "Chỗ đầu que chạm mặt mẫu",
+      "rest": "Đầu que ngập vừa đến dưới vạch MAX. Cú chạm và gợn nước nghe thành một câu ngắn.",
+      "hits": [
+        40,
+        45,
+        47,
+        58,
+        64,
+        71,
+        74,
+        77
+      ]
+    },
+    {
+      "id": "02-mo-que",
+      "in": 80,
+      "out": 106,
+      "move": "macro-zoom",
+      "goal": "Chụp vào đầu thấm dưới mặt mẫu và mở đúng vùng đó thành mặt cắt.",
+      "framing": "Cận que tới lát cắt",
+      "angle": "Nhìn cùng trục từ đầu nhúng lên các vạch",
+      "subject": "Đầu nhúng và màng",
+      "anchor": "Đầu giấy vừa ngấm nước tiểu",
+      "rest": "Giữ chiều giấy, màu vật liệu và vị trí dấu T/C.",
+      "hits": [
+        87,
+        96,
+        103
+      ]
+    },
+    {
+      "id": "03-dong-mau",
+      "in": 106,
+      "out": 193,
+      "move": "tracking",
+      "goal": "Thấy đầu nhúng, các lớp vật liệu và dòng thấm.",
+      "framing": "Lát cắt từ đầu nhúng lên màng",
+      "angle": "Nhìn cùng trục từ đầu nhúng lên các vạch",
+      "subject": "Mặt trước nước tiểu thấm",
+      "anchor": "Vùng thuốc thử",
+      "rest": "Giữ chiều giấy, màu vật liệu và vị trí dấu T/C.",
+      "hits": [
+        109,
+        148,
+        167
+      ]
+    },
+    {
+      "id": "04-thuoc-thu",
+      "in": 193,
+      "out": 244,
+      "move": "reveal",
+      "goal": "Cho thấy hCG gắn vào kháng thể mang hạt màu.",
+      "framing": "Mô phỏng mức phân tử",
+      "angle": "Nhìn cùng trục từ đầu nhúng lên các vạch",
+      "subject": "hCG và kháng thể đánh dấu",
+      "anchor": "Vùng thuốc thử",
+      "rest": "Giữ chiều giấy, màu vật liệu và vị trí dấu T/C.",
+      "hits": [
+        193,
+        209,
+        225
+      ]
+    },
+    {
+      "id": "05-vach-t",
+      "in": 244,
+      "out": 321,
+      "move": "tracking",
+      "goal": "Thấy vùng T giữ phức hợp và tích màu.",
+      "framing": "Cận màng tại vạch T",
+      "angle": "Nhìn cùng trục từ đầu nhúng lên các vạch",
+      "subject": "Kháng thể giữ và phức hợp",
+      "anchor": "Dấu T",
+      "rest": "Giữ chiều giấy, màu vật liệu và vị trí dấu T/C.",
+      "hits": [
+        270,
+        276,
+        283,
+        296
+      ]
+    },
+    {
+      "id": "05b-co-va-khong-hcg",
+      "in": 321,
+      "out": 392,
+      "move": "match-cut",
+      "goal": "Giải thích vì sao hạt màu có sẵn trong cả hai trường hợp mà chỉ một bên hiện vạch T.",
+      "framing": "Hai khung phân tử cạnh nhau",
+      "angle": "Cùng góc nhìn và hướng dòng mẫu",
+      "subject": "Kháng thể mang hạt màu, hCG và kháng thể cố định tại T",
+      "anchor": "Cùng mốc T trong cả hai ô",
+      "rest": "Bên có hCG giữ màu; bên không có hCG để thuốc thử đi qua vùng T.",
+      "hits": [
+        339,
+        354,
+        368
+      ]
+    },
+    {
+      "id": "06-vach-c",
+      "in": 392,
+      "out": 476,
+      "move": "reveal",
+      "goal": "Nhìn sự hình thành của vạch kiểm tra C.",
+      "framing": "Lát cắt dọc, giữ vạch T",
+      "angle": "Nhìn cùng trục từ đầu nhúng lên các vạch",
+      "subject": "Vạch C ở phía trên T",
+      "anchor": "Dấu C",
+      "rest": "Giữ chiều giấy, màu vật liệu và vị trí dấu T/C.",
+      "hits": [
+        431
+      ]
+    },
+    {
+      "id": "07-tro-ve",
+      "in": 476,
+      "out": 585,
+      "move": "pull-out",
+      "goal": "Que có hai vạch bay lên từ cốc và trở lại đúng khung mở đầu.",
+      "framing": "Trở về cận que trên mặt bàn",
+      "angle": "Nhìn cùng trục từ đầu nhúng lên các vạch",
+      "subject": "Hai vạch T và C",
+      "anchor": "Đầu que và cốc trong khung mở đầu",
+      "rest": "Giữ chiều giấy, màu vật liệu và vị trí dấu T/C.",
+      "hits": [
+        489,
+        527,
+        546
+      ]
+    }
+  ],
+  "review_frames": [
+    0,
+    13,
+    17,
+    19,
+    34,
+    35,
+    45,
+    57,
+    58,
+    64,
+    71,
+    74,
+    77,
+    79,
+    80,
+    92,
+    96,
+    103,
+    105,
+    106,
+    109,
+    112,
+    116,
+    119,
+    125,
+    129,
+    148,
+    149,
+    174,
+    192,
+    193,
+    209,
+    218,
+    225,
+    243,
+    244,
+    270,
+    276,
+    282,
+    283,
+    296,
+    320,
+    321,
+    339,
+    340,
+    354,
+    356,
+    368,
+    369,
+    391,
+    392,
+    431,
+    433,
+    475,
+    476,
+    489,
+    527,
+    530,
+    546,
+    584
+  ],
+  "motion_phrases": [
+    {
+      "id": "nhung-que",
+      "hits": [
+        {
+          "marker": "dip_touch",
+          "visual": "dau-que-cham-mat-nuoc",
+          "sound": "gel-contact",
+          "gain_db": 2.8,
+          "frame": 64
+        },
+        {
+          "marker": "dip_ripple",
+          "visual": "nuoc-goi-song-hai-ben",
+          "sound": "wave-motion-return",
+          "gain_db": -4.5,
+          "frame": 71
+        },
+        {
+          "marker": "dip_low",
+          "visual": "dau-que-ngap-nhe",
+          "sound": "wave-motion-out",
+          "gain_db": -2.1,
+          "frame": 74
+        },
+        {
+          "marker": "dip_reply",
+          "visual": "hai-hat-nuoc-nho",
+          "sound": "wave-motion-return",
+          "gain_db": -4.3,
+          "frame": 77
+        }
+      ]
+    },
+    {
+      "id": "tham-mau",
+      "hits": [
+        {
+          "marker": "wet",
+          "visual": "vung-tham-mo",
+          "sound": "wave-motion-out",
+          "gain_db": 1.0,
+          "frame": 109
+        },
+        {
+          "marker": "wet_again",
+          "visual": "hat-mau-di",
+          "sound": "wave-motion-out",
+          "gain_db": -1.8,
+          "frame": 116
+        },
+        {
+          "marker": "wet_three",
+          "visual": "vet-tham-lan-tiep",
+          "sound": "wire-motion-hop",
+          "gain_db": -3.4,
+          "frame": 119
+        },
+        {
+          "marker": "wet_four",
+          "visual": "vet-tham-lan-het-dau",
+          "sound": "wave-motion-out",
+          "gain_db": -0.6,
+          "frame": 125
+        },
+        {
+          "marker": "reagent",
+          "visual": "thuoc-thu-di-theo",
+          "sound": "wire-motion-hop",
+          "gain_db": -2.0,
+          "frame": 148
+        }
+      ]
+    },
+    {
+      "id": "gan-hcg",
+      "hits": [
+        {
+          "marker": "meet",
+          "visual": "hcg-gap-khang-the",
+          "sound": "screen-motion-scan",
+          "gain_db": -1.2,
+          "frame": 209
+        },
+        {
+          "marker": "attach",
+          "visual": "hcg-gan-vao",
+          "sound": "wire-motion-hop",
+          "gain_db": 0.2,
+          "frame": 225
+        },
+        {
+          "marker": "capture",
+          "visual": "phuc-hop-dung-lai",
+          "sound": "wire-motion-hop",
+          "gain_db": 1.0,
+          "frame": 270
+        },
+        {
+          "marker": "capture_more",
+          "visual": "tich-mau",
+          "sound": "wave-motion-return",
+          "gain_db": -1.8,
+          "frame": 276
+        },
+        {
+          "marker": "capture_many",
+          "visual": "tich-mau-tiep",
+          "sound": "wave-motion-return",
+          "gain_db": -1.0,
+          "frame": 283
+        }
+      ]
+    },
+    {
+      "id": "doc-vach",
+      "hits": [
+        {
+          "marker": "t_visible",
+          "visual": "t-nhan-mau",
+          "sound": "screen-motion-lock",
+          "gain_db": 2.0,
+          "frame": 296
+        },
+        {
+          "marker": "c_visible",
+          "visual": "c-nhan-mau",
+          "sound": "screen-motion-lock",
+          "gain_db": 1.5,
+          "frame": 431
+        },
+        {
+          "marker": "result",
+          "visual": "doc-hai-vach",
+          "sound": "screen-motion-lock",
+          "gain_db": 0.4,
+          "frame": 527
+        }
+      ]
+    }
+  ],
+  "scale_reveals": [
+    {
+      "shot": "01-que-hai-vach",
+      "at": "hook_result",
+      "scale": "Que nhìn bằng mắt",
+      "anchor": "Dấu T/C",
+      "reveals": "Hai vạch màu riêng",
+      "action": "Dừng để quan sát hai vạch",
+      "sources": [
+        "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K240242.pdf#page=6"
+      ],
+      "frame": 13
+    },
+    {
+      "shot": "03-dong-mau",
+      "at": "wet",
+      "scale": "Mặt cắt vật liệu",
+      "anchor": "Đầu nhúng",
+      "reveals": "Mẫu thấm qua vật liệu xốp theo chiều lên",
+      "action": "Mở mặt cắt và cho đầu mẫu lan dần",
+      "sources": [
+        "https://www.fhi360.org/wp-content/uploads/drupal/documents/resource-guidance-procurement-pregnancy-tests.pdf#page=57",
+        "https://www.accessdata.fda.gov/cdrh_docs/pdf21/K210341.pdf#page=7"
+      ],
+      "frame": 109
+    },
+    {
+      "shot": "04-thuoc-thu",
+      "at": "attach",
+      "scale": "Mô phỏng phân tử",
+      "anchor": "Vùng thuốc thử",
+      "reveals": "hCG gắn với kháng thể mang hạt màu",
+      "action": "Cho hạt trong dòng chuyển thành phức hợp",
+      "sources": [
+        "https://www.accessdata.fda.gov/cdrh_docs/pdf21/K210341.pdf#page=7"
+      ],
+      "frame": 225
+    },
+    {
+      "shot": "05-vach-t",
+      "at": "capture",
+      "scale": "Chỗ giữ tại T",
+      "anchor": "Vạch T",
+      "reveals": "Kháng thể cố định giữ phức hợp mang hạt màu ở T",
+      "action": "Cho hạt dừng ở T và vạch đậm dần",
+      "sources": [
+        "https://www.accessdata.fda.gov/cdrh_docs/pdf21/K210341.pdf#page=7"
+      ],
+      "frame": 270
+    }
+  ],
+  "music": {
+    "bpm": 140,
+    "meter": 4,
+    "source_offset_s": 0,
+    "offset_s": 0,
+    "seed": 655811,
+    "key": "D major",
+    "channels": {
+      "pulse1": 0.13,
+      "pulse2": 1,
+      "bass": 1,
+      "drums": 1
+    },
+    "mood": "Town / daily life",
+    "bars": 16
+  },
+  "beat_grid": [
+    {
+      "beat": 0,
+      "frame": 0
+    },
+    {
+      "beat": 1,
+      "frame": 13
+    },
+    {
+      "beat": 2,
+      "frame": 26
+    },
+    {
+      "beat": 3,
+      "frame": 39
+    },
+    {
+      "beat": 4,
+      "frame": 51
+    },
+    {
+      "beat": 5,
+      "frame": 64
+    },
+    {
+      "beat": 6,
+      "frame": 77
+    },
+    {
+      "beat": 7,
+      "frame": 90
+    },
+    {
+      "beat": 8,
+      "frame": 103
+    },
+    {
+      "beat": 9,
+      "frame": 116
+    },
+    {
+      "beat": 10,
+      "frame": 129
+    },
+    {
+      "beat": 11,
+      "frame": 141
+    },
+    {
+      "beat": 12,
+      "frame": 154
+    },
+    {
+      "beat": 13,
+      "frame": 167
+    },
+    {
+      "beat": 14,
+      "frame": 180
+    },
+    {
+      "beat": 15,
+      "frame": 193
+    },
+    {
+      "beat": 16,
+      "frame": 206
+    },
+    {
+      "beat": 17,
+      "frame": 219
+    },
+    {
+      "beat": 18,
+      "frame": 231
+    },
+    {
+      "beat": 19,
+      "frame": 244
+    },
+    {
+      "beat": 20,
+      "frame": 257
+    },
+    {
+      "beat": 21,
+      "frame": 270
+    },
+    {
+      "beat": 22,
+      "frame": 283
+    },
+    {
+      "beat": 23,
+      "frame": 296
+    },
+    {
+      "beat": 24,
+      "frame": 309
+    },
+    {
+      "beat": 25,
+      "frame": 321
+    },
+    {
+      "beat": 26,
+      "frame": 334
+    },
+    {
+      "beat": 27,
+      "frame": 347
+    },
+    {
+      "beat": 28,
+      "frame": 360
+    },
+    {
+      "beat": 29,
+      "frame": 373
+    },
+    {
+      "beat": 30,
+      "frame": 386
+    },
+    {
+      "beat": 31,
+      "frame": 399
+    },
+    {
+      "beat": 32,
+      "frame": 411
+    },
+    {
+      "beat": 33,
+      "frame": 424
+    },
+    {
+      "beat": 34,
+      "frame": 437
+    },
+    {
+      "beat": 35,
+      "frame": 450
+    },
+    {
+      "beat": 36,
+      "frame": 463
+    },
+    {
+      "beat": 37,
+      "frame": 476
+    },
+    {
+      "beat": 38,
+      "frame": 489
+    },
+    {
+      "beat": 39,
+      "frame": 501
+    },
+    {
+      "beat": 40,
+      "frame": 514
+    },
+    {
+      "beat": 41,
+      "frame": 527
+    },
+    {
+      "beat": 42,
+      "frame": 540
+    },
+    {
+      "beat": 43,
+      "frame": 553
+    },
+    {
+      "beat": 44,
+      "frame": 566
+    },
+    {
+      "beat": 45,
+      "frame": 579
+    }
+  ],
+  "pop_cues": [
+    {
+      "marker": "dip_touch",
+      "frame": 64,
+      "kind": "water",
+      "hz": 146.83,
+      "strength": 1.0,
+      "pan": -0.02,
+      "texture": "drop-03"
+    },
+    {
+      "marker": "dip_ripple",
+      "frame": 71,
+      "kind": "water",
+      "hz": 329.63,
+      "strength": 0.58,
+      "pan": 0.11,
+      "texture": "gel-09"
+    },
+    {
+      "marker": "dip_reply",
+      "frame": 77,
+      "kind": "water",
+      "hz": 440,
+      "strength": 0.5,
+      "pan": -0.1,
+      "texture": "wick-12"
+    },
+    {
+      "marker": "wet",
+      "frame": 109,
+      "kind": "wick",
+      "hz": 293.66,
+      "strength": 0.84,
+      "pan": -0.1,
+      "texture": "wick-08"
+    },
+    {
+      "marker": "wet_echo",
+      "frame": 112,
+      "kind": "wick",
+      "hz": 369.99,
+      "strength": 0.56,
+      "pan": 0.1,
+      "texture": "gel-04"
+    },
+    {
+      "marker": "wet_again",
+      "frame": 116,
+      "kind": "wick",
+      "hz": 440,
+      "strength": 0.64,
+      "pan": -0.06,
+      "texture": "wick-04"
+    },
+    {
+      "marker": "wet_three",
+      "frame": 119,
+      "kind": "wick",
+      "hz": 493.88,
+      "strength": 0.69,
+      "pan": 0.1,
+      "texture": "gel-13"
+    },
+    {
+      "marker": "wet_four",
+      "frame": 125,
+      "kind": "wick",
+      "hz": 587.33,
+      "strength": 0.84,
+      "pan": -0.06,
+      "texture": "wick-14"
+    },
+    {
+      "marker": "wet_tail",
+      "frame": 129,
+      "kind": "wick",
+      "hz": 440,
+      "strength": 0.52,
+      "pan": 0.08,
+      "texture": "drop-07"
+    },
+    {
+      "marker": "reagent",
+      "frame": 148,
+      "kind": "wick",
+      "hz": 369.99,
+      "strength": 0.71,
+      "pan": 0.02,
+      "texture": "wick-11"
+    },
+    {
+      "marker": "attach",
+      "frame": 225,
+      "kind": "plink",
+      "hz": 587.33,
+      "strength": 0.84,
+      "pan": 0.01,
+      "texture": "bell-soft-01"
+    },
+    {
+      "marker": "capture",
+      "frame": 270,
+      "kind": "plink",
+      "hz": 293.66,
+      "strength": 0.61,
+      "pan": -0.08,
+      "texture": "gel-08"
+    },
+    {
+      "marker": "capture_more",
+      "frame": 276,
+      "kind": "plink",
+      "hz": 369.99,
+      "strength": 0.6,
+      "pan": -0.02,
+      "texture": "gate-08"
+    },
+    {
+      "marker": "capture_many",
+      "frame": 283,
+      "kind": "plink",
+      "hz": 440,
+      "strength": 0.69,
+      "pan": 0.11,
+      "texture": "tap-ui-05"
+    },
+    {
+      "marker": "t_visible",
+      "frame": 296,
+      "kind": "mark",
+      "hz": 587.33,
+      "strength": 0.99,
+      "pan": -0.035,
+      "texture": "bell-soft-03"
+    },
+    {
+      "marker": "c_visible",
+      "frame": 431,
+      "kind": "mark",
+      "hz": 739.99,
+      "strength": 0.89,
+      "pan": 0.085,
+      "texture": "glass-03"
+    },
+    {
+      "marker": "keep_dye",
+      "kind": "plink",
+      "hz": 587.33,
+      "strength": 0.87,
+      "pan": -0.11,
+      "texture": "tap-ui-05",
+      "frame": 339
+    },
+    {
+      "marker": "pass_dye",
+      "kind": "wick",
+      "hz": 369.99,
+      "strength": 0.63,
+      "pan": 0.11,
+      "texture": "wick-04",
+      "frame": 354
+    }
+  ],
+  "caption_revision": "Dấu nặng cách thân ít nhất ba hàng pixel gốc ở tựa và nhãn. Tựa kết quả được tăng cỡ.",
+  "caption_changes": {
+    "first_frame": "Nước tiểu",
+    "result": {
+      "title": [
+        "Hai vạch C và T",
+        "Que báo có thai"
+      ],
+      "below_comparison": "Que 2 vạch - Báo có thai",
+      "first_frame": 354,
+      "opening_closing_title_top_px": [
+        220,
+        360
+      ]
+    },
+    "only_positive_T_highlights": [
+      "keep_dye",
+      "contrast_read"
+    ],
+    "sources": [
+      "https://www.fda.gov/medical-devices/home-use-tests/pregnancy",
+      "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K240242.pdf#page=4"
+    ]
+  }
+}

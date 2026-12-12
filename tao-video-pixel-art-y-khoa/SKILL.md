@@ -1,0 +1,67 @@
+---
+name: tao-video-pixel-art-y-khoa
+description: Dựng video pixel art dọc tiếng Việt cho sản phụ khoa, thai kỳ và hậu sản. Dùng Macro-to-Micro để giải thích cơ chế qua mặt cắt, nhiều cấp quan sát, chuyển động giải phẫu, chữ và âm thanh theo hành động. Mặc định không lồng tiếng.
+---
+
+# Video pixel art sản phụ khoa
+
+Tạo một video giải thích bằng hành động nhìn thấy được. Mặc định dọc 1080 × 1920, 30 fps, chữ tiếng Việt. **Mặc định chỉ nhạc và hiệu ứng âm thanh, có thể hiểu nội dung khi tắt tiếng.** Đọc quy trình VieNeu khi người dùng yêu cầu lời đọc. [Giọng và phụ đề](references/giong-bac-va-phu-de.md)
+
+**Khán giả cố định là phụ nữ Việt Nam 20–35 tuổi, sinh sống và làm việc tại Hà Nội.** Đọc [Audience & Character Direction](../audience-character-direction/SKILL.md) ngay từ lúc chọn ý tưởng. Dùng skill này để chốt tình huống, ngôn ngữ hình ảnh, nhân vật và bối cảnh, kể cả với bài mở bằng sơ đồ hoặc dụng cụ.
+
+**Chuẩn mặc định là [Vòng tránh thai hoạt động thế nào?](references/mau-vong-tranh-thai.md).** Dùng [preset vòng tránh thai](assets/vong-tranh-thai-style.json) cho lưới hình, bảng màu, chữ và điểm xuất phát của bản phối. Mở bằng chủ thể dễ nhận ra, theo một điểm bám vào mặt cắt và cho thấy câu trả lời bằng một kết quả nhìn thấy được. Dựng một luồng hình liên tục khi cùng góc đã cho thấy cơ chế. Dùng hai ô cùng tỷ lệ khi khác biệt giữa hai trạng thái là phần cần giải thích. Chọn thời lượng, nhạc và mật độ theo hành động của từng bài.
+
+## Thứ tự xử lý theo yêu cầu
+
+1. **Nội dung và kịch bản.** Từ tình huống quen thuộc với khán giả, chốt câu hỏi và kiểm cơ chế bằng nguồn y khoa. Dựa vào mẫu mặc định để viết mạch hình, chữ, điểm bám và cơ hội bắt nhịp. Với yêu cầu chỉ viết kịch bản hoặc đọc trước, bàn giao ở bước này. [Luồng nội dung](references/luong-noi-dung.md)
+2. **Phân cảnh.** Với yêu cầu làm video, dùng [Camera & Shot Direction](../camera-shot-direction-pixel-art/SKILL.md) để chọn góc, cấp zoom, điểm neo và phần mỗi cú máy cần cho thấy. Dùng tên hành động để đánh dấu các khoảnh khắc trước khi gán số khung.
+3. **Khóa timeline dựng.** Dùng BGM người dùng đã chọn hoặc tạo bằng `chipgen` theo [hướng dẫn âm thanh](references/am-thanh-tham-chieu.md). Dùng [Rhythmic SFX](../rhythmic-sfx-pixel-art/SKILL.md) để lấy lưới nhịp từ bản nhạc sẽ dùng. Camera & Shot Direction biên dịch timeline với mốc hình, chữ, camera và tiếng chung. Chốt thời lượng ở bước này.
+4. **Vẽ, thử chuyển động và phối.** Tra [thư viện tài sản dùng lại](references/thu-vien-tai-san.md) theo cấu trúc và hành động cần minh họa. Dựng thử đoạn khó theo timeline trước, rồi vẽ toàn bộ cảnh, ghép chữ pixel và phối BGM/SFX. Dùng [quy trình vẽ từng khung](references/ve-chuyen-dong-tung-khung.md) khi cần đổi tư thế hoặc hình thể. Nếu sửa một mốc, cập nhật timeline để hình, camera và tiếng tiếp tục khớp.
+5. **Xuất và kiểm.** Chạy [skill kiểm thử](../kiem-thu-video-pixel-art/SKILL.md) trên chính MP4. Sửa và xuất lại khi phát hiện lỗi về mạch hình, âm, camera, dấu hoặc vùng che social. Bàn giao MP4 cùng những gì người dùng yêu cầu.
+
+## Nguyên tắc cốt lõi — Macro-to-Micro Scientific Visualization
+
+Bắt đầu với một hiện tượng quen thuộc nhìn thấy được. Đi vào đúng vị trí gây ra hiện tượng, mở mặt cắt và làm rõ từng quan hệ dẫn đến kết quả. Trước khi vẽ, mỗi lần đổi cấp quan sát phải có một điểm neo, một điều mới thấy được, một hành động giải thích và nguồn để đối chiếu. Dừng phóng sâu khi đã trả lời được câu hỏi. Áp dụng cùng cách này cho cơ thể, mô, tế bào, thiết bị và các cơ chế vật lý khi phù hợp. [Quy trình Macro-to-Micro và mẫu que thử thai](references/macro-to-micro.md)
+
+Ở khung đầu, cho thấy chủ thể đi cùng tên gọi ngắn như trong mẫu vòng tránh thai. Trước khi chia cảnh, xác định thay đổi nào sẽ trả lời câu hỏi ngay trên hình. Với một cơ chế liền mạch, bám chủ thể trong cùng mặt cắt. Với một khác biệt cần đối chiếu, giữ hai trường hợp cùng góc, tỷ lệ và hướng chuyển động.
+
+**Thử đề tài trước khi chia cảnh.** Chốt một câu trả lời và chọn khoảnh khắc mà người xem có thể nhìn thấy nguyên nhân tạo ra kết quả. Nếu cơ chế chủ yếu hiện ra qua lời giải thích, thử thu hẹp vào một tương tác dễ diễn bằng hình hoặc đề xuất đề tài khác. Sau đó ghi điểm neo, thay đổi và nhãn cho từng mặt cắt. [Cách lên luồng nội dung và kiểm một lượt xem](references/luong-noi-dung.md)
+
+**Bàn giao kịch bản theo diễn biến.** Ghi mạch hình và chữ cần thiết, góc/cỡ cảnh, điểm neo zoom, hiệu ứng hình và các mốc hành động có thể bắt nhịp cho SFX và camera. Bản nội dung dùng tên hành động thay cho số giây, số khung hay vị trí phách. Ở khâu dựng, phân tích BGM đã chọn rồi chốt nhịp và thời lượng theo lưới nhạc, thứ tự cơ chế và thời gian cần để nhìn rõ hành động hoặc đọc chữ. [Mẫu bàn giao](references/luong-noi-dung.md#bàn-giao-kịch-bản-sang-dựng)
+
+**Dùng siêu âm V22 khi cần dựng sóng, tiếng vọng hoặc nhịp chuyển động của thai.** Các cụm đạp và sóng của V22 minh họa cách phối cho động tác có nhịp tự nhiên. [Các mốc hình, camera và tiếng ở V22](references/chuan-san-xuat-sieu-am-que-thu.md#mốc-tham-chiếu-siêu-âm-v22)
+
+**Dùng mẫu phôi làm tổ khi một cơ chế trong mặt cắt có nhiều bước nhỏ để dựng cao trào.** Đánh dấu từng hành động trước khi gán tiếng, tăng mật độ qua các cụm, cho máy tiến ở mốc cần nhìn rõ rồi giữ hình kết quả. Đọc mẫu này khi dựng phân chia tế bào, đổi trạng thái theo cụm hoặc cần giữ nhãn bám cấu trúc qua cú zoom. [Mẫu phôi làm tổ](references/mau-phoi-lam-to.md)
+
+**Dùng [Thai ngoài tử cung V05](references/mau-thai-ngoai-tu-cung.md) khi minh họa biến chứng.** Tham chiếu cách bám nơi bắt đầu, làm rõ hệ quả và giữ câu chỉ dẫn đủ lâu để đọc.
+
+**Dùng [Character Design cho Pixel Art y khoa](../character-design-pixel-art-y-khoa/SKILL.md) khi cảnh có người.** Chọn hồ sơ và bối cảnh theo Audience & Character Direction. So nhận diện ở bìa, ở khung cận nhất và lúc tay chạm đạo cụ. [Mẫu tạo hình và tư thế](references/ve-chuyen-dong-tung-khung.md#tạo-hình-người-lớn-theo-siêu-âm-v22)
+
+## Sản xuất từ video mẫu
+
+- Dùng mẫu vòng tránh thai làm điểm xuất phát và ưu tiên video cụ thể người dùng chỉ định cho bài mới. Khi cần một kỹ thuật riêng, tra [bản đồ năm mẫu](references/ngu-phap-video-mau.md) trong thư mục **Video mẫu phân tích**. Dùng [quy trình từ mẫu đến bản xuất](references/san-xuat-tu-video-mau.md) và dựng tài sản nguyên bản cho từng bài.
+- So bản đầy đủ có tiếng, rồi xem từng khung quanh cú chạm, mở mặt cắt, tua hoặc đổi trạng thái bằng [soi-khung-hinh.py](scripts/soi-khung-hinh.py). Ghi chuyển động, lớp che và điểm âm thanh rơi. Đối chiếu bìa, cỡ chữ và vùng đăng với [mẫu vòng tránh thai](references/mau-vong-tranh-thai.md#hình-bìa-và-chữ).
+- Xác minh thông tin và quan hệ giải phẫu bằng nguồn y khoa phù hợp trước khi vẽ. Nếu dùng tuần thai hoặc dòng thời gian giả định, ghi rõ đây là minh họa. Chọn một cơ chế, một dấu mốc nhìn thấy được ở đầu và một thay đổi đủ rõ để làm câu chốt.
+
+Áp dụng [quy chuẩn hình, hiệu ứng và âm thanh](references/quy-chuan-hinh-va-nhip.md) để chọn kiểu zoom, giữ bố cục chữ và đặt tiếng động cùng số khung với hình.
+
+Khi cần chọn góc, thiết kế một cú bám theo đường dẫn hoặc khớp hai cảnh, dùng skill bổ trợ [Camera & Shot Direction](../camera-shot-direction-pixel-art/SKILL.md) nếu đã cài. Lập shot list và xuất timeline dùng chung trước khi dựng. Giữ quy trình vẽ và phối âm của bộ này khi áp dụng camera.
+
+Ngay ở storyboard, tìm hành động đáng nhấn và khoảng cần giữ để đọc hình. Với hành động lặp tự nhiên, chia cụm mở, nghỉ và đáp để tạo một câu nhịp. Với chuyển động liên tục hoặc biểu cảm, nhấn tại điểm đổi trạng thái hoặc đi qua một ngưỡng. Dùng chung mốc hình, tiếng trụ và đích camera khi cú máy làm rõ hành động. [Cụm nhịp của mẫu vòng tránh thai](references/mau-vong-tranh-thai.md) · [Rhythmic Sound Design](../rhythmic-sfx-pixel-art/SKILL.md)
+
+## Dựng chuyển động rồi mới dựng cả clip
+
+1. **Chốt động tác và góc nhìn.** Mở ngay bằng hành động, dấu hiệu, hoặc kết quả cần giải thích. Có thể tua về trước nếu thứ tự thời gian là phần quan trọng của cơ chế. Với Macro-to-Micro, giữ một điểm bám xuyên từ vật ban đầu vào mặt cắt. Ghi điểm bắt đầu, bộ phận dẫn chuyển động, chỗ tiếp xúc hoặc đi qua và trạng thái sau đó.
+2. **Tách lớp và vẽ chuyển động từng khung.** Tách nền, mô ổn định, bộ phận chuyển động và lớp che trước/sau. Khi động tác làm đổi hình thể, áp dụng [quy trình vẽ từng khung với Astra Pixel Art và Pixel Art](references/ve-chuyen-dong-tung-khung.md). Duyệt đường bao, chuỗi khớp và lớp che ở các tư thế chính trước khi vẽ khung trung gian. Với thai nhi, giữ tỷ lệ bào thai, da đầu gần như trơn hoặc tóc tơ rất ít, nét mặt Á Đông nhẹ nếu phù hợp. Bối cảnh trời dùng xanh dịu và mây trắng ngà khi hợp bố cục.
+3. **Dựng thử riêng động tác khó nhất.** Xem chuyển động ở tốc độ phát và soi từng khung quanh điểm tiếp xúc. Bộ phận dẫn đi trước, các phần liên quan theo sau và dừng có đà. Khung nhìn phải cho thấy nguyên nhân, điểm tiếp xúc và kết quả. Sửa tư thế, điểm bám hoặc thứ tự lớp ngay nếu ảnh chỉ trượt, vật xuyên hình hay sợi dây đổi đầu. Tiếp tục dựng toàn clip sau khi chuyển động chính đọc được bằng hình.
+4. **Dùng cùng một diễn biến cho tua và phát chậm.** Ghi lại trạng thái đầu và cuối, cho chuyển động về đúng điểm trước hành động rồi chạy lại ở tốc độ chậm. Đọc lại chuỗi hình vẽ theo tốc độ mới. Tính camera và đường dẫn ở từng thời điểm xuất rồi làm tròn ở bước vẽ. [Hàm ánh xạ thời gian](scripts/thoi_gian_phat_lai.py) dùng lại được cho các cảnh tính theo khung. Vệt quét, biểu tượng tua và tiếng tua nhấn vào lúc nhịp thay đổi. Xem ví dụ cụ thể trong [bản đồ năm mẫu](references/ngu-phap-video-mau.md).
+5. **Giữ một góc khi cơ chế vẫn xảy ra ở cùng chỗ.** Mở phần mô đúng vị trí và giữ các mốc giải phẫu xuyên qua cú zoom hoặc quét. Với sợi dây, giữ hai đầu gắn đúng chỗ và cho lớp trước/sau đổi khi vật đi qua vòng. Dùng một cú chuyển khi cần đổi hẳn tỷ lệ hoặc góc nhìn để diễn biến dễ thấy hơn.
+
+## Chữ, âm và kiểm bản xuất
+
+- Bìa mở với tựa chính vàng trên thẻ đen bo nhẹ, căn giữa như mẫu vòng tránh thai. Câu hỏi hoặc dòng định loại vào ở nhấn sau nếu cần. Đặt nhãn cạnh từng cấu trúc khi nó tham gia hành động. Chừa 15% mỗi lề ngang cho cả dấu, viền và thẻ, tức x = 162–918 ở master. So bìa, khung zoom và vùng che khi đăng.
+- Chú thích thường dùng đen viền trắng. Nhãn phụ nhỏ hơn có thể dùng vàng viền đen. Chỉ dùng thẻ nền khi tiêu đề hoặc thông tin rất quan trọng cần thêm tương phản. Đặt chú thích ở khoảng trống và dùng đường chỉ trắng viền đen bám vào đúng điểm. [Bảng màu và công cụ chữ](references/quy-chuan-hinh-va-nhip.md#chữ-và-nhịp-nghe)
+- Dựng hình trên lưới 360 × 640, phóng nguyên 3× bằng nearest-neighbor. Ghép lớp chữ Nunito sau camera ở master bằng `render_vong_tranh_thai_label` hoặc `--vong-tranh-thai-style`. Dùng lưới chữ 2 px và viền 3–4 px ở master. Chữ nhỏ giảm độ đậm theo cỡ sau khi vừa chiều ngang. [Cấu hình bìa, hình và chữ](references/mau-vong-tranh-thai.md#hình-bìa-và-chữ)
+- So riêng dấu tiếng Việt ở cỡ pixel gốc và trên bản nén rộng 360 px. Dùng mẫu trong [nhật ký lỗi hình và chữ](references/nhat-ky-loi.md) để kiểm lại các lỗi đã gặp trước khi xuất.
+- Chọn nhạc nền theo nhịp mẫu. Dùng chung bảng mốc theo khung cho hình và tiếng. Có thể dùng [công cụ tạo nhạc và tiếng động](scripts/phoi-hieu-ung.py) rồi chỉnh từng stem. Ưu tiên điểm chạm, mở lát cắt, bắt đầu tua và kết quả hiện ra. Chừa khoảng thở cho nhạc. [Cách phối không lời](references/am-thanh-tham-chieu.md)
+- Xuất MP4 H.264, yuv420p, AAC, faststart. Chạy [checklist kiểm thử bản xuất](../kiem-thu-video-pixel-art/SKILL.md) cho hình ảnh, âm thanh, hiệu ứng và chữ trên chính MP4. Xem có tiếng và tắt tiếng ở 360 × 640, rồi kiểm lại những đoạn đã sửa trước khi bàn giao.

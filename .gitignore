@@ -1,0 +1,10 @@
+.venv/
+.tools/
+.pixel-drawing-runtime/
+.vieneu-runtime/
+output/
+__pycache__/
+*.py[cod]
+*.rendering.mp4
+*.log
+.env

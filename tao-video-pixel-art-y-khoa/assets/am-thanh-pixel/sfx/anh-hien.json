@@ -1,0 +1,20 @@
+{
+  "name": "anh-hien",
+  "family": "chime",
+  "model": "chime",
+  "seed": 131,
+  "description": "Hai nốt ngắn lúc màn hình bắt đầu hiện ảnh.",
+  "params": {
+    "variation": 0,
+    "loudness": -24,
+    "pitch": 523.25,
+    "length": 0.42,
+    "delayMs": 75,
+    "interval": 1.335,
+    "secondGain": 0.54,
+    "softness": 7,
+    "ring": 5.4,
+    "muffle": 2850,
+    "bright": 0.12
+  }
+}

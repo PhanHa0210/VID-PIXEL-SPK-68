@@ -1,0 +1,90 @@
+{
+  "fps": 30,
+  "frames": 540,
+  "canvas": [1080, 1920],
+  "markers": {
+    "start": 0,
+    "outside": 18,
+    "open_strip": 54,
+    "section_visible": 77,
+    "follow_sample": 163,
+    "pore_visible": 191,
+    "follow_complex": 275,
+    "capture_visible": 310,
+    "return_result": 441,
+    "end": 540
+  },
+  "shots": [
+    {
+      "id": "que-hai-vach", "in": "start", "out": "open_strip", "move": "locked",
+      "goal": "Nhận ra que và hai vạch để đặt câu hỏi vạch màu đến từ đâu.",
+      "framing": "Cận que giấy", "angle": "Chính diện",
+      "subject": "Vạch T và C", "anchor": "Khoảng giữa cửa đọc kết quả và đầu nhúng",
+      "rest": "Giữ hướng que và dấu MAX.", "hits": ["outside"]
+    },
+    {
+      "id": "mat-cat-que", "in": "open_strip", "out": "follow_sample", "move": "reveal",
+      "goal": "Thấy các vùng vật liệu có vai trò khác nhau trên cùng que.",
+      "framing": "Lát cắt dọc", "angle": "Cạnh bên, cùng chiều mẫu đi",
+      "subject": "Vùng nhận mẫu, vùng thuốc thử, màng T/C và miếng thấm cuối",
+      "anchor": "Biên ngoài và vùng T/C của que",
+      "rest": "Giữ vị trí các vùng trên cùng trục vật liệu.", "hits": ["section_visible"]
+    },
+    {
+      "id": "mao-dan", "in": "follow_sample", "out": "follow_complex", "move": "macro-zoom",
+      "goal": "Thấy dòng mẫu lan qua mạng lỗ nhỏ và kéo thuốc thử theo.",
+      "framing": "Cận vùng xốp", "angle": "Cùng hướng dọc",
+      "subject": "Mặt trước vệt thấm", "anchor": "Mép giữa vùng nhận mẫu và vùng thuốc thử",
+      "rest": "Giữ chiều chuyển động khi chuyển hình mô phỏng.", "hits": ["pore_visible"]
+    },
+    {
+      "id": "giua-vach-t", "in": "follow_complex", "out": "return_result", "move": "macro-zoom",
+      "goal": "Thấy vì sao hạt màu tích lại ở T.",
+      "framing": "Sơ đồ ở cấp tương tác hCG và kháng thể", "angle": "Cận mặt màng",
+      "subject": "Phức hợp mang hạt màu và vùng giữ tại T", "anchor": "Vị trí vạch T trên màng",
+      "rest": "Dấu T và chiều dòng mẫu trùng với lát cắt.", "hits": ["capture_visible"]
+    },
+    {
+      "id": "quay-ve-vach", "in": "return_result", "out": "end", "move": "match-cut",
+      "goal": "Nối hạt màu đã tích tụ với vạch nhìn thấy trên que.",
+      "framing": "Cận que như đầu clip", "angle": "Chính diện",
+      "subject": "Kết quả ở T và C", "anchor": "Vạch T",
+      "rest": "Giữ chữ và hướng que đủ lâu để đọc.", "hits": ["return_result"]
+    }
+  ],
+  "scale_reveals": [
+    {
+      "shot": "que-hai-vach", "at": "outside", "scale": "Que nhìn bằng mắt",
+      "anchor": "Vạch T và C trên que",
+      "reveals": "Kết quả có hai vạch màu riêng ở T và C.",
+      "action": "Giữ trên hai vạch và hướng đầu nhúng.",
+      "labels": ["Vạch T", "Vạch C"],
+      "sources": ["https://www.accessdata.fda.gov/cdrh_docs/pdf21/K210341.pdf#page=7"]
+    },
+    {
+      "shot": "mat-cat-que", "at": "section_visible", "scale": "Các vùng vật liệu",
+      "anchor": "Biên que và vị trí T/C",
+      "reveals": "Vùng nhận mẫu, vùng thuốc thử, màng phản ứng và miếng thấm cuối nối dọc theo que.",
+      "action": "Mở lớp cắt dọc rồi cho vệt ướt đi qua các vùng.",
+      "labels": ["Đầu nhận mẫu", "Vùng thuốc thử", "Màng phản ứng", "Miếng thấm cuối"],
+      "sources": ["https://www.fhi360.org/wp-content/uploads/drupal/documents/resource-guidance-procurement-pregnancy-tests.pdf#page=57"]
+    },
+    {
+      "shot": "mao-dan", "at": "pore_visible", "scale": "Mạng lỗ xốp",
+      "anchor": "Mặt trước vệt thấm tại mép vùng thuốc thử",
+      "reveals": "Mao dẫn đưa mẫu qua vật liệu xốp và kéo thuốc thử đã đánh dấu theo dòng.",
+      "action": "Cho vệt ướt lấp các lỗ liên thông và kéo các hạt thuốc thử qua vùng.",
+      "labels": ["Vật liệu xốp", "Dòng mẫu"],
+      "sources": ["https://www.accessdata.fda.gov/cdrh_docs/pdf21/K210341.pdf#page=7"]
+    },
+    {
+      "shot": "giua-vach-t", "at": "capture_visible", "scale": "Phân tử và hạt đánh dấu",
+      "anchor": "Vị trí T của màng",
+      "reveals": "Ở T, kháng thể cố định giữ hCG mang kháng thể đánh dấu và hạt vàng tích lại thành vạch màu.",
+      "action": "Cho hCG gắn với kháng thể đánh dấu trên đường tới T; tại T, cho phức hợp dừng lại và màu đậm dần.",
+      "labels": ["hCG", "Kháng thể đánh dấu", "Kháng thể giữ tại T", "Hạt màu"],
+      "sources": ["https://www.accessdata.fda.gov/cdrh_docs/pdf21/K210341.pdf#page=7"]
+    }
+  ],
+  "review": ["outside", "open_strip", "section_visible", "follow_sample", "pore_visible", "capture_visible", "return_result"]
+}

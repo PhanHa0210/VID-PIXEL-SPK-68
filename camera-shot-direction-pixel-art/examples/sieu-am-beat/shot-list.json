@@ -1,0 +1,68 @@
+{
+  "fps": 30,
+  "frames": 200,
+  "canvas": [1080, 1920],
+  "music": {"bpm": 142, "meter": 4, "offset_s": 0, "source_offset_s": 0.061},
+  "markers": {
+    "start": 0,
+    "out_main": {"beat": 7},
+    "out_1": {"beat": 8},
+    "out_2": {"beat": 8.5},
+    "out_3": {"beat": 9},
+    "echo_main": {"beat": 12},
+    "echo_second": {"beat": 13},
+    "echo_1": {"beat": 14},
+    "echo_2": {"beat": 14.25},
+    "echo_3": {"beat": 14.5},
+    "end": 200
+  },
+  "shots": [
+    {
+      "id": "song-di",
+      "in": "start",
+      "out": "echo_main",
+      "move": "locked",
+      "goal": "Cho mắt đọc câu nhịp sóng đi từ đầu dò xuống mô.",
+      "framing": "Cận lát cắt",
+      "angle": "Ngang",
+      "subject": "Mặt sóng hướng xuống",
+      "anchor": "Mặt đầu dò",
+      "rest": "Giữ trục và hình thể.",
+      "hits": ["out_main", "out_1", "out_2", "out_3"]
+    },
+    {
+      "id": "song-ve",
+      "in": "echo_main",
+      "out": "end",
+      "move": "locked",
+      "goal": "Cho mắt đọc tiếng đáp và hướng sóng quay lại.",
+      "framing": "Cận lát cắt",
+      "angle": "Ngang",
+      "subject": "Mặt sóng hướng lên",
+      "anchor": "Mặt đầu dò",
+      "rest": "Giữ trục và hình thể.",
+      "hits": ["echo_main", "echo_second", "echo_1", "echo_2", "echo_3"]
+    }
+  ],
+  "motion_phrases": [
+    {
+      "id": "song-di",
+      "hits": [
+        {"marker": "out_main", "visual": "phat-vet-xanh", "sound": "wave-motion-out"},
+        {"marker": "out_1", "visual": "nhan-xanh-gan", "sound": "wave-motion-out", "gain_db": -5},
+        {"marker": "out_2", "visual": "nhan-xanh-giua", "sound": "wave-motion-out", "gain_db": -4},
+        {"marker": "out_3", "visual": "nhan-xanh-xa", "sound": "wave-motion-out", "gain_db": -3}
+      ]
+    },
+    {
+      "id": "song-ve",
+      "hits": [
+        {"marker": "echo_main", "visual": "vet-vang-sau-phan-xa", "sound": "wave-motion-return"},
+        {"marker": "echo_second", "visual": "nhan-vang-tren-duong-ve", "sound": "wave-motion-return", "gain_db": -3},
+        {"marker": "echo_1", "visual": "nhan-vang-xa", "sound": "wave-motion-return", "gain_db": -5},
+        {"marker": "echo_2", "visual": "nhan-vang-giua", "sound": "wave-motion-return", "gain_db": -4},
+        {"marker": "echo_3", "visual": "nhan-vang-gan-dau-do", "sound": "wave-motion-return", "gain_db": -2}
+      ]
+    }
+  ]
+}

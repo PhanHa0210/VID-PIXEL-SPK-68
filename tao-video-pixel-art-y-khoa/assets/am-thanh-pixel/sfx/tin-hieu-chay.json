@@ -1,0 +1,19 @@
+{
+  "name": "tin-hieu-chay",
+  "family": "pop",
+  "model": "bubble",
+  "seed": 127,
+  "description": "Xung điện ngắn với cao độ nhích lên.",
+  "params": {
+    "variation": 0,
+    "loudness": -24,
+    "pitch": 392,
+    "length": 0.145,
+    "rise": 0.45,
+    "riseTime": 0.64,
+    "softness": 5,
+    "ring": 3.4,
+    "h2": 0.15,
+    "muffle": 2800
+  }
+}

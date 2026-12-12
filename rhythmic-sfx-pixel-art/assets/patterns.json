@@ -1,0 +1,554 @@
+{
+  "version": 1,
+  "patterns": {
+    "wave-motion-out": [
+      {
+        "at": "0",
+        "family": "pulse",
+        "layer": "lead",
+        "db": -1,
+        "length": 0.105,
+        "degree": 1
+      }
+    ],
+    "wave-motion-return": [
+      {
+        "at": "0",
+        "family": "echo",
+        "layer": "lead",
+        "db": -1,
+        "length": 0.09,
+        "degree": 5
+      }
+    ],
+    "motion-impact-push": [
+      {"at": "-1/8", "family": "fabric", "layer": "air", "db": -8, "length": 0.10},
+      {"at": "0", "family": "gel", "layer": "lead", "db": 0, "length": 0.12},
+      {"at": "1/8", "family": "tap-ui", "layer": "reply", "db": -12, "length": 0.065, "tier": 1}
+    ],
+    "motion-impact-push-final": [
+      {"at": "-1/8", "family": "dash", "layer": "air", "db": -7, "length": 0.13},
+      {"at": "0", "family": "gel", "layer": "lead", "db": 1.1, "length": 0.15},
+      {"at": "0", "family": "sub-click", "layer": "reply", "db": -9, "length": 0.10, "degree": 1}
+    ],
+    "wire-motion-hop": [
+      {
+        "at": "0",
+        "family": "gate",
+        "layer": "lead",
+        "db": -1,
+        "length": 0.105,
+        "degree": 3
+      }
+    ],
+    "screen-motion-scan": [
+      {
+        "at": "0",
+        "family": "chip",
+        "layer": "lead",
+        "db": -1,
+        "length": 0.08
+      }
+    ],
+    "screen-motion-lock": [
+      {
+        "at": "0",
+        "family": "confirmation",
+        "layer": "lead",
+        "db": 0,
+        "length": 0.18,
+        "degree": 5
+      }
+    ],
+    "gel-contact": [
+      {
+        "at": "0",
+        "family": "gel",
+        "layer": "lead",
+        "db": 1
+      },
+      {
+        "at": "1/8",
+        "family": "sub-click",
+        "layer": "reply",
+        "db": -8,
+        "tier": 1
+      },
+      {
+        "at": "1/2",
+        "family": "fabric",
+        "layer": "air",
+        "db": -13,
+        "tier": 2
+      }
+    ],
+    "focus-push": [
+      {
+        "at": "-1/2",
+        "family": "air",
+        "layer": "air",
+        "db": -7,
+        "length": 0.48
+      },
+      {
+        "at": "0",
+        "family": "latch",
+        "layer": "lead",
+        "db": 0.3
+      },
+      {
+        "at": "1/4",
+        "family": "chip",
+        "layer": "reply",
+        "db": -9,
+        "tier": 1
+      },
+      {
+        "at": "1/2",
+        "family": "tap-ui",
+        "layer": "reply",
+        "db": -12,
+        "tier": 2
+      }
+    ],
+    "cutaway": [
+      {
+        "at": "-1/4",
+        "family": "phase",
+        "layer": "air",
+        "db": -12,
+        "length": 0.32
+      },
+      {
+        "at": "0",
+        "family": "tissue",
+        "layer": "lead",
+        "db": -1
+      },
+      {
+        "at": "1/2",
+        "family": "wick",
+        "layer": "reply",
+        "db": -8,
+        "tier": 1
+      }
+    ],
+    "pulse-out": [
+      {
+        "at": "0",
+        "family": "pulse",
+        "layer": "lead",
+        "db": 1,
+        "degree": 1
+      },
+      {
+        "at": "1/2",
+        "family": "pulse",
+        "layer": "reply",
+        "db": -5,
+        "degree": 3,
+        "tier": 1
+      },
+      {
+        "at": "3/4",
+        "family": "chip",
+        "layer": "reply",
+        "db": -10,
+        "tier": 2,
+        "length": 0.11
+      },
+      {
+        "at": "7/8",
+        "family": "spark",
+        "layer": "reply",
+        "db": -15,
+        "degree": 5,
+        "tier": 3,
+        "length": 0.075
+      }
+    ],
+    "echo-answer": [
+      {
+        "at": "0",
+        "family": "echo",
+        "layer": "lead",
+        "db": 0.9,
+        "degree": 5
+      },
+      {
+        "at": "1/2",
+        "family": "return",
+        "layer": "reply",
+        "db": -5,
+        "degree": 3,
+        "tier": 1
+      },
+      {
+        "at": "3/4",
+        "family": "echo",
+        "layer": "reply",
+        "db": -7,
+        "degree": 2,
+        "tier": 1,
+        "length": 0.13
+      },
+      {
+        "at": "1",
+        "family": "return",
+        "layer": "reply",
+        "db": -8,
+        "degree": 1,
+        "tier": 1,
+        "length": 0.13
+      },
+      {
+        "at": "17/16",
+        "family": "spark",
+        "layer": "reply",
+        "db": -14,
+        "degree": 1,
+        "tier": 3,
+        "length": 0.07
+      }
+    ],
+    "probe-receive": [
+      {
+        "at": "0",
+        "family": "gate",
+        "layer": "lead",
+        "db": 0,
+        "degree": 5
+      },
+      {
+        "at": "1/4",
+        "family": "tap-ui",
+        "layer": "reply",
+        "db": -8,
+        "tier": 1
+      },
+      {
+        "at": "3/8",
+        "family": "gate",
+        "layer": "reply",
+        "db": -11,
+        "degree": 3,
+        "tier": 2
+      }
+    ],
+    "cable-chase": [
+      {
+        "at": "-1/8",
+        "family": "air",
+        "layer": "air",
+        "db": -10,
+        "length": 0.34
+      },
+      {
+        "at": "0",
+        "family": "pulse",
+        "layer": "lead",
+        "db": 0,
+        "degree": 2
+      },
+      {
+        "at": "1/2",
+        "family": "dash",
+        "layer": "air",
+        "db": -6,
+        "tier": 1,
+        "length": 0.29
+      },
+      {
+        "at": "3/4",
+        "family": "spark",
+        "layer": "reply",
+        "db": -7,
+        "degree": 3,
+        "tier": 1
+      },
+      {
+        "at": "1",
+        "family": "dash",
+        "layer": "air",
+        "db": -10,
+        "tier": 2,
+        "length": 0.24
+      },
+      {
+        "at": "5/4",
+        "family": "gate",
+        "layer": "reply",
+        "db": -6,
+        "degree": 5,
+        "tier": 2
+      },
+      {
+        "at": "23/16",
+        "family": "tap-ui",
+        "layer": "reply",
+        "db": -14,
+        "tier": 3
+      },
+      {
+        "at": "3/2",
+        "family": "spark",
+        "layer": "reply",
+        "db": -10,
+        "degree": 6,
+        "tier": 3,
+        "length": 0.065
+      }
+    ],
+    "circuit-stair": [
+      {
+        "at": "0",
+        "family": "latch",
+        "layer": "lead",
+        "db": 1
+      },
+      {
+        "at": "1/2",
+        "family": "gate",
+        "layer": "reply",
+        "db": -4,
+        "degree": 1,
+        "tier": 1
+      },
+      {
+        "at": "3/4",
+        "family": "spark",
+        "layer": "reply",
+        "db": -6,
+        "degree": 3,
+        "tier": 1
+      },
+      {
+        "at": "1",
+        "family": "gate",
+        "layer": "reply",
+        "db": -6,
+        "degree": 5,
+        "tier": 1
+      },
+      {
+        "at": "9/8",
+        "family": "chip",
+        "layer": "reply",
+        "db": -12,
+        "tier": 3,
+        "length": 0.08
+      }
+    ],
+    "scan-build": [
+      {
+        "at": "0",
+        "family": "dash",
+        "layer": "air",
+        "db": -4,
+        "length": 0.32
+      },
+      {
+        "at": "1/2",
+        "family": "chip",
+        "layer": "reply",
+        "db": -7,
+        "tier": 1,
+        "length": 0.14
+      },
+      {
+        "at": "3/4",
+        "family": "spark",
+        "layer": "reply",
+        "db": -11,
+        "degree": 2,
+        "tier": 2
+      },
+      {
+        "at": "7/8",
+        "family": "spark",
+        "layer": "reply",
+        "db": -13,
+        "degree": 3,
+        "tier": 3,
+        "length": 0.07
+      }
+    ],
+    "screen-resolve": [
+      {
+        "at": "0",
+        "family": "glass",
+        "layer": "lead",
+        "db": 1,
+        "degree": 1
+      },
+      {
+        "at": "3/8",
+        "family": "pulse",
+        "layer": "reply",
+        "db": -5,
+        "degree": 3,
+        "tier": 1
+      },
+      {
+        "at": "5/8",
+        "family": "echo",
+        "layer": "reply",
+        "db": -6,
+        "degree": 5,
+        "tier": 1,
+        "length": 0.12
+      },
+      {
+        "at": "3/4",
+        "family": "spark",
+        "layer": "reply",
+        "db": -6,
+        "degree": 1,
+        "tier": 1,
+        "length": 0.1
+      },
+      {
+        "at": "9/8",
+        "family": "shine",
+        "layer": "air",
+        "db": -16,
+        "tier": 3,
+        "length": 0.22
+      }
+    ],
+    "match-cut": [
+      {
+        "at": "-1/4",
+        "family": "air",
+        "layer": "air",
+        "db": -9,
+        "length": 0.27
+      },
+      {
+        "at": "0",
+        "family": "gel",
+        "layer": "lead",
+        "db": 0
+      },
+      {
+        "at": "1/2",
+        "family": "bell-soft",
+        "layer": "reply",
+        "db": -9,
+        "degree": 5,
+        "tier": 2,
+        "length": 0.25
+      }
+    ],
+    "linked-motion": [
+      {
+        "at": "0",
+        "family": "tissue",
+        "layer": "lead",
+        "db": -0.5
+      },
+      {
+        "at": "1/4",
+        "family": "return",
+        "layer": "reply",
+        "db": -7,
+        "degree": 3,
+        "tier": 1,
+        "length": 0.12
+      },
+      {
+        "at": "3/4",
+        "family": "gel",
+        "layer": "reply",
+        "db": -8,
+        "tier": 2
+      },
+      {
+        "at": "7/8",
+        "family": "spark",
+        "layer": "reply",
+        "db": -15,
+        "degree": 5,
+        "tier": 3,
+        "length": 0.055
+      }
+    ],
+    "label-cue": [
+      {
+        "at": "0",
+        "family": "tap-ui",
+        "layer": "lead",
+        "db": -4
+      },
+      {
+        "at": "1/2",
+        "family": "chip",
+        "layer": "reply",
+        "db": -12,
+        "tier": 2,
+        "length": 0.12
+      }
+    ],
+    "quiet-bed": [
+      {
+        "at": "0",
+        "family": "bed-tone",
+        "layer": "air",
+        "db": -11,
+        "degree": 1,
+        "length": 0.61
+      },
+      {
+        "at": "1",
+        "family": "fabric",
+        "layer": "air",
+        "db": -15,
+        "tier": 2,
+        "length": 0.18
+      }
+    ],
+    "rewind": [
+      {
+        "at": "0",
+        "family": "phase",
+        "layer": "air",
+        "db": -5,
+        "reverse": true,
+        "length": 0.45
+      },
+      {
+        "at": "1/2",
+        "family": "chip",
+        "layer": "reply",
+        "db": -8,
+        "tier": 1
+      },
+      {
+        "at": "3/4",
+        "family": "tap-ui",
+        "layer": "reply",
+        "db": -13,
+        "tier": 2
+      }
+    ],
+    "end-tag": [
+      {
+        "at": "0",
+        "family": "confirmation",
+        "layer": "lead",
+        "db": -1,
+        "degree": 1,
+        "length": 0.42
+      },
+      {
+        "at": "1/2",
+        "family": "bell-soft",
+        "layer": "reply",
+        "db": -10,
+        "degree": 5,
+        "tier": 2,
+        "length": 0.23
+      }
+    ]
+  }
+}

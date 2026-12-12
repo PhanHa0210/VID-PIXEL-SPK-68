@@ -1,0 +1,18 @@
+{
+  "name": "thu-song",
+  "family": "soft",
+  "model": "bubble",
+  "seed": 119,
+  "description": "Tiếng vọng vừa về lại đầu dò.",
+  "params": {
+    "variation": 0,
+    "loudness": -24,
+    "pitch": 659.25,
+    "length": 0.17,
+    "rise": 0.06,
+    "softness": 6,
+    "muffle": 2700,
+    "ring": 3.6,
+    "h2": 0.08
+  }
+}

@@ -1,0 +1,502 @@
+{
+  "fps": 30,
+  "frames": 570,
+  "canvas": [
+    1080,
+    1920
+  ],
+  "markers": {
+    "first": 0,
+    "title_second": 13,
+    "title_tag": 32,
+    "approach": 51,
+    "hormone": 70,
+    "release_1": 82,
+    "release_2": 89,
+    "release_3": 95,
+    "pan": 101,
+    "cervix": 143,
+    "mucus_reveal": 143,
+    "swim_1": 146,
+    "swim_2": 158,
+    "swim_3": 165,
+    "swim_4": 171,
+    "swim_5": 177,
+    "slow": 190,
+    "focus": 196,
+    "zoom": 203,
+    "slice": 222,
+    "compare": 228,
+    "labels": 241,
+    "fluid_tap": 247,
+    "start": 266,
+    "verdict": 298,
+    "easy_1": 292,
+    "thick_1": 304,
+    "easy_2": 323,
+    "easy_3": 330,
+    "thick_2": 355,
+    "thick_3": 361,
+    "thick_4": 368,
+    "pass_zoom": 387,
+    "pass": 406,
+    "hold": 456,
+    "pull": 469,
+    "full": 494,
+    "end_ring": 501,
+    "end_line": 507,
+    "end_text": 513,
+    "end_zoom_1": 523,
+    "end_zoom_2": 529,
+    "end_zoom_3": 536
+  },
+  "shots": [
+    {
+      "id": "hook",
+      "in": 0,
+      "out": 51,
+      "move": "locked",
+      "goal": "Đọc được tựa trước khi diễn hoạt bắt đầu.",
+      "framing": "Toàn mặt cắt.",
+      "angle": "Mặt cắt chính diện, chiều bơi hướng lên.",
+      "subject": "Vòng chữ T trong tử cung.",
+      "anchor": "Trục tử cung.",
+      "rest": "Giữ nguyên cỡ khi từng dòng tựa vào.",
+      "hits": [
+        0,
+        13,
+        32
+      ]
+    },
+    {
+      "id": "release",
+      "in": 51,
+      "out": 101,
+      "move": "push-in",
+      "goal": "Thấy nguồn hormone ở thân vòng và nhận ra lớp nhầy ở cổ tử cung.",
+      "framing": "Cận vừa, giữ cả hai vị trí trong khung.",
+      "angle": "Mặt cắt chính diện, chiều bơi hướng lên.",
+      "subject": "Thân vòng và chất nhầy.",
+      "anchor": "Trục tử cung.",
+      "rest": "Thấy từng cụm hạt tỏa ra.",
+      "hits": [
+        51,
+        70,
+        82,
+        89,
+        95
+      ]
+    },
+    {
+      "id": "track",
+      "in": 101,
+      "out": 203,
+      "move": "pan",
+      "goal": "Theo hạt minh họa tới cổ tử cung, rồi tinh trùng xuất hiện theo cụm một rồi bốn.",
+      "framing": "Cận vừa, cùng mặt cắt.",
+      "angle": "Mặt cắt chính diện, chiều bơi hướng lên.",
+      "subject": "Cổ tử cung.",
+      "anchor": "Ống cổ tử cung.",
+      "rest": "Khóa khung vuông.",
+      "hits": [
+        101,
+        143,
+        143,
+        146,
+        158,
+        165,
+        171,
+        177,
+        190,
+        196
+      ]
+    },
+    {
+      "id": "cutaway",
+      "in": 203,
+      "out": 228,
+      "move": "macro-zoom",
+      "goal": "Lộ chất nhầy ở đúng điểm đã khóa.",
+      "framing": "Macro.",
+      "angle": "Mặt cắt chính diện, chiều bơi hướng lên.",
+      "subject": "Chất nhầy cổ tử cung.",
+      "anchor": "Điểm tinh trùng chậm.",
+      "rest": "Giữ hướng lên.",
+      "hits": [
+        203,
+        222
+      ]
+    },
+    {
+      "id": "comparison",
+      "in": 228,
+      "out": 469,
+      "move": "push-in",
+      "goal": "Lộ hai ô nhanh, tiến nhẹ cùng cỡ, rồi lùi để thấy rõ lối ra.",
+      "framing": "Hai ô cùng cỡ và hướng.",
+      "angle": "Mặt cắt chính diện, chiều bơi hướng lên.",
+      "subject": "Nhóm tinh trùng.",
+      "anchor": "Lòng ống trong hai ô.",
+      "rest": "Cùng tỷ lệ camera ở mọi khung, giữ yên qua nhịp bơi và lúc vượt lối ra.",
+      "hits": [
+        228,
+        241,
+        247,
+        266,
+        292,
+        298,
+        304,
+        323,
+        330,
+        355,
+        361,
+        368,
+        387,
+        406,
+        456
+      ]
+    },
+    {
+      "id": "resolution",
+      "in": 469,
+      "out": 570,
+      "move": "pull-out",
+      "goal": "Nối cú bơi ra khỏi ống với mặt cắt toàn cảnh.",
+      "framing": "Từ macro về toàn mặt cắt.",
+      "angle": "Mặt cắt chính diện, chiều bơi hướng lên.",
+      "subject": "Vòng và cổ tử cung.",
+      "anchor": "Ống cổ tử cung.",
+      "rest": "Khoanh nhóm tinh trùng, nối chữ và tiến ba nấc vào nhóm.",
+      "hits": [
+        469,
+        494,
+        501,
+        507,
+        513,
+        523,
+        529,
+        536
+      ]
+    }
+  ],
+  "review_frames": [
+    0,
+    25,
+    50,
+    51,
+    70,
+    75,
+    100,
+    101,
+    151,
+    202,
+    203,
+    215,
+    222,
+    227,
+    228,
+    348,
+    456,
+    468,
+    469,
+    519,
+    522,
+    523,
+    524,
+    525,
+    528,
+    529,
+    530,
+    532,
+    535,
+    536,
+    537,
+    569
+  ],
+  "motion_phrases": [
+    {
+      "id": "outro-zoom",
+      "hits": [
+        {
+          "marker": "end_zoom_1",
+          "visual": "Cỡ cảnh tiến thêm về nhóm đã khoanh.",
+          "sound": "outro-swoosh",
+          "gain_db": -1.5,
+          "camera_step": {
+            "x": 226,
+            "y": 361,
+            "scale": 1.02,
+            "lead_frames": 4,
+            "start_frame": 519
+          },
+          "frame": 523
+        },
+        {
+          "marker": "end_zoom_2",
+          "visual": "Cỡ cảnh tiến thêm về nhóm đã khoanh.",
+          "sound": "outro-swoosh",
+          "gain_db": -0.55,
+          "camera_step": {
+            "x": 226,
+            "y": 371,
+            "scale": 1.25,
+            "lead_frames": 4,
+            "start_frame": 525
+          },
+          "frame": 529
+        },
+        {
+          "marker": "end_zoom_3",
+          "visual": "Cỡ cảnh tiến thêm về nhóm đã khoanh.",
+          "sound": "outro-swoosh",
+          "gain_db": 0.4,
+          "camera_step": {
+            "x": 226,
+            "y": 382,
+            "scale": 1.52,
+            "lead_frames": 4,
+            "start_frame": 532
+          },
+          "frame": 536
+        }
+      ]
+    }
+  ],
+  "scale_reveals": [
+    {
+      "shot": "hook",
+      "at": "first",
+      "scale": "Toàn mặt cắt",
+      "anchor": "Trục tử cung",
+      "reveals": "Vòng chữ T nằm trong buồng tử cung",
+      "action": "Tựa vào theo cụm nhấn.",
+      "sources": [
+        "https://www.mayoclinic.org/tests-procedures/mirena/multimedia/mirena-placement/img-20006794"
+      ],
+      "frame": 0
+    },
+    {
+      "shot": "release",
+      "at": "hormone",
+      "scale": "Cận",
+      "anchor": "Thân vòng",
+      "reveals": "Vòng giải phóng hormone",
+      "action": "Hạt ký hiệu tỏa nhẹ quanh thân.",
+      "sources": [
+        "https://www.who.int/news-room/fact-sheets/detail/intrauterine-devices"
+      ],
+      "frame": 70
+    },
+    {
+      "shot": "cutaway",
+      "at": "slice",
+      "scale": "Macro",
+      "anchor": "Ống cổ tử cung",
+      "reveals": "Chất nhầy nằm ở cổ tử cung",
+      "action": "Hiện lớp dịch sánh trong lòng ống.",
+      "sources": [
+        "https://www.who.int/news-room/fact-sheets/detail/intrauterine-devices"
+      ],
+      "frame": 222
+    },
+    {
+      "shot": "comparison",
+      "at": "hold",
+      "scale": "Hai ô đồng tỉ lệ",
+      "anchor": "Điểm xuất phát hai nhóm",
+      "reveals": "Chất nhầy đặc làm tinh trùng khó đi qua",
+      "action": "Nhóm trái ra khỏi ống, nhóm phải còn bơi trong lớp nhầy.",
+      "sources": [
+        "https://www.who.int/news-room/fact-sheets/detail/intrauterine-devices"
+      ],
+      "frame": 456
+    }
+  ],
+  "music": {
+    "bpm": 142,
+    "meter": 4,
+    "offset_s": 0
+  },
+  "beat_grid": [
+    {
+      "beat": 0,
+      "frame": 0
+    },
+    {
+      "beat": 1,
+      "frame": 13
+    },
+    {
+      "beat": 2,
+      "frame": 25
+    },
+    {
+      "beat": 3,
+      "frame": 38
+    },
+    {
+      "beat": 4,
+      "frame": 51
+    },
+    {
+      "beat": 5,
+      "frame": 63
+    },
+    {
+      "beat": 6,
+      "frame": 76
+    },
+    {
+      "beat": 7,
+      "frame": 89
+    },
+    {
+      "beat": 8,
+      "frame": 101
+    },
+    {
+      "beat": 9,
+      "frame": 114
+    },
+    {
+      "beat": 10,
+      "frame": 127
+    },
+    {
+      "beat": 11,
+      "frame": 139
+    },
+    {
+      "beat": 12,
+      "frame": 152
+    },
+    {
+      "beat": 13,
+      "frame": 165
+    },
+    {
+      "beat": 14,
+      "frame": 177
+    },
+    {
+      "beat": 15,
+      "frame": 190
+    },
+    {
+      "beat": 16,
+      "frame": 203
+    },
+    {
+      "beat": 17,
+      "frame": 215
+    },
+    {
+      "beat": 18,
+      "frame": 228
+    },
+    {
+      "beat": 19,
+      "frame": 241
+    },
+    {
+      "beat": 20,
+      "frame": 254
+    },
+    {
+      "beat": 21,
+      "frame": 266
+    },
+    {
+      "beat": 22,
+      "frame": 279
+    },
+    {
+      "beat": 23,
+      "frame": 292
+    },
+    {
+      "beat": 24,
+      "frame": 304
+    },
+    {
+      "beat": 25,
+      "frame": 317
+    },
+    {
+      "beat": 26,
+      "frame": 330
+    },
+    {
+      "beat": 27,
+      "frame": 342
+    },
+    {
+      "beat": 28,
+      "frame": 355
+    },
+    {
+      "beat": 29,
+      "frame": 368
+    },
+    {
+      "beat": 30,
+      "frame": 380
+    },
+    {
+      "beat": 31,
+      "frame": 393
+    },
+    {
+      "beat": 32,
+      "frame": 406
+    },
+    {
+      "beat": 33,
+      "frame": 418
+    },
+    {
+      "beat": 34,
+      "frame": 431
+    },
+    {
+      "beat": 35,
+      "frame": 444
+    },
+    {
+      "beat": 36,
+      "frame": 456
+    },
+    {
+      "beat": 37,
+      "frame": 469
+    },
+    {
+      "beat": 38,
+      "frame": 482
+    },
+    {
+      "beat": 39,
+      "frame": 494
+    },
+    {
+      "beat": 40,
+      "frame": 507
+    },
+    {
+      "beat": 41,
+      "frame": 520
+    },
+    {
+      "beat": 42,
+      "frame": 532
+    },
+    {
+      "beat": 43,
+      "frame": 545
+    },
+    {
+      "beat": 44,
+      "frame": 558
+    }
+  ]
+}

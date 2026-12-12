@@ -1,0 +1,160 @@
+{
+  "id": "sieu-am-v09",
+  "seed": 663611,
+  "bgm_trim_s": 0.061,
+  "causality": [
+    [
+      "wave",
+      "echo",
+      30
+    ],
+    [
+      "echo",
+      "receive_one",
+      12
+    ],
+    [
+      "receive_one",
+      "wire",
+      0
+    ],
+    [
+      "wire",
+      "launch",
+      4
+    ],
+    [
+      "launch",
+      "port",
+      10
+    ],
+    [
+      "port",
+      "scan_start",
+      2
+    ],
+    [
+      "scan_start",
+      "scan_end",
+      7
+    ],
+    [
+      "scan_end",
+      "compare",
+      2
+    ]
+  ],
+  "events": [
+    {
+      "id": "gel",
+      "marker": "dip",
+      "pattern": "gel-contact",
+      "gain": 0
+    },
+    {
+      "id": "frame-lock",
+      "marker": "lock",
+      "pattern": "focus-push",
+      "gain": 0
+    },
+    {
+      "id": "cutaway",
+      "marker": "slice",
+      "pattern": "cutaway",
+      "gain": -1.2
+    },
+    {
+      "id": "pulse-out",
+      "marker": "wave",
+      "pattern": "pulse-out",
+      "gain": 0
+    },
+    {
+      "id": "beam-detail",
+      "marker": "fill_air",
+      "pattern": "label-cue",
+      "gain": -7,
+      "timing": "flex",
+      "max_shift_frames": 1,
+      "subdivision": 8
+    },
+    {
+      "id": "reflection",
+      "marker": "echo",
+      "pattern": "echo-answer",
+      "gain": 0.7
+    },
+    {
+      "id": "echo-in-1",
+      "marker": "receive_one",
+      "pattern": "probe-receive",
+      "gain": -2.7
+    },
+    {
+      "id": "echo-in-2",
+      "marker": "wire",
+      "pattern": "probe-receive",
+      "gain": -0.1
+    },
+    {
+      "id": "signal",
+      "marker": "launch",
+      "pattern": "cable-chase",
+      "gain": 0.2
+    },
+    {
+      "id": "chip",
+      "marker": "port",
+      "pattern": "circuit-stair",
+      "gain": 0.6
+    },
+    {
+      "id": "scan",
+      "marker": "scan_start",
+      "pattern": "scan-build",
+      "gain": -2
+    },
+    {
+      "id": "image-up",
+      "marker": "scan_end",
+      "pattern": "screen-resolve",
+      "gain": 0.6
+    },
+    {
+      "id": "cut-to-pair",
+      "marker": "compare",
+      "pattern": "match-cut",
+      "gain": -1.2
+    },
+    {
+      "id": "move1",
+      "marker": "kick_one_peak",
+      "pattern": "linked-motion",
+      "gain": -0.5
+    },
+    {
+      "id": "move2",
+      "marker": "kick_two_peak",
+      "pattern": "linked-motion",
+      "gain": 0.2
+    },
+    {
+      "id": "breath",
+      "marker": "final_bed",
+      "pattern": "quiet-bed",
+      "gain": -4
+    },
+    {
+      "id": "move3",
+      "marker": "kick_three_peak",
+      "pattern": "linked-motion",
+      "gain": -1
+    },
+    {
+      "id": "last",
+      "marker": "tail",
+      "pattern": "end-tag",
+      "gain": -2
+    }
+  ]
+}

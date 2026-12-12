@@ -1,0 +1,17 @@
+{
+  "name": "be-cu-dong",
+  "family": "soft",
+  "model": "bubble",
+  "seed": 137,
+  "description": "Nhấn nhẹ theo cú co duỗi trong hai khung.",
+  "params": {
+    "variation": 0,
+    "loudness": -24,
+    "pitch": 392,
+    "length": 0.13,
+    "rise": 0.24,
+    "softness": 6,
+    "muffle": 1850,
+    "ring": 4.2
+  }
+}

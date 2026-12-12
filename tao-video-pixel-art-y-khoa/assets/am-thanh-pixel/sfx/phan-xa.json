@@ -1,0 +1,19 @@
+{
+  "name": "phan-xa",
+  "family": "line",
+  "model": "bubble",
+  "seed": 113,
+  "description": "Tiếng bật ngắn khi sóng gặp mô.",
+  "params": {
+    "variation": 0,
+    "loudness": -24,
+    "pitch": 523.25,
+    "length": 0.105,
+    "rise": 0.22,
+    "riseTime": 0.25,
+    "softness": 4,
+    "doubleGain": 0.18,
+    "doubleOffsetMs": 24,
+    "muffle": 2500
+  }
+}

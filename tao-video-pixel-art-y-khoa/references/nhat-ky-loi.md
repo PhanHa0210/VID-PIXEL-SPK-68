@@ -1,0 +1,13 @@
+# Nhật ký lỗi hình và chữ
+
+Ghi lỗi đã nhìn thấy, nguyên nhân có thể kiểm được, cách sửa và chỗ cần soi lại khi xuất video. Ưu tiên sửa vào cách dựng hoặc công cụ dùng lại được.
+
+| Lỗi đã gặp | Cách xử lý | Kiểm lại |
+|---|---|---|
+| Dấu nặng trong **vạch** của tựa **Hai vạch C và T** nhìn dính vào thân chữ ở video que thử thai V25. | Ở lưới pixel gốc, dấu nặng chỉ cách thân một hàng. Viền một pixel từ hai phía lấp hàng đó. Công cụ chữ tạo ba hàng trống giữa thân và dấu nặng trước khi vẽ viền. Tăng cỡ hoặc dời dòng kế tiếp khi dấu cần thêm chỗ. | So bản có viền ở 360 × 640 sau mã hóa, nhất là đúng khung đầu/cuối. Dùng thêm **mặt cắt**, **tín hiệu điện**, **Ảnh siêu âm** và **Mỡ dưới da** để rà dấu dưới, dấu chồng và độ thoáng giữa các dòng. |
+| Đầu dò thu nhỏ và lệch khi bước vào mặt cắt siêu âm, khiến người xem tưởng dụng cụ đổi hình. | Chốt tâm mặt đầu dò, bề rộng biểu kiến và điểm nối dây ở hai phía của cú chuyển. Giữ màn hình và dây ở đúng trục nối. | So hai khung ở hai bên cú mở lát cắt, rồi xem ở tốc độ thật. |
+| Người xem tưởng mẫu không có hCG sẽ thiếu hạt màu. | Vẽ cùng loại hạt màu ở cả hai ô. So việc hCG giúp giữ hạt tại T với việc thuốc thử mang màu đi qua T. Chỉ làm sáng dải đỏ của ô có T lên màu. | Dừng ngay trước và sau điểm đi qua T ở hai ô. Kiểm khi tắt tiếng để thấy ý nghĩa bằng hình. |
+| Clip tăng BPM làm mẫu lỏng và kết quả khó hiểu ở lượt xem đầu. | Gắn nhãn mẫu ngay khi nó xuất hiện. Tách dòng giải nghĩa kết quả khỏi chú thích vật liệu. Với clip lặp, đồng bộ cả nhãn đã thêm ở đầu và cuối. | So khung đầu/cuối, khoảng giữ để đọc và màn hình rộng 360 px sau nén. |
+| Video thai ngoài tử cung có nhiều mốc âm và camera nhưng thiếu một cụm dễ nhớ như sóng hoặc cú đạp của siêu âm V22. | Chọn chuỗi hành động cùng họ ở storyboard, thiết kế nhịp mở và nhịp đáp, giữ một tiếng trụ dễ nhận ra qua các nhấn. Dồn hình, âm và điểm máy vào cùng mốc ở đoạn cần nổi bật. | Xem riêng một cụm có tiếng và tắt tiếng. Thử gõ được nhịp, thấy được điều đổi ở từng nhấn và nhận ra chỗ nghỉ giữa hai nhóm. |
+| Đầu loa trong video phôi làm tổ nhìn giống cái chuông vì miệng mở quá tròn và tua tỏa đều. | Vẽ các nếp tua thuôn, cong và hòa vào đầu vòi. Gợi miệng mở bằng nét lõm nhỏ theo góc nhìn. Giữ quan hệ đầu loa gần buồng trứng theo nguồn giải phẫu. | So hai bên ở khung rộng và ở cú máy tiến cận. Đối chiếu hình dáng với sơ đồ và thấy rõ buồng trứng là một cấu trúc riêng. |
+| Khi zoom vào phôi dâu, tiêu đề sát thành vòi và mép phôi chạm vùng che caption dài. | Chỉnh điểm neo và đường đi trong lòng vòi để giữ khoảng sáng cho tiêu đề và đưa phần tế bào lên khỏi vùng che. | So khung cận nhất của MP4 ở 360 × 640 và với mô phỏng giao diện TikTok. Kiểm cả dấu chữ, vành màng và phần tế bào ở đáy cụm. |

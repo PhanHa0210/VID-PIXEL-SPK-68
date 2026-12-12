@@ -1,0 +1,101 @@
+{
+  "source": "Vòng tránh thai hoạt động thế nào?",
+  "reference": "../../mau-vong-tranh-thai.mp4",
+  "native_canvas": [
+    360,
+    640
+  ],
+  "reference_fps": 30,
+  "layers": {
+    "background": "nen-xanh-ngoc.png",
+    "anatomy": "tu-cung-mat-cat.png",
+    "mucus": "lop-chat-nhay.png",
+    "iud": "lop-vong-noi-tiet.png"
+  },
+  "composition_order": [
+    "background",
+    "anatomy",
+    "mucus",
+    "iud"
+  ],
+  "anchors": {
+    "uterine_cavity": [
+      180,
+      270
+    ],
+    "cervix": [
+      180,
+      385
+    ],
+    "iud_reservoir": [
+      180,
+      253
+    ],
+    "ovary_left": [
+      53,
+      261
+    ],
+    "ovary_right": [
+      307,
+      261
+    ]
+  },
+  "animations": {
+    "sperm_bright": {
+      "file": "tinh-trung-sang.png",
+      "frame_size": [
+        32,
+        40
+      ],
+      "columns": 6,
+      "frames": 12,
+      "anchor": [
+        16,
+        8
+      ],
+      "loop": true
+    },
+    "sperm_muted": {
+      "file": "tinh-trung-diu.png",
+      "frame_size": [
+        32,
+        40
+      ],
+      "columns": 6,
+      "frames": 12,
+      "anchor": [
+        16,
+        8
+      ],
+      "loop": true
+    },
+    "pop": {
+      "file": "pop.png",
+      "frame_size": [
+        52,
+        40
+      ],
+      "columns": 4,
+      "frames": 8,
+      "anchor": [
+        26,
+        20
+      ],
+      "loop": false
+    },
+    "particle_release": {
+      "file": "hat-bung-sang.png",
+      "frame_size": [
+        64,
+        44
+      ],
+      "columns": 7,
+      "frames": 21,
+      "anchor": [
+        16,
+        24
+      ],
+      "loop": false
+    }
+  }
+}

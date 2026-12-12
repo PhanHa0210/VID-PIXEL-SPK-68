@@ -1,0 +1,757 @@
+{
+  "fps": 30,
+  "frames": 632,
+  "canvas": [
+    1080,
+    1920
+  ],
+  "markers": {
+    "open": 0,
+    "title": 12,
+    "aim": 43,
+    "push": 49,
+    "lock": 61,
+    "tube_reveal": 73,
+    "swim_1": 85,
+    "swim_2": 97,
+    "swim_3": 103,
+    "swim_4": 109,
+    "touch": 128,
+    "touch_reply": 134,
+    "fuse": 140,
+    "zygote": 152,
+    "travel": 170,
+    "cleave_2": 207,
+    "two_echo": 213,
+    "cleave_4": 255,
+    "four_echo": 261,
+    "cleave_8": 277,
+    "eight_echo": 283,
+    "eight_reply": 289,
+    "eight_last": 292,
+    "morula": 310,
+    "morula_echo": 319,
+    "entrance": 328,
+    "route_one": 341,
+    "route_two": 359,
+    "route_three": 365,
+    "route_four": 371,
+    "arrive": 383,
+    "cavity": 389,
+    "blast": 414,
+    "blast_echo": 420,
+    "wall_reveal": 432,
+    "wall_label": 444,
+    "shell_open": 456,
+    "shell_reply": 462,
+    "hatch": 474,
+    "approach_wall": 486,
+    "attach": 511,
+    "attach_reply": 517,
+    "implant": 535,
+    "implant_echo": 541,
+    "pull": 572,
+    "return_title": 596,
+    "result": 608
+  },
+  "shots": [
+    {
+      "id": "overview",
+      "in": 0,
+      "out": 73,
+      "move": "push-in",
+      "goal": "Xác định đoạn ngoài của vòi trứng.",
+      "angle": "Mặt cắt theo hướng của hành trình.",
+      "framing": "Toàn cảnh rồi tiến vào bên phải khung.",
+      "subject": "Cơ quan sinh sản, noãn.",
+      "anchor": "Một điểm trên vòi trứng.",
+      "rest": "Giữ đủ để đọc tựa rồi khóa quanh noãn.",
+      "hits": [
+        0,
+        12,
+        43,
+        49,
+        61
+      ]
+    },
+    {
+      "id": "fertilization",
+      "in": 73,
+      "out": 170,
+      "move": "push-in",
+      "goal": "Thấy một tinh trùng tiếp xúc và thụ tinh.",
+      "angle": "Mặt cắt theo hướng của hành trình.",
+      "framing": "Mặt cắt của vòi trứng.",
+      "subject": "Noãn và tinh trùng.",
+      "anchor": "Bề mặt noãn.",
+      "rest": "Giữ hình hợp tử đủ đọc.",
+      "hits": [
+        73,
+        85,
+        97,
+        103,
+        109,
+        128,
+        134,
+        140,
+        152
+      ]
+    },
+    {
+      "id": "cleavage",
+      "in": 170,
+      "out": 328,
+      "move": "tracking",
+      "goal": "Theo một phôi đang chia tế bào về tử cung.",
+      "angle": "Mặt cắt theo hướng của hành trình.",
+      "framing": "Macro trong vòi trứng.",
+      "subject": "Phôi vẫn trong màng.",
+      "anchor": "Cùng một phôi qua các giai đoạn.",
+      "rest": "Cụm hai nhấn, bốn nhấn và phôi dâu tụ chặt. Giữ hình trước khi lùi để nối lại mặt cắt rộng.",
+      "hits": [
+        170,
+        207,
+        213,
+        255,
+        261,
+        277,
+        283,
+        289,
+        292,
+        310,
+        319
+      ]
+    },
+    {
+      "id": "transit",
+      "in": 328,
+      "out": 389,
+      "move": "tracking",
+      "goal": "Nhìn thấy đường từ bên phải vòi trứng vào buồng tử cung.",
+      "angle": "Mặt cắt theo hướng của hành trình.",
+      "framing": "Mặt cắt rộng theo đường ống.",
+      "subject": "Phôi dâu.",
+      "anchor": "Một phôi đi từ vòi trứng vào buồng tử cung.",
+      "rest": "Cùng hướng bơi với cảnh trước.",
+      "hits": [
+        328,
+        341,
+        359,
+        365,
+        371,
+        383
+      ]
+    },
+    {
+      "id": "implant",
+      "in": 389,
+      "out": 572,
+      "move": "push-in",
+      "goal": "Thấy phôi nang, thoát màng rồi bắt đầu bám niêm mạc.",
+      "angle": "Mặt cắt theo hướng của hành trình.",
+      "framing": "Cận mặt niêm mạc.",
+      "subject": "Phôi nang, màng bao và niêm mạc.",
+      "anchor": "Điểm bám của phôi.",
+      "rest": "Giữ hình điểm tiếp xúc đủ lâu.",
+      "hits": [
+        389,
+        414,
+        420,
+        432,
+        444,
+        456,
+        462,
+        474,
+        486,
+        511,
+        517,
+        535,
+        541
+      ]
+    },
+    {
+      "id": "close",
+      "in": 572,
+      "out": 632,
+      "move": "pull-out",
+      "goal": "Chỉ lại vị trí làm tổ trong tử cung.",
+      "angle": "Mặt cắt theo hướng của hành trình.",
+      "framing": "Từ vi thể về mặt cắt toàn cảnh.",
+      "subject": "Điểm làm tổ.",
+      "anchor": "Niêm mạc tử cung.",
+      "rest": "Để câu chốt đọc được.",
+      "hits": [
+        572,
+        596,
+        608
+      ]
+    }
+  ],
+  "review_frames": [
+    0,
+    36,
+    43,
+    72,
+    73,
+    104,
+    108,
+    109,
+    110,
+    121,
+    122,
+    127,
+    128,
+    129,
+    130,
+    133,
+    134,
+    135,
+    136,
+    139,
+    140,
+    141,
+    169,
+    170,
+    200,
+    206,
+    207,
+    208,
+    248,
+    254,
+    255,
+    256,
+    271,
+    276,
+    277,
+    278,
+    287,
+    291,
+    292,
+    293,
+    303,
+    309,
+    310,
+    311,
+    327,
+    328,
+    358,
+    383,
+    388,
+    389,
+    414,
+    468,
+    473,
+    474,
+    475,
+    480,
+    506,
+    510,
+    511,
+    512,
+    529,
+    534,
+    535,
+    536,
+    571,
+    572,
+    601,
+    631
+  ],
+  "motion_phrases": [
+    {
+      "id": "fertilization",
+      "hits": [
+        {
+          "marker": "swim_4",
+          "visual": "Nhóm tinh trùng bơi về phía trứng.",
+          "sound": "dart",
+          "gain_db": 0.2,
+          "camera_step": {
+            "x": 109,
+            "y": 192,
+            "scale": 1.1,
+            "lead_frames": 5,
+            "start_frame": 104
+          },
+          "frame": 109
+        },
+        {
+          "marker": "touch",
+          "visual": "Khóa hình vào điểm tiếp xúc sát màng noãn.",
+          "sound": "touch",
+          "gain_db": 0.65,
+          "camera_step": {
+            "x": 114,
+            "y": 192,
+            "scale": 1.21,
+            "lead_frames": 6,
+            "start_frame": 122
+          },
+          "frame": 128
+        },
+        {
+          "marker": "touch_reply",
+          "visual": "Tiến nhẹ khi đầu tinh trùng tới mép màng.",
+          "sound": "entry-snap",
+          "gain_db": 0.45,
+          "camera_step": {
+            "x": 106,
+            "y": 192,
+            "scale": 1.34,
+            "lead_frames": 4,
+            "start_frame": 130
+          },
+          "frame": 134
+        },
+        {
+          "marker": "fuse",
+          "visual": "Tiến vào điểm tinh trùng đi vào noãn và lộ nhấn sáng bên trong.",
+          "sound": "fusion-pop",
+          "gain_db": 0.9,
+          "camera_step": {
+            "x": 103,
+            "y": 192,
+            "scale": 1.47,
+            "lead_frames": 4,
+            "start_frame": 136
+          },
+          "frame": 140
+        }
+      ]
+    },
+    {
+      "id": "cleavage",
+      "hits": [
+        {
+          "marker": "cleave_2",
+          "visual": "Phôi tách thành hai tế bào trong cùng màng.",
+          "sound": "divide",
+          "gain_db": 0.55,
+          "camera_step": {
+            "x": 110,
+            "y": 192,
+            "scale": 1.25,
+            "lead_frames": 7,
+            "start_frame": 200
+          },
+          "frame": 207
+        },
+        {
+          "marker": "cleave_4",
+          "visual": "Tiến vào lúc tế bào đầu tiên của cặp bắt đầu tách.",
+          "sound": "split-body",
+          "gain_db": 0.5,
+          "camera_step": {
+            "x": 108,
+            "y": 189,
+            "scale": 1.39,
+            "lead_frames": 7,
+            "start_frame": 248
+          },
+          "frame": 255
+        },
+        {
+          "marker": "cleave_8",
+          "visual": "Mở cụm bốn lần tách trên cùng điểm bám.",
+          "sound": "split-rise",
+          "gain_db": 0.8,
+          "camera_step": {
+            "x": 105,
+            "y": 187,
+            "scale": 1.51,
+            "lead_frames": 6,
+            "start_frame": 271
+          },
+          "frame": 277
+        },
+        {
+          "marker": "eight_last",
+          "visual": "Đến cặp cuối và giữ hình cho thấy đủ tám tế bào.",
+          "sound": "split-top",
+          "gain_db": 1,
+          "camera_step": {
+            "x": 102,
+            "y": 186,
+            "scale": 1.6,
+            "lead_frames": 5,
+            "start_frame": 287
+          },
+          "frame": 292
+        },
+        {
+          "marker": "morula",
+          "visual": "Tiến cận khi cụm tế bào tụ chặt trong màng.",
+          "sound": "compact",
+          "gain_db": 0.9,
+          "camera_step": {
+            "x": 100,
+            "y": 186,
+            "scale": 1.7,
+            "lead_frames": 7,
+            "start_frame": 303
+          },
+          "frame": 310
+        }
+      ]
+    },
+    {
+      "id": "implanted",
+      "hits": [
+        {
+          "marker": "hatch",
+          "visual": "Tiến nhẹ khi phôi nang chui ra khỏi màng.",
+          "sound": "develop",
+          "gain_db": 0.1,
+          "camera_step": {
+            "x": 108,
+            "y": 209,
+            "scale": 1.26,
+            "lead_frames": 6,
+            "start_frame": 468
+          },
+          "frame": 474
+        },
+        {
+          "marker": "attach",
+          "visual": "Tiến vào đúng mép niêm mạc vừa tiếp xúc.",
+          "sound": "settle",
+          "gain_db": 0.85,
+          "camera_step": {
+            "x": 110,
+            "y": 213,
+            "scale": 1.4,
+            "lead_frames": 5,
+            "start_frame": 506
+          },
+          "frame": 511
+        },
+        {
+          "marker": "implant",
+          "visual": "Giữ đích máy khi phôi bắt đầu làm tổ.",
+          "sound": "resolve",
+          "gain_db": 0.4,
+          "camera_step": {
+            "x": 110,
+            "y": 215,
+            "scale": 1.48,
+            "lead_frames": 6,
+            "start_frame": 529
+          },
+          "frame": 535
+        }
+      ]
+    }
+  ],
+  "scale_reveals": [
+    {
+      "shot": "overview",
+      "at": "aim",
+      "scale": "Toàn cảnh",
+      "anchor": "Đoạn ngoài vòi trứng",
+      "reveals": "Noãn ở gần buồng trứng",
+      "action": "Khoanh đúng đoạn vòi.",
+      "sources": [
+        "https://www.ucsfhealth.org/health-articles/conception-how-it-works",
+        "https://www.mayoclinic.org/healthy-lifestyle/pregnancy-week-by-week/multimedia/fertilization-and-implantation/img-20008656"
+      ],
+      "frame": 43
+    },
+    {
+      "shot": "fertilization",
+      "at": "tube_reveal",
+      "scale": "Mặt cắt",
+      "anchor": "Noãn",
+      "reveals": "Thụ tinh xảy ra trong vòi trứng",
+      "action": "Tinh trùng tiến đến bề mặt noãn.",
+      "sources": [
+        "https://www.ucsfhealth.org/health-articles/conception-how-it-works",
+        "https://www.mayoclinic.org/healthy-lifestyle/pregnancy-week-by-week/multimedia/fertilization-and-implantation/img-20008656"
+      ],
+      "frame": 73
+    },
+    {
+      "shot": "cleavage",
+      "at": "cleave_2",
+      "scale": "Macro",
+      "anchor": "Phôi trong màng",
+      "reveals": "Phôi phân chia khi đi qua vòi trứng",
+      "action": "Từ một tế bào thành hai.",
+      "sources": [
+        "https://www.ucsfhealth.org/health-articles/conception-how-it-works",
+        "https://www.mayoclinic.org/healthy-lifestyle/pregnancy-week-by-week/multimedia/fertilization-and-implantation/img-20008656"
+      ],
+      "frame": 207
+    },
+    {
+      "shot": "cleavage",
+      "at": "morula",
+      "scale": "Macro cận hơn",
+      "anchor": "Cụm tế bào",
+      "reveals": "Các tế bào áp sát khi phôi dâu hình thành",
+      "action": "Thấy cụm đặc dần trong cùng một màng.",
+      "sources": [
+        "https://www.ucsfhealth.org/health-articles/conception-how-it-works",
+        "https://www.mayoclinic.org/healthy-lifestyle/pregnancy-week-by-week/multimedia/fertilization-and-implantation/img-20008656"
+      ],
+      "frame": 310
+    },
+    {
+      "shot": "transit",
+      "at": "arrive",
+      "scale": "Mặt cắt toàn cảnh",
+      "anchor": "Phôi",
+      "reveals": "Phôi đi từ vòi trứng vào buồng tử cung",
+      "action": "Thấy phôi tới lòng tử cung.",
+      "sources": [
+        "https://www.ucsfhealth.org/health-articles/conception-how-it-works",
+        "https://www.mayoclinic.org/healthy-lifestyle/pregnancy-week-by-week/multimedia/fertilization-and-implantation/img-20008656"
+      ],
+      "frame": 383
+    },
+    {
+      "shot": "implant",
+      "at": "blast",
+      "scale": "Buồng tử cung",
+      "anchor": "Tâm phôi",
+      "reveals": "Phôi nang có khoang dịch",
+      "action": "Khoang hiện ra trong phôi.",
+      "sources": [
+        "https://www.ucsfhealth.org/health-articles/conception-how-it-works",
+        "https://www.mayoclinic.org/healthy-lifestyle/pregnancy-week-by-week/multimedia/fertilization-and-implantation/img-20008656"
+      ],
+      "frame": 414
+    },
+    {
+      "shot": "implant",
+      "at": "implant",
+      "scale": "Cận niêm mạc",
+      "anchor": "Điểm tiếp xúc",
+      "reveals": "Phôi bám vào niêm mạc tử cung",
+      "action": "Bám và bắt đầu lún vào lớp niêm mạc.",
+      "sources": [
+        "https://www.ucsfhealth.org/health-articles/conception-how-it-works",
+        "https://www.mayoclinic.org/healthy-lifestyle/pregnancy-week-by-week/multimedia/fertilization-and-implantation/img-20008656"
+      ],
+      "frame": 535
+    }
+  ],
+  "music": {
+    "bpm": 148,
+    "meter": 4,
+    "offset_s": 0,
+    "source_offset_s": 0,
+    "mood": "adventure",
+    "root": "G",
+    "seed": 283407
+  },
+  "beat_grid": [
+    {
+      "beat": 0,
+      "frame": 0
+    },
+    {
+      "beat": 1,
+      "frame": 12
+    },
+    {
+      "beat": 2,
+      "frame": 24
+    },
+    {
+      "beat": 3,
+      "frame": 36
+    },
+    {
+      "beat": 4,
+      "frame": 49
+    },
+    {
+      "beat": 5,
+      "frame": 61
+    },
+    {
+      "beat": 6,
+      "frame": 73
+    },
+    {
+      "beat": 7,
+      "frame": 85
+    },
+    {
+      "beat": 8,
+      "frame": 97
+    },
+    {
+      "beat": 9,
+      "frame": 109
+    },
+    {
+      "beat": 10,
+      "frame": 122
+    },
+    {
+      "beat": 11,
+      "frame": 134
+    },
+    {
+      "beat": 12,
+      "frame": 146
+    },
+    {
+      "beat": 13,
+      "frame": 158
+    },
+    {
+      "beat": 14,
+      "frame": 170
+    },
+    {
+      "beat": 15,
+      "frame": 182
+    },
+    {
+      "beat": 16,
+      "frame": 195
+    },
+    {
+      "beat": 17,
+      "frame": 207
+    },
+    {
+      "beat": 18,
+      "frame": 219
+    },
+    {
+      "beat": 19,
+      "frame": 231
+    },
+    {
+      "beat": 20,
+      "frame": 243
+    },
+    {
+      "beat": 21,
+      "frame": 255
+    },
+    {
+      "beat": 22,
+      "frame": 268
+    },
+    {
+      "beat": 23,
+      "frame": 280
+    },
+    {
+      "beat": 24,
+      "frame": 292
+    },
+    {
+      "beat": 25,
+      "frame": 304
+    },
+    {
+      "beat": 26,
+      "frame": 316
+    },
+    {
+      "beat": 27,
+      "frame": 328
+    },
+    {
+      "beat": 28,
+      "frame": 341
+    },
+    {
+      "beat": 29,
+      "frame": 353
+    },
+    {
+      "beat": 30,
+      "frame": 365
+    },
+    {
+      "beat": 31,
+      "frame": 377
+    },
+    {
+      "beat": 32,
+      "frame": 389
+    },
+    {
+      "beat": 33,
+      "frame": 401
+    },
+    {
+      "beat": 34,
+      "frame": 414
+    },
+    {
+      "beat": 35,
+      "frame": 426
+    },
+    {
+      "beat": 36,
+      "frame": 438
+    },
+    {
+      "beat": 37,
+      "frame": 450
+    },
+    {
+      "beat": 38,
+      "frame": 462
+    },
+    {
+      "beat": 39,
+      "frame": 474
+    },
+    {
+      "beat": 40,
+      "frame": 486
+    },
+    {
+      "beat": 41,
+      "frame": 499
+    },
+    {
+      "beat": 42,
+      "frame": 511
+    },
+    {
+      "beat": 43,
+      "frame": 523
+    },
+    {
+      "beat": 44,
+      "frame": 535
+    },
+    {
+      "beat": 45,
+      "frame": 547
+    },
+    {
+      "beat": 46,
+      "frame": 559
+    },
+    {
+      "beat": 47,
+      "frame": 572
+    },
+    {
+      "beat": 48,
+      "frame": 584
+    },
+    {
+      "beat": 49,
+      "frame": 596
+    },
+    {
+      "beat": 50,
+      "frame": 608
+    },
+    {
+      "beat": 51,
+      "frame": 620
+    }
+  ]
+}

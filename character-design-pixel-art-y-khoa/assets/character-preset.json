@@ -1,0 +1,20 @@
+{
+  "canvas": [360, 640],
+  "scale": 3,
+  "upscale": "nearest-neighbor",
+  "line_width_px": [1, 2],
+  "palette": {
+    "skin": ["#ffd1ac", "#f6b78e", "#df9475", "#be765e", "#774a42"],
+    "hair": ["#70515f", "#533947", "#392833", "#2b202b", "#241923"],
+    "purple": ["#aa8ac0", "#8d6da6", "#74568c", "#5b426f", "#3e2d52"],
+    "mint": ["#b0cabb", "#86a394", "#68857c", "#4d7168", "#365953"],
+    "rose": ["#dbb0a7", "#c59592", "#a8747a", "#905f69", "#654750"],
+    "clinic": ["#f7f3e2", "#e4e5d7", "#c6d5cc", "#9eafa9", "#657b77"]
+  },
+  "characters": {
+    "young": {"name": "Linh", "clothes": "purple", "hair_style": "bun", "form": "adult"},
+    "pregnant": {"name": "Mai", "clothes": "mint", "hair_style": "bun", "form": "pregnant"},
+    "postpartum": {"name": "An", "clothes": "rose", "hair_style": "pony", "form": "adult"},
+    "clinician": {"name": "Hà", "clothes": "clinic", "hair_style": "tucked", "form": "adult"}
+  }
+}

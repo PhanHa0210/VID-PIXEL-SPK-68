@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "profiles": {
+    "a": {
+      "label": "A · Rõ điểm rơi",
+      "max_tier": 1,
+      "grid": 2,
+      "layer_db": {
+        "lead": 3.5,
+        "reply": 2.8,
+        "air": -1.0
+      },
+      "pan_width": 0.5,
+      "envelope": 0.94,
+      "color": 0.91,
+      "duck_db": -2.3,
+      "swing": 0,
+      "reply_shape": [
+        0,
+        -1.6,
+        -2.8
+      ]
+    },
+    "b": {
+      "label": "B · Nhịp đối đáp",
+      "max_tier": 2,
+      "grid": 4,
+      "layer_db": {
+        "lead": 3.5,
+        "reply": 5.0,
+        "air": 2.1
+      },
+      "pan_width": 0.79,
+      "envelope": 1.04,
+      "color": 1,
+      "duck_db": -2.8,
+      "swing": 0.028,
+      "reply_shape": [
+        1,
+        -0.5,
+        -1.6
+      ]
+    },
+    "c": {
+      "label": "C · Arcade dày nhịp",
+      "max_tier": 3,
+      "grid": 16,
+      "layer_db": {
+        "lead": 3.1,
+        "reply": 4.5,
+        "air": 4.0
+      },
+      "pan_width": 0.97,
+      "envelope": 0.88,
+      "color": 1.12,
+      "duck_db": -3.2,
+      "swing": 0.041,
+      "reply_shape": [
+        0.6,
+        0.4,
+        -1.3
+      ]
+    }
+  }
+}

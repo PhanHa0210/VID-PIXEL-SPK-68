@@ -1,0 +1,356 @@
+{
+  "version": 1,
+  "variants_per_family": 16,
+  "families": [
+    {
+      "id": "gel",
+      "style": "16-bit",
+      "source": "sfx-tool",
+      "family": "soft",
+      "model": "bubble",
+      "pitch": 262,
+      "duration": 0.12,
+      "muffle": 1200,
+      "tonal": false,
+      "params": {
+        "rise": 0.18,
+        "h2": 0.12,
+        "softness": 7
+      }
+    },
+    {
+      "id": "tissue",
+      "style": "16-bit",
+      "source": "sfx-tool",
+      "family": "pop",
+      "model": "bubble",
+      "pitch": 330,
+      "duration": 0.13,
+      "muffle": 1650,
+      "tonal": false,
+      "params": {
+        "rise": 0.3,
+        "h2": 0.13,
+        "softness": 6
+      }
+    },
+    {
+      "id": "drop",
+      "style": "16-bit",
+      "source": "sfx-tool",
+      "family": "line",
+      "model": "bubble",
+      "pitch": 420,
+      "duration": 0.17,
+      "muffle": 2200,
+      "tonal": false,
+      "params": {
+        "rise": 0.46,
+        "doubleGain": 0.24,
+        "doubleOffsetMs": 36
+      }
+    },
+    {
+      "id": "wick",
+      "style": "16-bit",
+      "source": "sfx-tool",
+      "family": "soft",
+      "model": "bubble",
+      "pitch": 235,
+      "duration": 0.13,
+      "muffle": 1250,
+      "tonal": false,
+      "params": {
+        "rise": 0.13,
+        "softness": 10,
+        "doubleGain": 0.18,
+        "doubleOffsetMs": 26
+      }
+    },
+    {
+      "id": "tap-ui",
+      "style": "16-bit",
+      "source": "sfx-tool",
+      "family": "tick",
+      "model": "tap",
+      "pitch": 520,
+      "duration": 0.06,
+      "muffle": 2500,
+      "tonal": false,
+      "params": {
+        "ring": 5.7,
+        "noise": 0.15,
+        "settle": 0.2
+      }
+    },
+    {
+      "id": "latch",
+      "style": "16-bit",
+      "source": "sfx-tool",
+      "family": "thock",
+      "model": "tap",
+      "pitch": 285,
+      "duration": 0.11,
+      "muffle": 1800,
+      "tonal": false,
+      "params": {
+        "ring": 4.7,
+        "noise": 0.2,
+        "settle": 0.23
+      }
+    },
+    {
+      "id": "wood",
+      "style": "16-bit",
+      "source": "sfx-tool",
+      "family": "knock",
+      "model": "tap",
+      "pitch": 390,
+      "duration": 0.08,
+      "muffle": 1950,
+      "tonal": false,
+      "params": {
+        "h1Amp": 0.36,
+        "settle": 0.19,
+        "noise": 0.06
+      }
+    },
+    {
+      "id": "sub-click",
+      "style": "16-bit",
+      "source": "sfx-tool",
+      "family": "felt",
+      "model": "tap",
+      "pitch": 170,
+      "duration": 0.1,
+      "muffle": 950,
+      "tonal": false,
+      "params": {
+        "ring": 3.6,
+        "noise": 0.1,
+        "softness": 6
+      }
+    },
+    {
+      "id": "fabric",
+      "style": "16-bit",
+      "source": "sfx-tool",
+      "family": "felt",
+      "model": "tap",
+      "pitch": 205,
+      "duration": 0.14,
+      "muffle": 1550,
+      "tonal": false,
+      "params": {
+        "h1Amp": 0.04,
+        "noise": 0.56,
+        "noiseLo": 320,
+        "noiseHi": 1600,
+        "softness": 9
+      }
+    },
+    {
+      "id": "pulse",
+      "style": "8-bit",
+      "source": "sfx-tool",
+      "family": "pop",
+      "model": "bubble",
+      "pitch": 392,
+      "duration": 0.14,
+      "muffle": 2400,
+      "tonal": true,
+      "params": {
+        "rise": 0.25,
+        "h2": 0.26,
+        "ring": 4.8
+      }
+    },
+    {
+      "id": "echo",
+      "style": "16-bit",
+      "source": "sfx-tool",
+      "family": "soft",
+      "model": "bubble",
+      "pitch": 523,
+      "duration": 0.18,
+      "muffle": 2400,
+      "tonal": true,
+      "params": {
+        "rise": 0.04,
+        "h2": 0.06,
+        "ring": 3.8
+      }
+    },
+    {
+      "id": "return",
+      "style": "16-bit",
+      "source": "sfx-tool",
+      "family": "line",
+      "model": "bubble",
+      "pitch": 440,
+      "duration": 0.15,
+      "muffle": 2150,
+      "tonal": true,
+      "params": {
+        "rise": 0.05,
+        "doubleGain": 0.18,
+        "doubleOffsetMs": 42,
+        "softness": 5
+      }
+    },
+    {
+      "id": "spark",
+      "style": "8-bit",
+      "source": "sfx-tool",
+      "family": "pop",
+      "model": "bubble",
+      "pitch": 660,
+      "duration": 0.082,
+      "muffle": 3150,
+      "tonal": true,
+      "params": {
+        "rise": 0.12,
+        "h2": 0.3,
+        "ring": 5.9
+      }
+    },
+    {
+      "id": "gate",
+      "style": "8-bit",
+      "source": "sfx-tool",
+      "family": "line",
+      "model": "bubble",
+      "pitch": 520,
+      "duration": 0.115,
+      "muffle": 2900,
+      "tonal": true,
+      "params": {
+        "rise": 0.18,
+        "doubleGain": 0.19,
+        "doubleRatio": 1.5,
+        "doubleOffsetMs": 25
+      }
+    },
+    {
+      "id": "glass",
+      "style": "16-bit",
+      "source": "sfx-tool",
+      "family": "chime",
+      "model": "chime",
+      "pitch": 523,
+      "duration": 0.44,
+      "muffle": 3100,
+      "tonal": true,
+      "params": {
+        "interval": 1.4983,
+        "secondGain": 0.38,
+        "delayMs": 72,
+        "bright": 0.16,
+        "ring": 5.2
+      }
+    },
+    {
+      "id": "bell-soft",
+      "style": "16-bit",
+      "source": "sfx-tool",
+      "family": "chime",
+      "model": "chime",
+      "pitch": 392,
+      "duration": 0.36,
+      "muffle": 2200,
+      "tonal": true,
+      "params": {
+        "interval": 1.4983,
+        "secondGain": 0.2,
+        "delayMs": 64,
+        "bright": 0.1,
+        "ring": 6
+      }
+    },
+    {
+      "id": "confirmation",
+      "style": "16-bit",
+      "source": "sfx-tool",
+      "family": "chime",
+      "model": "chime",
+      "pitch": 660,
+      "duration": 0.47,
+      "muffle": 3450,
+      "tonal": true,
+      "params": {
+        "interval": 1.4983,
+        "secondGain": 0.27,
+        "delayMs": 74,
+        "bright": 0.22,
+        "softness": 6
+      }
+    },
+    {
+      "id": "bed-tone",
+      "style": "16-bit",
+      "source": "sfx-tool",
+      "family": "chime",
+      "model": "chime",
+      "pitch": 262,
+      "duration": 0.68,
+      "muffle": 1450,
+      "tonal": true,
+      "params": {
+        "interval": 1.4983,
+        "secondGain": 0.17,
+        "delayMs": 100,
+        "softness": 26,
+        "bright": 0.04,
+        "ring": 3.3
+      }
+    },
+    {
+      "id": "air",
+      "style": "8-bit",
+      "source": "chipgen",
+      "category": "whoosh",
+      "muffle": 2950,
+      "tonal": false
+    },
+    {
+      "id": "dash",
+      "style": "8-bit",
+      "source": "chipgen",
+      "category": "dash",
+      "muffle": 2950,
+      "tonal": false
+    },
+    {
+      "id": "chip",
+      "style": "8-bit",
+      "source": "chipgen",
+      "category": "blip",
+      "muffle": 2700,
+      "tonal": false
+    },
+    {
+      "id": "pixel-lock",
+      "style": "8-bit",
+      "source": "chipgen",
+      "category": "confirm",
+      "muffle": 2720,
+      "tonal": false
+    },
+    {
+      "id": "shine",
+      "style": "8-bit",
+      "source": "chipgen",
+      "category": "heal",
+      "muffle": 3050,
+      "tonal": false
+    },
+    {
+      "id": "phase",
+      "style": "8-bit",
+      "source": "chipgen",
+      "category": "teleport",
+      "muffle": 2800,
+      "tonal": false
+    }
+  ]
+}

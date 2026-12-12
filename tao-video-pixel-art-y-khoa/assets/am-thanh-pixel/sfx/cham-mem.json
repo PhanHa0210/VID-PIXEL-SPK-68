@@ -1,0 +1,19 @@
+{
+  "name": "cham-mem",
+  "family": "soft",
+  "model": "bubble",
+  "seed": 101,
+  "description": "Tiếng chạm gel mềm ở đầu dò.",
+  "params": {
+    "variation": 0,
+    "loudness": -24,
+    "pitch": 261.63,
+    "rise": 0.15,
+    "riseTime": 0.24,
+    "length": 0.12,
+    "h2": 0.12,
+    "softness": 6,
+    "ring": 4.5,
+    "muffle": 1150
+  }
+}
