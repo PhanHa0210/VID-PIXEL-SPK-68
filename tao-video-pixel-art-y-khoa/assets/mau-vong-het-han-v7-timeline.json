@@ -1,0 +1,627 @@
+{
+  "fps": 30,
+  "frames": 500,
+  "canvas": [
+    1080,
+    1920
+  ],
+  "markers": {
+    "title": 0,
+    "title_detail": 6,
+    "iud_ping": 22,
+    "sac_ping": 34,
+    "aim": 53,
+    "aim_echo": 59,
+    "push": 66,
+    "zoom_pass_1": 72,
+    "zoom_pass_2": 78,
+    "lock": 84,
+    "shutter_reply": 88,
+    "cut": 91,
+    "play": 100,
+    "wall_note": 109,
+    "grow_1": 116,
+    "grow_1_echo": 122,
+    "tape_1": 125,
+    "grow_2": 134,
+    "sac_note": 141,
+    "grow_2_echo_1": 144,
+    "tape_2": 147,
+    "grow_2_echo_2": 150,
+    "grow_3": 156,
+    "grow_3_echo_1": 163,
+    "tape_3": 166,
+    "grow_3_echo_2": 169,
+    "grow_3_echo_3": 173,
+    "grow_3_echo_4": 178,
+    "near": 188,
+    "near_echo": 197,
+    "near_last": 206,
+    "risk": 225,
+    "risk_lock": 244,
+    "ramp_1": 250,
+    "ramp_2": 256,
+    "ramp_3": 261,
+    "pre_risk": 266,
+    "ramp_4": 270,
+    "bleed_start": 275,
+    "bleed_1": 291,
+    "flow_1": 297,
+    "bleed_2": 306,
+    "flow_2": 313,
+    "bleed_3": 319,
+    "bleed_4": 325,
+    "bleed_5": 331,
+    "flow_3": 336,
+    "flow_4": 341,
+    "flow_5": 345,
+    "cervix_note": 353,
+    "bleed_exit": 369,
+    "exit_2": 377,
+    "exit_3": 383,
+    "alert": 412,
+    "alert_line": 425
+  },
+  "shots": [
+    {
+      "id": "opening",
+      "in": 0,
+      "out": 100,
+      "move": "push-in",
+      "goal": "Nêu có thai khi vòng hết hạn, khóa khung rồi đi vào cùng mặt cắt.",
+      "framing": "Cận giải phẫu, dọc 9:16",
+      "angle": "Mặt cắt trước.",
+      "subject": "Khoảng giữa vòng và phôi.",
+      "anchor": "Khoảng giữa vòng và phôi.",
+      "rest": "Giữ điểm đọc trước khi đổi cảnh.",
+      "hits": [
+        0,
+        6,
+        22,
+        34,
+        53,
+        59,
+        66,
+        72,
+        78,
+        84,
+        88,
+        91
+      ]
+    },
+    {
+      "id": "growth",
+      "in": 100,
+      "out": 225,
+      "move": "macro-zoom",
+      "goal": "Tua từ tuần 6 đến 8. Chỉ rõ thành tử cung và túi thai theo nhịp.",
+      "framing": "Cận giải phẫu, dọc 9:16",
+      "angle": "Mặt cắt trước.",
+      "subject": "Túi thai lớn dần đến sát vòng.",
+      "anchor": "Túi thai lớn dần đến sát vòng.",
+      "rest": "Giữ điểm đọc trước khi đổi cảnh.",
+      "hits": [
+        100,
+        109,
+        116,
+        122,
+        125,
+        134,
+        141,
+        144,
+        147,
+        150,
+        156,
+        163,
+        166,
+        169,
+        173,
+        178,
+        188,
+        197,
+        206
+      ]
+    },
+    {
+      "id": "risk",
+      "in": 225,
+      "out": 275,
+      "move": "push-in",
+      "goal": "Nhấn nguy cơ sảy thai khi vòng vẫn ở trong tử cung.",
+      "framing": "Cận giải phẫu, dọc 9:16",
+      "angle": "Mặt cắt trước.",
+      "subject": "Túi thai và vòng trong cùng mặt cắt.",
+      "anchor": "Túi thai và vòng trong cùng mặt cắt.",
+      "rest": "Giữ điểm đọc trước khi đổi cảnh.",
+      "hits": [
+        225,
+        244,
+        250,
+        256,
+        261,
+        266,
+        270
+      ]
+    },
+    {
+      "id": "bleeding",
+      "in": 275,
+      "out": 500,
+      "move": "tracking",
+      "goal": "Theo dòng máu, chỉ cổ tử cung rồi giữ rõ câu cảnh báo.",
+      "framing": "Cận giải phẫu, dọc 9:16",
+      "angle": "Mặt cắt trước.",
+      "subject": "Thành tử cung và đường qua cổ tử cung.",
+      "anchor": "Thành tử cung và đường qua cổ tử cung.",
+      "rest": "Giữ điểm đọc trước khi đổi cảnh.",
+      "hits": [
+        275,
+        291,
+        297,
+        306,
+        313,
+        319,
+        325,
+        331,
+        336,
+        341,
+        345,
+        353,
+        369,
+        377,
+        383,
+        412,
+        425
+      ]
+    }
+  ],
+  "review_frames": [
+    0,
+    49,
+    99,
+    100,
+    111,
+    115,
+    116,
+    117,
+    121,
+    122,
+    123,
+    129,
+    133,
+    134,
+    135,
+    139,
+    143,
+    144,
+    145,
+    151,
+    155,
+    156,
+    157,
+    158,
+    162,
+    163,
+    164,
+    173,
+    177,
+    178,
+    179,
+    183,
+    187,
+    188,
+    189,
+    192,
+    196,
+    197,
+    198,
+    201,
+    205,
+    206,
+    207,
+    224,
+    225,
+    239,
+    243,
+    244,
+    245,
+    249,
+    261,
+    265,
+    266,
+    267,
+    274,
+    275,
+    387,
+    499
+  ],
+  "motion_phrases": [
+    {
+      "id": "growth",
+      "hits": [
+        {
+          "marker": "grow_1",
+          "visual": "Túi thai lớn nhẹ ở nhịp đầu.",
+          "sound": "growth",
+          "camera_step": {
+            "x": 183,
+            "y": 285,
+            "scale": 1.31,
+            "lead_frames": 5,
+            "start_frame": 111
+          },
+          "frame": 116
+        },
+        {
+          "marker": "grow_1_echo",
+          "visual": "Tiến nhẹ theo nét sáng ngoài túi thai.",
+          "sound": "growth-echo",
+          "camera_step": {
+            "x": 185,
+            "y": 284,
+            "scale": 1.35,
+            "lead_frames": 5,
+            "start_frame": 117
+          },
+          "frame": 122
+        },
+        {
+          "marker": "grow_2",
+          "visual": "Phôi rõ hơn trong cùng túi thai.",
+          "sound": "growth-rise",
+          "camera_step": {
+            "x": 188,
+            "y": 280,
+            "scale": 1.42,
+            "lead_frames": 5,
+            "start_frame": 129
+          },
+          "frame": 134
+        },
+        {
+          "marker": "grow_2_echo_1",
+          "visual": "Cận theo nhịp sáng thứ hai.",
+          "sound": "growth-echo",
+          "camera_step": {
+            "x": 190,
+            "y": 278,
+            "scale": 1.46,
+            "lead_frames": 5,
+            "start_frame": 139
+          },
+          "frame": 144
+        },
+        {
+          "marker": "grow_3",
+          "visual": "Giữ cả phôi và vòng khi túi thai lớn dần.",
+          "sound": "growth-last",
+          "camera_step": {
+            "x": 191,
+            "y": 275,
+            "scale": 1.51,
+            "lead_frames": 5,
+            "start_frame": 151
+          },
+          "frame": 156
+        },
+        {
+          "marker": "grow_3_echo_1",
+          "visual": "Tiến nhẹ khi viền túi thai xuất hiện lần đầu.",
+          "sound": "growth-echo",
+          "camera_step": {
+            "x": 191,
+            "y": 274,
+            "scale": 1.55,
+            "lead_frames": 5,
+            "start_frame": 158
+          },
+          "frame": 163
+        },
+        {
+          "marker": "grow_3_echo_4",
+          "visual": "Chốt nấc cuối trong cụm tuần 8.",
+          "sound": "growth-echo-last",
+          "camera_step": {
+            "x": 191,
+            "y": 274,
+            "scale": 1.59,
+            "lead_frames": 5,
+            "start_frame": 173
+          },
+          "frame": 178
+        },
+        {
+          "marker": "near",
+          "visual": "Đưa mắt vào vị trí gần nhau của túi thai và vòng.",
+          "sound": "near",
+          "camera_step": {
+            "x": 190,
+            "y": 272,
+            "scale": 1.63,
+            "lead_frames": 5,
+            "start_frame": 183
+          },
+          "frame": 188
+        },
+        {
+          "marker": "near_echo",
+          "visual": "Giữ cú cận và làm rõ vòng vẫn còn ở đó.",
+          "sound": "near-detail",
+          "camera_step": {
+            "x": 193,
+            "y": 272,
+            "scale": 1.66,
+            "lead_frames": 5,
+            "start_frame": 192
+          },
+          "frame": 197
+        },
+        {
+          "marker": "near_last",
+          "visual": "Nhấn cuối trước khi hiện nguy cơ.",
+          "sound": "near-last",
+          "camera_step": {
+            "x": 193,
+            "y": 272,
+            "scale": 1.71,
+            "lead_frames": 5,
+            "start_frame": 201
+          },
+          "frame": 206
+        }
+      ]
+    },
+    {
+      "id": "risk",
+      "hits": [
+        {
+          "marker": "risk_lock",
+          "visual": "Tiến thêm vào khung bao cả túi thai và vòng.",
+          "sound": "build-tension",
+          "camera_step": {
+            "x": 194,
+            "y": 264,
+            "scale": 1.76,
+            "lead_frames": 5,
+            "start_frame": 239
+          },
+          "frame": 244
+        },
+        {
+          "marker": "pre_risk",
+          "visual": "Khóa cận và nghỉ ngắn trước khi xuất hiện máu.",
+          "sound": "pre-risk",
+          "camera_step": {
+            "x": 196,
+            "y": 264,
+            "scale": 1.84,
+            "lead_frames": 5,
+            "start_frame": 261
+          },
+          "frame": 266
+        }
+      ]
+    }
+  ],
+  "scale_reveals": [
+    {
+      "shot": "growth",
+      "at": "play",
+      "scale": "Mặt cắt tử cung",
+      "anchor": "Vòng và túi thai",
+      "reveals": "Túi thai và vòng có thể cùng hiện diện trong tử cung.",
+      "action": "Giữ hai cấu trúc trong một khung khi thai lớn dần.",
+      "sources": [
+        "https://link.springer.com/article/10.1007/s13089-011-0068-1",
+        "https://www.cdc.gov/contraception/hcp/usspr/intrauterine-contraception.html#cdc_contraception_guideline-management-of-the-iud-when-a-cu-iud-or-an-lng-iud-user-is-found-to-be-pregnant"
+      ],
+      "frame": 100
+    },
+    {
+      "shot": "risk",
+      "at": "risk",
+      "scale": "Mặt cắt buồng tử cung",
+      "anchor": "Túi thai và vòng",
+      "reveals": "Nguy cơ sảy thai tăng khi vòng vẫn còn trong tử cung.",
+      "action": "Giữ hình đủ đọc tên biến chứng.",
+      "sources": [
+        "https://www.cdc.gov/contraception/hcp/usspr/intrauterine-contraception.html#cdc_contraception_guideline-management-of-the-iud-when-a-cu-iud-or-an-lng-iud-user-is-found-to-be-pregnant",
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK619444/"
+      ],
+      "frame": 225
+    },
+    {
+      "shot": "bleeding",
+      "at": "bleed_start",
+      "scale": "Mặt cắt buồng tử cung",
+      "anchor": "Thành tử cung phía bên phải",
+      "reveals": "Ra máu khi mang thai có thể là dấu hiệu cảnh báo sảy thai.",
+      "action": "Dòng máu đi xuống cổ tử cung trong ví dụ minh họa.",
+      "sources": [
+        "https://www.cdc.gov/contraception/hcp/usspr/intrauterine-contraception.html#cdc_contraception_guideline-management-of-the-iud-when-a-cu-iud-or-an-lng-iud-user-is-found-to-be-pregnant",
+        "https://www.nhs.uk/pregnancy/common-symptoms/vaginal-bleeding/",
+        "https://www.rcog.org.uk/for-the-public/browse-our-patient-information/early-miscarriage/"
+      ],
+      "frame": 275
+    }
+  ],
+  "music": {
+    "bpm": 144,
+    "meter": 4,
+    "offset_s": 0,
+    "source_offset_s": 0,
+    "mood": "adventure",
+    "key": "C",
+    "bars": 8,
+    "seed": 116228,
+    "loop": true,
+    "stem_gains": {
+      "pulse1_lead": 0.56,
+      "pulse2_harmony": 0.33,
+      "triangle_bass": 0.4,
+      "noise_drums": 0.33
+    }
+  },
+  "beat_grid": [
+    {
+      "beat": 0,
+      "frame": 0
+    },
+    {
+      "beat": 1,
+      "frame": 13
+    },
+    {
+      "beat": 2,
+      "frame": 25
+    },
+    {
+      "beat": 3,
+      "frame": 38
+    },
+    {
+      "beat": 4,
+      "frame": 50
+    },
+    {
+      "beat": 5,
+      "frame": 62
+    },
+    {
+      "beat": 6,
+      "frame": 75
+    },
+    {
+      "beat": 7,
+      "frame": 88
+    },
+    {
+      "beat": 8,
+      "frame": 100
+    },
+    {
+      "beat": 9,
+      "frame": 112
+    },
+    {
+      "beat": 10,
+      "frame": 125
+    },
+    {
+      "beat": 11,
+      "frame": 137
+    },
+    {
+      "beat": 12,
+      "frame": 150
+    },
+    {
+      "beat": 13,
+      "frame": 163
+    },
+    {
+      "beat": 14,
+      "frame": 175
+    },
+    {
+      "beat": 15,
+      "frame": 188
+    },
+    {
+      "beat": 16,
+      "frame": 200
+    },
+    {
+      "beat": 17,
+      "frame": 212
+    },
+    {
+      "beat": 18,
+      "frame": 225
+    },
+    {
+      "beat": 19,
+      "frame": 238
+    },
+    {
+      "beat": 20,
+      "frame": 250
+    },
+    {
+      "beat": 21,
+      "frame": 262
+    },
+    {
+      "beat": 22,
+      "frame": 275
+    },
+    {
+      "beat": 23,
+      "frame": 287
+    },
+    {
+      "beat": 24,
+      "frame": 300
+    },
+    {
+      "beat": 25,
+      "frame": 313
+    },
+    {
+      "beat": 26,
+      "frame": 325
+    },
+    {
+      "beat": 27,
+      "frame": 338
+    },
+    {
+      "beat": 28,
+      "frame": 350
+    },
+    {
+      "beat": 29,
+      "frame": 362
+    },
+    {
+      "beat": 30,
+      "frame": 375
+    },
+    {
+      "beat": 31,
+      "frame": 388
+    },
+    {
+      "beat": 32,
+      "frame": 400
+    },
+    {
+      "beat": 33,
+      "frame": 412
+    },
+    {
+      "beat": 34,
+      "frame": 425
+    },
+    {
+      "beat": 35,
+      "frame": 437
+    },
+    {
+      "beat": 36,
+      "frame": 450
+    },
+    {
+      "beat": 37,
+      "frame": 463
+    },
+    {
+      "beat": 38,
+      "frame": 475
+    },
+    {
+      "beat": 39,
+      "frame": 488
+    }
+  ]
+}

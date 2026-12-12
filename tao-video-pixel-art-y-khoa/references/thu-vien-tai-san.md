@@ -36,6 +36,8 @@ Tái xuất gói gốc bằng `python scripts/xuat-tai-san-vong-tranh-thai.py` t
 
 ## Tài sản đã có trong bộ skill
 
+- **Tua và cao trào trong cùng mặt cắt.** [Thai lớn lên khi vòng hết hạn V7](mau-vong-het-han-v7.md) có ví dụ camera khóa khung, nhịp tua 2–3–5 và cú lùi để theo đường máu.
+
 - **Nhân vật.** Dùng thư viện góc nhìn, tư thế và biểu cảm khi cảnh có người. [Character Design](../../character-design-pixel-art-y-khoa/SKILL.md)
 - **Chữ và màu.** Dùng preset Nunito, các vai trò bìa và chú thích, và bảng màu cùng chuẩn hình. [Preset vòng tránh thai](../assets/vong-tranh-thai-style.json) · [Mã dựng chữ](../scripts/chu_pixel.py)
 - **Camera và nhịp.** Dùng các mốc xuất hiện theo cụm, hai ô cùng tỷ lệ và khoanh → đường chỉ → chữ → zoom. Đặt lại mốc hình, âm và đích máy từ hoạt động cần thấy. [Timeline mẫu](../assets/mau-vong-tranh-thai-timeline.json) · [Cách dựng theo nhịp](../../camera-shot-direction-pixel-art/references/hoat-anh-theo-nhip.md)
