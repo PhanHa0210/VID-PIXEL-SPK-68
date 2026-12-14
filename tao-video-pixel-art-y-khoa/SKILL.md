@@ -39,6 +39,8 @@ Bắt đầu với một hiện tượng quen thuộc nhìn thấy được. Đi
 
 ## Sản xuất từ video mẫu
 
+Dùng [Cách tinh trùng gặp trứng V11](references/mau-tinh-trung-gap-trung-v11.md) khi cần nối đường đi giữa các mốc giải phẫu hoặc tăng nhịp theo nhiều cú tiếp xúc. Dùng [Ngày có kinh V9](references/mau-ngay-co-kinh-v9.md) khi cần phân biệt mô và dòng chảy bằng chuyển động, đường chỉ và nhịp giảm mật độ. Hai hồ sơ có video gốc, timeline, cue âm và giới hạn áp dụng của từng mẫu.
+
 - Dùng mẫu vòng tránh thai làm điểm xuất phát và ưu tiên video cụ thể người dùng chỉ định cho bài mới. Khi cần một kỹ thuật riêng, tra [bản đồ năm mẫu](references/ngu-phap-video-mau.md) trong thư mục **Video mẫu phân tích**. Dùng [quy trình từ mẫu đến bản xuất](references/san-xuat-tu-video-mau.md) và dựng tài sản nguyên bản cho từng bài.
 - So bản đầy đủ có tiếng, rồi xem từng khung quanh cú chạm, mở mặt cắt, tua hoặc đổi trạng thái bằng [soi-khung-hinh.py](scripts/soi-khung-hinh.py). Ghi chuyển động, lớp che và điểm âm thanh rơi. Đối chiếu bìa, cỡ chữ và vùng đăng với [mẫu vòng tránh thai](references/mau-vong-tranh-thai.md#hình-bìa-và-chữ).
 - Xác minh thông tin và quan hệ giải phẫu bằng nguồn y khoa phù hợp trước khi vẽ. Nếu dùng tuần thai hoặc dòng thời gian giả định, ghi rõ đây là minh họa. Chọn một cơ chế, một dấu mốc nhìn thấy được ở đầu và một thay đổi đủ rõ để làm câu chốt.

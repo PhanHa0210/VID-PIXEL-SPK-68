@@ -28,6 +28,8 @@ Mở chính thư mục này làm workspace trong Codex rồi gửi chủ đề, 
 
 Các video ví dụ dự án nằm trong `tao-video-pixel-art-y-khoa/assets/`. Mẫu chính là bài vòng tránh thai, kèm ví dụ siêu âm, que thử thai, phôi làm tổ, thai ngoài tử cung, nhau thai và [Thai lớn lên khi vòng hết hạn V7](tao-video-pixel-art-y-khoa/references/mau-vong-het-han-v7.md). Giấy phép font đi cùng tệp font. Các công cụ bên ngoài được tải từ kho nguồn riêng.
 
+Hai hồ sơ [Cách tinh trùng gặp trứng V11](tao-video-pixel-art-y-khoa/references/mau-tinh-trung-gap-trung-v11.md) và [Ngày có kinh V9](tao-video-pixel-art-y-khoa/references/mau-ngay-co-kinh-v9.md) đi kèm video gốc và bảng cue.
+
 ## Đưa lên Git
 
 Tạo repo trống trên GitHub rồi chạy từ thư mục này. Thay URL bằng repo của bạn.

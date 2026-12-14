@@ -1,0 +1,453 @@
+{
+  "canvas": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "frames": 850,
+  "music": true,
+  "shots": [
+    {
+      "id": "sequence",
+      "in": 0,
+      "out": 850
+    }
+  ],
+  "review_frames": [
+    0,
+    43,
+    44,
+    46,
+    49,
+    50,
+    52,
+    174,
+    175,
+    177,
+    199,
+    200,
+    202,
+    361,
+    362,
+    364,
+    399,
+    400,
+    402,
+    449,
+    450,
+    452,
+    537,
+    538,
+    540,
+    574,
+    575,
+    577,
+    582,
+    583,
+    585,
+    590,
+    591,
+    593,
+    611,
+    612,
+    614,
+    619,
+    620,
+    622,
+    627,
+    628,
+    630,
+    644,
+    645,
+    647,
+    687,
+    688,
+    690,
+    849
+  ],
+  "markers": {
+    "swoosh_mo": 44,
+    "pop_dau": 50,
+    "truot": 175,
+    "qua_co_tu_cung": 200,
+    "re_voi_trung": 362,
+    "rung_trung": 400,
+    "dau_voi_don": 450,
+    "can_long_voi": 538,
+    "pow_1": 575,
+    "pow_2": 583,
+    "pow_3": 591,
+    "pow_4": 612,
+    "pow_5": 620,
+    "pow_6": 628,
+    "khoa_mot_tinh_trung": 645,
+    "thu_tinh": 688
+  },
+  "caption_ranges": {
+    "trong_voi_trung": {
+      "in": 538,
+      "out": 645
+    }
+  },
+  "bgm": {
+    "generator": "Chipgen",
+    "mood": "adventure",
+    "key": "C",
+    "bpm": 144,
+    "bars": 8,
+    "seed": 116228,
+    "source_trim_samples": 2400
+  },
+  "audio_cues": [
+    {
+      "beat": 0,
+      "frame": 0,
+      "sample": 0,
+      "sound": "lock"
+    },
+    {
+      "beat": 3.5,
+      "frame": 44,
+      "sample": 70400,
+      "sound": "swish"
+    },
+    {
+      "beat": 4,
+      "frame": 50,
+      "sample": 80000,
+      "sound": "pop"
+    },
+    {
+      "beat": 9.5,
+      "frame": 119,
+      "sample": 190400,
+      "sound": "pop"
+    },
+    {
+      "beat": 10,
+      "frame": 125,
+      "sample": 200000,
+      "sound": "pop"
+    },
+    {
+      "beat": 10.5,
+      "frame": 131,
+      "sample": 209600,
+      "sound": "pop"
+    },
+    {
+      "beat": 12,
+      "frame": 150,
+      "sample": 240000,
+      "sound": "effort"
+    },
+    {
+      "beat": 13,
+      "frame": 162,
+      "sample": 259200,
+      "sound": "effort"
+    },
+    {
+      "beat": 14,
+      "frame": 175,
+      "sample": 280000,
+      "sound": "miss"
+    },
+    {
+      "beat": 14,
+      "frame": 175,
+      "sample": 280000,
+      "sound": "slip"
+    },
+    {
+      "beat": 16,
+      "frame": 200,
+      "sample": 320000,
+      "sound": "pass"
+    },
+    {
+      "beat": 16,
+      "frame": 200,
+      "sample": 320000,
+      "sound": "skim"
+    },
+    {
+      "beat": 17,
+      "frame": 212,
+      "sample": 339200,
+      "sound": "pass"
+    },
+    {
+      "beat": 18,
+      "frame": 225,
+      "sample": 360000,
+      "sound": "pass"
+    },
+    {
+      "beat": 20,
+      "frame": 250,
+      "sample": 400000,
+      "sound": "tick"
+    },
+    {
+      "beat": 21,
+      "frame": 262,
+      "sample": 419200,
+      "sound": "tick"
+    },
+    {
+      "beat": 21,
+      "frame": 262,
+      "sample": 419200,
+      "sound": "skim"
+    },
+    {
+      "beat": 22.5,
+      "frame": 281,
+      "sample": 449600,
+      "sound": "tick"
+    },
+    {
+      "beat": 23.5,
+      "frame": 294,
+      "sample": 470400,
+      "sound": "swish"
+    },
+    {
+      "beat": 23.5,
+      "frame": 294,
+      "sample": 470400,
+      "sound": "tick"
+    },
+    {
+      "beat": 23.5,
+      "frame": 294,
+      "sample": 470400,
+      "sound": "skim"
+    },
+    {
+      "beat": 24,
+      "frame": 300,
+      "sample": 480000,
+      "sound": "lock"
+    },
+    {
+      "beat": 28.5,
+      "frame": 356,
+      "sample": 569600,
+      "sound": "swish"
+    },
+    {
+      "beat": 29,
+      "frame": 362,
+      "sample": 579200,
+      "sound": "lock"
+    },
+    {
+      "beat": 31.5,
+      "frame": 394,
+      "sample": 630400,
+      "sound": "swish"
+    },
+    {
+      "beat": 32,
+      "frame": 400,
+      "sample": 640000,
+      "sound": "release"
+    },
+    {
+      "beat": 35.5,
+      "frame": 444,
+      "sample": 710400,
+      "sound": "swish"
+    },
+    {
+      "beat": 36,
+      "frame": 450,
+      "sample": 720000,
+      "sound": "lock"
+    },
+    {
+      "beat": 36,
+      "frame": 450,
+      "sample": 720000,
+      "sound": "catch"
+    },
+    {
+      "beat": 41.5,
+      "frame": 519,
+      "sample": 830400,
+      "sound": "swish"
+    },
+    {
+      "beat": 42.24,
+      "frame": 528,
+      "sample": 844800,
+      "sound": "tube_suction"
+    },
+    {
+      "beat": 43,
+      "frame": 538,
+      "sample": 860800,
+      "sound": "lock"
+    },
+    {
+      "beat": 43,
+      "frame": 538,
+      "sample": 860800,
+      "sound": "swim"
+    },
+    {
+      "beat": 43.75,
+      "frame": 547,
+      "sample": 875200,
+      "sound": "swim"
+    },
+    {
+      "beat": 44.5,
+      "frame": 556,
+      "sample": 889600,
+      "sound": "swim"
+    },
+    {
+      "beat": 46,
+      "frame": 575,
+      "sample": 920000,
+      "sound": "pow"
+    },
+    {
+      "beat": 46,
+      "frame": 575,
+      "sample": 920000,
+      "sound": "pow_reply"
+    },
+    {
+      "beat": 46.625,
+      "frame": 583,
+      "sample": 932800,
+      "sound": "pow"
+    },
+    {
+      "beat": 46.625,
+      "frame": 583,
+      "sample": 932800,
+      "sound": "pow_reply"
+    },
+    {
+      "beat": 47.25,
+      "frame": 591,
+      "sample": 945600,
+      "sound": "pow"
+    },
+    {
+      "beat": 47.25,
+      "frame": 591,
+      "sample": 945600,
+      "sound": "pow_reply"
+    },
+    {
+      "beat": 49,
+      "frame": 612,
+      "sample": 979200,
+      "sound": "pow"
+    },
+    {
+      "beat": 49,
+      "frame": 612,
+      "sample": 979200,
+      "sound": "pow_reply"
+    },
+    {
+      "beat": 49.625,
+      "frame": 620,
+      "sample": 992000,
+      "sound": "pow"
+    },
+    {
+      "beat": 49.625,
+      "frame": 620,
+      "sample": 992000,
+      "sound": "pow_reply"
+    },
+    {
+      "beat": 50.25,
+      "frame": 628,
+      "sample": 1004800,
+      "sound": "pow"
+    },
+    {
+      "beat": 50.25,
+      "frame": 628,
+      "sample": 1004800,
+      "sound": "pow_reply"
+    },
+    {
+      "beat": 51.5,
+      "frame": 644,
+      "sample": 1030400,
+      "sound": "swish"
+    },
+    {
+      "beat": 51.625,
+      "frame": 645,
+      "sample": 1032000,
+      "sound": "lock"
+    },
+    {
+      "beat": 51.625,
+      "frame": 645,
+      "sample": 1032000,
+      "sound": "lock_reply"
+    },
+    {
+      "beat": 53,
+      "frame": 662,
+      "sample": 1059200,
+      "sound": "lock"
+    },
+    {
+      "beat": 55,
+      "frame": 688,
+      "sample": 1100800,
+      "sound": "win"
+    },
+    {
+      "beat": 55.25,
+      "frame": 691,
+      "sample": 1105600,
+      "sound": "sparkle"
+    },
+    {
+      "beat": 55.375,
+      "frame": 692,
+      "sample": 1107200,
+      "sound": "win"
+    },
+    {
+      "beat": 55.75,
+      "frame": 697,
+      "sample": 1115200,
+      "sound": "win"
+    },
+    {
+      "beat": 56.125,
+      "frame": 702,
+      "sample": 1123200,
+      "sound": "win_end"
+    },
+    {
+      "beat": 56.125,
+      "frame": 702,
+      "sample": 1123200,
+      "sound": "sparkle"
+    }
+  ],
+  "reference_export": {
+    "filename": "mau-tinh-trung-gap-trung-v11.mp4",
+    "sha256": "5e5956d762dbde03f40292f762708e91ad6b32a2aee8c5768cb9272fdae58b88",
+    "bytes": 3834619,
+    "library_file_id": "libfile_192c1f74402c8191893e071e0302bce9",
+    "true_peak_dbtp": -1.5,
+    "integrated_lufs": -19.3
+  }
+}

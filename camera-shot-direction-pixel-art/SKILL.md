@@ -18,6 +18,8 @@ Dùng [Vòng tránh thai hoạt động thế nào?](../tao-video-pixel-art-y-kh
 
 Khi zoom qua các cấp quan sát, đưa camera về cùng một điểm neo trước khi đổi lớp hình. Ghi điều mới lộ ra bằng `scale_reveals` để kiểm từng cú zoom trên bản xuất. [Quy trình Macro-to-Micro](../tao-video-pixel-art-y-khoa/references/macro-to-micro.md)
 
+Mỗi cảnh làm rõ một hành động khi tắt tiếng. Giữ mốc giải phẫu và hướng di chuyển qua các cỡ cảnh. Với cú nhấn nhiều nấc, cho máy tới đích ở khung hành động rồi giữ cỡ cho đến nấc sau. Dành phản ứng mép khung cho các hit có nguyên nhân và giữ lớp chữ ổn định. Dùng đường chỉ ngắn có chấm, cố định chữ và chỉ chiếu lại điểm bám. Dành thời gian đọc sau khi máy tới đích. [Mẫu bám đường đi trong vòi](../tao-video-pixel-art-y-khoa/references/mau-tinh-trung-gap-trung-v11.md) · [Mẫu bám lớp lót và dòng chảy](../tao-video-pixel-art-y-khoa/references/mau-ngay-co-kinh-v9.md)
+
 Kiểm kích thước và vị trí của vật mốc ngay trước và sau cú cắt vào mặt cắt. Với hai ô so sánh, giữ trục dòng, tỷ lệ và mốc tương ứng để phần khác biệt dễ thấy. Với clip lặp, kiểm ảnh đầu/cuối gồm cả chữ và vật phụ. [Mẫu siêu âm và que thử](../tao-video-pixel-art-y-khoa/references/chuan-san-xuat-sieu-am-que-thu.md)
 
 Khi tiến hoặc lùi trong hai ô, dùng một chuyển động chung và giữ nhãn đứng yên trên màn hình. Cập nhật đầu đường chỉ theo tọa độ đã chiếu của vật. Sau khi kết quả đã rõ, có thể lấy chuyển động cuối làm đà lùi máy. Với cụm tiến nhanh ở cảnh kết, khoanh đối tượng trước rồi cho mỗi nấc máy tới đúng một hit trên cùng điểm bám. [Mẫu vòng tránh thai nội tiết](../tao-video-pixel-art-y-khoa/references/mau-vong-tranh-thai.md)

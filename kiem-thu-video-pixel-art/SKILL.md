@@ -47,6 +47,8 @@ Dùng **MP4 vừa xuất**, kịch bản đã chốt, timeline và các stem/bá
 
 ## Chạy kiểm và ghi kết quả
 
+Hai mốc đối chiếu thêm cho cảnh có điểm bám và cue dồn là [Cách tinh trùng gặp trứng V11](../tao-video-pixel-art-y-khoa/references/mau-tinh-trung-gap-trung-v11.md) và [Ngày có kinh V9](../tao-video-pixel-art-y-khoa/references/mau-ngay-co-kinh-v9.md). Kiểm cả khung ngay trước và tại mốc đổi nhãn, khung máy tới đích và đoạn giữ sau đó. Với máy theo một con hoặc một giọt, kiểm các đối tượng còn lại và hướng di chuyển ở cỡ điện thoại. So cue với AAC giải mã, kiểm đo mono và true peak. Ghi riêng nếu đã rà chuỗi khung và đo âm nhưng chưa xem/nghe phát liên tục.
+
 1. Kiểm định dạng theo brief. Với bản mặc định, MP4 H.264, yuv420p và AAC, dọc 1080 × 1920 ở 30 fps. Đối chiếu số khung và có luồng âm với timeline. Dùng [kiểm bản xuất](../camera-shot-direction-pixel-art/scripts/kiem-tra-ban-xuat.py) với MP4, timeline và bảng khung đích. Dùng [soi từng khung](../tao-video-pixel-art-y-khoa/scripts/soi-khung-hinh.py) khi cần nhìn theo chuỗi liên tiếp.
 2. Dùng [kiểm vùng che](../tao-video-pixel-art-y-khoa/scripts/kiem-tra-crop.py) với chính MP4 đó và thời điểm có chữ nhiều nhất, cú zoom lớn nhất và kết quả hiện ra. Đo bản phối trên MP4 bằng FFmpeg `-map 0:a:0 -af ebur128=peak=true -f null -`. Rà `performance.json` nếu đã dùng [Rhythmic SFX](../rhythmic-sfx-pixel-art/SKILL.md).
 3. Ghi **Đạt**, **Cần sửa** hoặc **Chưa kiểm** cho mỗi nhóm. Khi chưa đạt, ghi thời điểm/khung gây lỗi, thay đổi cần làm và cách kiểm lại. Nếu thay nhịp, kiểm lại cả hình, camera và âm tại đoạn đó. Nếu thay chữ, kiểm lại khoảng hở, dấu và vùng che trên MP4 mới. Đánh dấu bản đạt khi mọi mục áp dụng đã được kiểm và lỗi cần sửa đã được xử lý.

@@ -1,0 +1,395 @@
+{
+  "canvas": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "frames": 811,
+  "music": true,
+  "shots": [
+    {
+      "id": "ngay",
+      "in": 0,
+      "out": 811
+    }
+  ],
+  "review_frames": [
+    0,
+    28,
+    29,
+    31,
+    66,
+    67,
+    69,
+    75,
+    76,
+    78,
+    94,
+    95,
+    97,
+    100,
+    101,
+    103,
+    107,
+    108,
+    110,
+    113,
+    114,
+    116,
+    119,
+    120,
+    122,
+    123,
+    124,
+    126,
+    202,
+    203,
+    205,
+    354,
+    355,
+    357,
+    367,
+    368,
+    370,
+    506,
+    507,
+    509,
+    658,
+    659,
+    661,
+    810
+  ],
+  "markers": {
+    "khoa_niem_mac": 29,
+    "bong_1": 67,
+    "bong_2": 76,
+    "bong_3": 95,
+    "bong_4": 101,
+    "bong_5": 108,
+    "bong_6": 114,
+    "bong_7": 120,
+    "lia_xuong_co_tu_cung": 124,
+    "ngay_2": 203,
+    "ngay_3": 355,
+    "toi_diem_can": 368,
+    "ngay_4": 507,
+    "ngay_5": 659
+  },
+  "caption_ranges": {
+    "niem_mac_tu_cung": {
+      "in": 67,
+      "out": 203
+    },
+    "mau_kinh": {
+      "in": 158,
+      "out": 355
+    }
+  },
+  "bgm": {
+    "generator": "Chipgen",
+    "mood": "adventure",
+    "key": "G#",
+    "bpm": 142,
+    "bars": 16,
+    "seed": 485517,
+    "source_trim_samples": 2400
+  },
+  "audio_cues": [
+    {
+      "beat": 0,
+      "frame": 0,
+      "sample": 0,
+      "sound": "click"
+    },
+    {
+      "beat": 0.5,
+      "frame": 6,
+      "sample": 9600,
+      "sound": "sweep"
+    },
+    {
+      "beat": 2.25,
+      "frame": 29,
+      "sample": 46400,
+      "sound": "lock"
+    },
+    {
+      "beat": 4.75,
+      "frame": 60,
+      "sample": 96000,
+      "sound": "intake"
+    },
+    {
+      "beat": 5.25,
+      "frame": 67,
+      "sample": 107200,
+      "sound": "bong"
+    },
+    {
+      "beat": 6,
+      "frame": 76,
+      "sample": 121600,
+      "sound": "bong"
+    },
+    {
+      "beat": 7.5,
+      "frame": 95,
+      "sample": 152000,
+      "sound": "bong"
+    },
+    {
+      "beat": 8,
+      "frame": 101,
+      "sample": 161600,
+      "sound": "bong"
+    },
+    {
+      "beat": 8.5,
+      "frame": 108,
+      "sample": 172800,
+      "sound": "bong"
+    },
+    {
+      "beat": 9,
+      "frame": 114,
+      "sample": 182400,
+      "sound": "bong"
+    },
+    {
+      "beat": 9.5,
+      "frame": 120,
+      "sample": 192000,
+      "sound": "bong"
+    },
+    {
+      "beat": 9.75,
+      "frame": 124,
+      "sample": 198400,
+      "sound": "down"
+    },
+    {
+      "beat": 10.5,
+      "frame": 133,
+      "sample": 212800,
+      "sound": "rush"
+    },
+    {
+      "beat": 12.5,
+      "frame": 158,
+      "sample": 252800,
+      "sound": "surge"
+    },
+    {
+      "beat": 13,
+      "frame": 165,
+      "sample": 264000,
+      "sound": "ripple"
+    },
+    {
+      "beat": 14,
+      "frame": 177,
+      "sample": 283200,
+      "sound": "ripple"
+    },
+    {
+      "beat": 16,
+      "frame": 203,
+      "sample": 324800,
+      "sound": "click"
+    },
+    {
+      "beat": 16.5,
+      "frame": 209,
+      "sample": 334400,
+      "sound": "intake"
+    },
+    {
+      "beat": 17,
+      "frame": 215,
+      "sample": 344000,
+      "sound": "surge"
+    },
+    {
+      "beat": 17.5,
+      "frame": 222,
+      "sample": 355200,
+      "sound": "rush"
+    },
+    {
+      "beat": 19.5,
+      "frame": 247,
+      "sample": 395200,
+      "sound": "ripple"
+    },
+    {
+      "beat": 21,
+      "frame": 266,
+      "sample": 425600,
+      "sound": "ripple"
+    },
+    {
+      "beat": 24,
+      "frame": 304,
+      "sample": 486400,
+      "sound": "ripple"
+    },
+    {
+      "beat": 28,
+      "frame": 355,
+      "sample": 568000,
+      "sound": "click"
+    },
+    {
+      "beat": 28,
+      "frame": 355,
+      "sample": 568000,
+      "sound": "day3_swoosh"
+    },
+    {
+      "beat": 29,
+      "frame": 368,
+      "sample": 588800,
+      "sound": "land"
+    },
+    {
+      "beat": 29.25,
+      "frame": 371,
+      "sample": 593600,
+      "sound": "tong"
+    },
+    {
+      "beat": 30,
+      "frame": 380,
+      "sample": 608000,
+      "sound": "tong"
+    },
+    {
+      "beat": 30.75,
+      "frame": 390,
+      "sample": 624000,
+      "sound": "tong"
+    },
+    {
+      "beat": 31.5,
+      "frame": 399,
+      "sample": 638400,
+      "sound": "tong"
+    },
+    {
+      "beat": 32.5,
+      "frame": 412,
+      "sample": 659200,
+      "sound": "tong"
+    },
+    {
+      "beat": 34,
+      "frame": 431,
+      "sample": 689600,
+      "sound": "tong"
+    },
+    {
+      "beat": 36,
+      "frame": 456,
+      "sample": 729600,
+      "sound": "tong"
+    },
+    {
+      "beat": 38.5,
+      "frame": 488,
+      "sample": 780800,
+      "sound": "tong"
+    },
+    {
+      "beat": 40,
+      "frame": 507,
+      "sample": 811200,
+      "sound": "click"
+    },
+    {
+      "beat": 40,
+      "frame": 507,
+      "sample": 811200,
+      "sound": "day4_tick"
+    },
+    {
+      "beat": 41,
+      "frame": 520,
+      "sample": 832000,
+      "sound": "tong"
+    },
+    {
+      "beat": 42.75,
+      "frame": 542,
+      "sample": 867200,
+      "sound": "tong"
+    },
+    {
+      "beat": 44.75,
+      "frame": 567,
+      "sample": 907200,
+      "sound": "tong"
+    },
+    {
+      "beat": 47,
+      "frame": 596,
+      "sample": 953600,
+      "sound": "tong"
+    },
+    {
+      "beat": 49.75,
+      "frame": 631,
+      "sample": 1009600,
+      "sound": "tong"
+    },
+    {
+      "beat": 52,
+      "frame": 659,
+      "sample": 1054400,
+      "sound": "click"
+    },
+    {
+      "beat": 52,
+      "frame": 659,
+      "sample": 1054400,
+      "sound": "day5_tick"
+    },
+    {
+      "beat": 52.75,
+      "frame": 669,
+      "sample": 1070400,
+      "sound": "tong"
+    },
+    {
+      "beat": 53.75,
+      "frame": 681,
+      "sample": 1089600,
+      "sound": "tong"
+    },
+    {
+      "beat": 55.75,
+      "frame": 707,
+      "sample": 1131200,
+      "sound": "tong"
+    },
+    {
+      "beat": 58.75,
+      "frame": 745,
+      "sample": 1192000,
+      "sound": "tong"
+    },
+    {
+      "beat": 62.5,
+      "frame": 792,
+      "sample": 1267200,
+      "sound": "close"
+    }
+  ],
+  "reference_export": {
+    "filename": "mau-ngay-co-kinh-v9.mp4",
+    "sha256": "de664994b81fd8729609d1cc58d8e731b58732a9b3dc3002c5c62220b9ab248f",
+    "bytes": 3535565,
+    "library_file_id": "libfile_4a5bd3eba4f08191b861755fb639efaa",
+    "true_peak_dbtp": -1.7,
+    "integrated_lufs": -13.8
+  }
+}
