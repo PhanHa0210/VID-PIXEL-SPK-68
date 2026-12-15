@@ -1,0 +1,33 @@
+{
+  "master": "VID-PX-Nam-Am-Dao-Phat-Trien-The-Nao-V15-1080p.mp4",
+  "fps": 30,
+  "frames": 565,
+  "archived_master_sha256": "a8f3e2828d2af04cdedd9006bd40f58d6c6ca778c4b317fdcb2446300146d142",
+  "aac_packet_sha256": "f38830ba152528e322710aba1af62df1c5d2533da01bcfde465fc06112746dd0",
+  "rgb24_samples": {
+    "0": "b544284e8bf943492be70fc7f478af36f71a6ae5361afae93e5379836b498781",
+    "31": "6cf9b1693e52f9ce321f89f46dbebdd4ffaeec6338101ec30f3321b8ae6de6c9",
+    "82": "3694d2eb2b1fba60a3f24d6d6a416f9c13a950fd1d5fcbd01a25216f0a1b3b99",
+    "98": "183e8b9d2e01d27e5a9656d64b87f8e9e86ef457ba9a3a1cc8359d531b323a7d",
+    "119": "9b0ede64ab3c6235c6dccda17ce52d36d2c2652866b8448d318acfdc8013e4ae",
+    "123": "5ec5a9f9c49bea93e42b01ed4e00e47ff0f3afed1c06fa32338b2c3aa9e67793",
+    "129": "c3b0d59a6565c2f83e0df54e766e0816246636afda21bb2f0fb715823e9afb5d",
+    "157": "77c19bd267a93a03ce196023f9e2f0d106563ac017d127f71a3ef7ae79603a13",
+    "176": "cd9f572f6949dfa02812beccfe0fd6d9a31a3efa08f938c0a9eea674c70dd4d0",
+    "219": "407433c9e3aef5f0dcf6f49aa3654a40a038f5a9c595acca27fca5ee7a76df51",
+    "286": "77dcec9c1c6f653ecf5ab4ebbb874f0862f9c4235c855ec386228c749190e77d",
+    "414": "77244867ff82900c80e76e2354e504c63b32e5ed56b16e7f6963aca12a3755aa",
+    "459": "a4445bcb368bc5a403bd2ca189a27ba9a9a5e2cb66cd9bf33d5df0222bf1bc4c",
+    "564": "f8fe1af837b75fe113b9fd62dcbc2726890a713d0816f7d29570adc196d78fd1"
+  },
+  "bg02_archive_relative_to_skill": "assets/thu-vien/nen-template-02/Nen-Template-02-360x640.png",
+  "bg02_rgb24_sha256": "e313603fa891b93b004641f7edd9d636648aee4d3fb406abe296fa9a9c7bbb87",
+  "dry_pcm_44100": {
+    "chip_adventure_C_603563_noise_drums.wav": "44876f98b3b577267ca91dda09bc0131a9c0c12a96a56813e11ab35bdef57ca9",
+    "chip_adventure_C_603563_pulse1_lead.wav": "7c0ece6507fffee3cad340258f1ed02c4e78a6ce99d48e43525d8ca98312365b",
+    "chip_adventure_C_603563_pulse2_harmony.wav": "06add21748d3196c3ee916a81524e4408bc1014f2dd704dde9737ccad2f73ddf",
+    "chip_adventure_C_603563_triangle_bass.wav": "a41309d1822bf0b4add71849908aa9323b2aae4bae24478d792e3647bde79642"
+  },
+  "original_mix_wav_sha256": "50e628b29e3a0da3e0976ab3c19a4fa274fbad58e40b485794b69f85311e50f5",
+  "build_notes": "The V11 source mix was retained without AAC re-encode in V12-FX–V15. BG02 is static. No production medical timing."
+}

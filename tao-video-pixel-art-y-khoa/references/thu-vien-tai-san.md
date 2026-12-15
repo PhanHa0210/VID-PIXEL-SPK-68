@@ -46,3 +46,58 @@ Tái xuất gói gốc bằng `python scripts/xuat-tai-san-vong-tranh-thai.py` t
 ## Thêm tài sản mới
 
 Khi một hình hay hoạt ảnh được chọn để dùng lại, lưu tệp gốc hoặc lớp PNG, mã dựng nếu có, và khung hoặc video nguồn. Ghi kích cỡ gốc, điểm neo, thứ tự lớp và số khung. Với mẫu camera hoặc âm thanh, ghi marker cùng đoạn xem đối chiếu. Đặt gói mới trong `assets/thu-vien/<ten-goi>` và thêm một dòng ở danh mục này để video sau tìm được.
+
+## Thư viện BG
+
+Chọn theo tên nền khi được yêu cầu. Chỉ đổi lớp nền, giữ nguyên mặc định về bảng màu, chữ và các lớp khác.
+
+- [Nền xanh ngọc](../assets/thu-vien/vong-tranh-thai/nen-xanh-ngoc.png) của gói vòng tránh thai.
+- **[Nền Template 02](nen-template-02.md)** (`BG 02`, `nen-template-02`): nền xanh bạc hà → kem → hồng phớt, sao pixel và chấm hai bên từ bài “Tại sao phải nhịn tiểu khi siêu âm thai?” V1. Một khung tĩnh, neo góc trái trên (0, 0), dưới mọi lớp hình và chữ. Dùng [PNG gốc 360 × 640](../assets/thu-vien/nen-template-02/Nen-Template-02-360x640.png) hoặc [PNG 1080 × 1920](../assets/thu-vien/nen-template-02/Nen-Template-02-1080x1920.png) phóng nguyên 3×. [Preset](../assets/thu-vien/nen-template-02/preset.json) · [Mã dựng](../assets/thu-vien/nen-template-02/nen_template_02.py).
+- **[Nền Template 03: Hồng sữa](nen-template-03.md)** (`BG 03`): Hồng sữa, viền bậc hồng phấn đặt ở hai góc chéo nhau, phần giữa thoáng để đặt hình và chữ. [PNG 360 × 640](../assets/thu-vien/nen-template-03/Nen-Template-03-360x640.png) · [PNG 1080 × 1920](../assets/thu-vien/nen-template-03/Nen-Template-03-1080x1920.png) · [Mã dựng](../assets/thu-vien/nen-template-03/nen_template_03.py).
+- **[Nền Template 04: Nắng mơ](nen-template-04.md)** (`BG 04`): Kem ấm, dải ô màu mơ và điểm sao ở hai mép, phần giữa thoáng để đặt hình và chữ. [PNG 360 × 640](../assets/thu-vien/nen-template-04/Nen-Template-04-360x640.png) · [PNG 1080 × 1920](../assets/thu-vien/nen-template-04/Nen-Template-04-1080x1920.png) · [Mã dựng](../assets/thu-vien/nen-template-04/nen_template_04.py).
+
+- **[BG 05 · Hồng kem](nen-template-05.md)** (`bg-05`): Gradient hồng sang kem. [PNG 360 × 640](../assets/thu-vien/nen-template-05/Nen-Template-05-360x640.png) · [PNG 1080 × 1920](../assets/thu-vien/nen-template-05/Nen-Template-05-1080x1920.png) · [Preset](../assets/thu-vien/nen-template-05/preset.json).
+- **[BG 06 · Sương ngọc](nen-template-06.md)** (`bg-06`): Gradient xanh sương và xanh ngọc. [PNG 360 × 640](../assets/thu-vien/nen-template-06/Nen-Template-06-360x640.png) · [PNG 1080 × 1920](../assets/thu-vien/nen-template-06/Nen-Template-06-1080x1920.png) · [Preset](../assets/thu-vien/nen-template-06/preset.json).
+- **[BG 07 · Mật mơ](nen-template-07.md)** (`bg-07`): Gradient kem vani và mật đào. [PNG 360 × 640](../assets/thu-vien/nen-template-07/Nen-Template-07-360x640.png) · [PNG 1080 × 1920](../assets/thu-vien/nen-template-07/Nen-Template-07-1080x1920.png) · [Preset](../assets/thu-vien/nen-template-07/preset.json).
+- **[BG 08 · Hồng sữa + điểm pixel](nen-template-08.md)** (`bg-08`): Bản A: viền hồng sữa, nhiều điểm hơn. [PNG 360 × 640](../assets/thu-vien/nen-template-08/Nen-Template-08-360x640.png) · [PNG 1080 × 1920](../assets/thu-vien/nen-template-08/Nen-Template-08-1080x1920.png) · [Preset](../assets/thu-vien/nen-template-08/preset.json).
+- **[BG 04 · Nắng mơ + điểm pixel](nen-template-04.md)** (`bg-04-nhieu-diem`): Bản C: dải ô đào, nhiều điểm hơn. [PNG 360 × 640](../assets/thu-vien/nen-template-04/Nen-Template-04-Nhieu-Diem-360x640.png) · [PNG 1080 × 1920](../assets/thu-vien/nen-template-04/Nen-Template-04-Nhieu-Diem-1080x1920.png) · [Preset](../assets/thu-vien/nen-template-04/preset-nhieu-diem.json).
+
+## Component từ các bản Hà đã duyệt
+
+Dùng lại từng lớp, không bê nguyên khung hoặc áp cứng nhịp của video cũ. Khi đổi góc nhìn, kiểm lại điểm neo và vị trí giải phẫu. Lớp ghi **tái dựng** là tài sản mới làm theo khung đối chiếu, không phải PNG gốc đã duyệt.
+
+| Nhóm | Component có thể gọi lại |
+|---|---|
+| **Cách tinh trùng gặp trứng V11** | [Gói V11/V9](../assets/thu-vien/tinh-trung-gap-trung-va-ngay-kinh/danh-muc.json): thân tử cung/ống âm đạo, vòi trứng và buồng trứng tách riêng từ mã vẽ dùng chung; dùng lại atlas [tinh trùng sáng](../assets/thu-vien/vong-tranh-thai/tinh-trung-sang.png). Có lớp tái dựng trứng, lòng vòi cận và mặt nạ để giữ đối tượng ở trong ống. |
+| **Ngày có kinh V9** | [Gói V11/V9](../assets/thu-vien/tinh-trung-gap-trung-va-ngay-kinh/danh-muc.json): lớp **tái dựng** niêm mạc dày → đang bong → mỏng, mảnh bong, atlas dòng chảy và giọt chạm. Ghép với [tử cung gốc](../assets/thu-vien/vong-tranh-thai/tu-cung-mat-cat.png), không lấy diễn biến của một ví dụ làm quy luật cho mọi người. |
+| **Tampon V4** | [Sprite khô](../assets/thu-vien/tampon-v4-va-nguc-v21/tampon-kho.png), [thấm một phần](../assets/thu-vien/tampon-v4-va-nguc-v21/tampon-tham-mot-phan.png), [đã thấm](../assets/thu-vien/tampon-v4-va-nguc-v21/tampon-da-tham.png), kèm dây và neo chung. Ghép với [mặt cắt có sẵn](../assets/thu-vien/vong-tranh-thai/tu-cung-mat-cat.png); tampon ở âm đạo dưới cổ tử cung. |
+| **Ngực căng tức khi có thai V21** | [Cận áo tím góc thẳng](../assets/thu-vien/tampon-v4-va-nguc-v21/can-ao-tim-goc-thang.png), [nền mô](../assets/thu-vien/tampon-v4-va-nguc-v21/mat-cat-nen-mo-nguc.png), [ống dẫn và mô tuyến](../assets/thu-vien/tampon-v4-va-nguc-v21/mat-cat-mo-tuyen-ong-dan.png), [lớp mạch](../assets/thu-vien/tampon-v4-va-nguc-v21/lop-mach-ghep-vao-mo-tuyen.png) và [bản đã ghép](../assets/thu-vien/tampon-v4-va-nguc-v21/mat-cat-mo-tuyen-va-mach.png). Không kèm nền, chữ hoặc hiệu ứng camera. |
+
+[Danh mục Tampon V4 / Ngực V21](../assets/thu-vien/tampon-v4-va-nguc-v21/danh-muc.json) có neo và bounding box. [Mã tái xuất từ cảnh gốc](../assets/thu-vien/tampon-v4-va-nguc-v21/xuat-tai-san.py) cần checkout local có hai dự án dựng tương ứng. [Đường tuyến và mạch](../assets/thu-vien/tampon-v4-va-nguc-v21/duong-ve-tuyen-va-mach.json) dùng tọa độ gốc 216 × 177. Giữ nguyên canvas của lớp mạch để khớp lớp mô tuyến.
+
+### Gói dụng cụ siêu âm đầu dò
+
+Bổ sung riêng theo yêu cầu của Hà từ phần hình của V7, không gắn nhãn duyệt cho toàn bộ video. [Danh mục neo và kích thước](../assets/thu-vien/sieu-am-dau-do/danh-muc.json) · [Hướng dẫn](../assets/thu-vien/sieu-am-dau-do/README.md).
+
+- **Đầu dò / BCS:** [nguyên thân](../assets/thu-vien/sieu-am-dau-do/dau-do-nguyen-than.png), [đầu ống mặt cắt](../assets/thu-vien/sieu-am-dau-do/dau-ong-do-mat-cat.png) và [lớp bao trong](../assets/thu-vien/sieu-am-dau-do/bcs-lop-bao-trong.png). Bao khớp neo với nguyên thân. Chỉ phần đầu ống vào âm đạo, tay cầm ở ngoài.
+- **Gel:** [chai có vòi](../assets/thu-vien/sieu-am-dau-do/chai-gel-nghieng.png), [giọt rời](../assets/thu-vien/sieu-am-dau-do/giot-gel.png) và [atlas rơi → chạm](../assets/thu-vien/sieu-am-dau-do/giot-gel-cham-atlas.png). Lấy neo vòi cho giọt đầu; tiết tấu linh hoạt theo bài.
+- **Màn hình siêu âm:** [chờ](../assets/thu-vien/sieu-am-dau-do/man-hinh-sieu-am-cho.png) và [thấy ảnh](../assets/thu-vien/sieu-am-dau-do/man-hinh-sieu-am.png), cùng neo túi thai để track. Là đồ họa mô phỏng, không phải ảnh chẩn đoán.
+
+- **Giọt máu V9** (Ngày có kinh): [giọt đang rơi](../assets/thu-vien/tinh-trung-gap-trung-va-ngay-kinh/v9-giot-mau-dang-roi.png), [giọt vừa chạm](../assets/thu-vien/tinh-trung-gap-trung-va-ngay-kinh/v9-giot-mau-khi-cham.png), [atlas rơi → chạm](../assets/thu-vien/tinh-trung-gap-trung-va-ngay-kinh/v9-giot-cham.png). Hai PNG rời trích đúng ô 6 và 9 của lớp **tái dựng** theo mẫu. Giữ canvas 56×80, neo điểm chạm (28,62); ô 9 là mốc ghép tiếng «tong». Dùng hoạt ảnh atlas cho cảnh có chuyển động, hai PNG rời cho bố cục hoặc khung tĩnh.
+
+## Mã vẽ dùng lại
+
+Tra [mã gọi component, điểm neo và ví dụ ghép lớp](ma-ve-component.md) trước khi dựng sprite đã có. Điểm vào chung là [component_pixel.py](../scripts/component_pixel.py). Không mở lại toàn bộ dự án cũ nếu chỉ cần chỉnh một trạng thái hoặc xuất một lớp mới. PNG cố định và mã tham số có thể cùng tồn tại; giữ rõ lớp gốc, mã vẽ tham số hóa và lớp tái dựng theo bản duyệt.
+
+Xem thêm [mã dựng và âm thanh đã tối ưu](ma-dung-va-am-thanh-da-toi-uu.md) khi cần giữ lại nhịp cam, timeline, hiệu ứng tiếng hoặc bố cục chữ của một cảnh.
+
+### Mã bài đã duyệt: Rút ra ngoài / Sao vẫn có thai? V13
+
+[Mở thư mục mẫu và hướng dẫn](../examples/ma-dung-da-luu/rut-ra-ngoai-v13/README.md) · [Mã gốc](../examples/ma-dung-da-luu/rut-ra-ngoai-v13/render.py) · [Timeline](../examples/ma-dung-da-luu/rut-ra-ngoai-v13/timeline.json) · [Bản phối duyệt](../examples/ma-dung-da-luu/rut-ra-ngoai-v13/am-thanh-duyet.m4a). Giữ Nền Template 02 và lớp pixel trừu tượng; tra `shield`, `wall_plate`, `liquid`, `swimmer` theo chuyển động cần dùng. Không nhầm với Ngày rụng trứng V13.
+
+- **Video mẫu V13:** [Rút ra ngoài / Sao vẫn có thai? · MP4 1080p](../examples/ma-dung-da-luu/rut-ra-ngoai-v13/VID-PX-Rut-Ra-Ngoai-Sao-Van-Co-Thai-V13-1080p.mp4) đã đối chiếu đúng bản duyệt. [Cách lấy nhạc và tiếng cho bài kế](../examples/ma-dung-da-luu/rut-ra-ngoai-v13/README.md#tham-chiếu-cho-video-tiếp-theo).
+- **Bài học beta-hCG V9:** [chữ, nền, camera và nhạc nền đã tối ưu](mau-xet-nghiem-mau-beta-hcg-v9.md).
+
+### Nấm âm đạo V15 đã duyệt
+
+[Component chia lớp và điểm neo](../assets/thu-vien/nam-am-dao-v15/README.md) · [Danh mục](../assets/thu-vien/nam-am-dao-v15/danh-muc.json) · [Mã dựng, MP4 và proof](../examples/ma-dung-da-luu/nam-am-dao-v15/README.md). Gọi `nhom("candida-v15")` để vẽ cổ chồi tách–bật–đáp, fleck bám thành, cụm trắng rời và Play/vệt tua. Không ghép mảng bám và khí hư thành một sprite.

@@ -1,0 +1,23 @@
+{
+  "id": "BG 03",
+  "name": "Hồng sữa",
+  "base_size": [
+    360,
+    640
+  ],
+  "master_size": [
+    1080,
+    1920
+  ],
+  "scale": 3,
+  "resampling": "nearest",
+  "anchor": [
+    0,
+    0
+  ],
+  "static": true,
+  "assets_sha256": {
+    "Nen-Template-03-360x640.png": "31d7e470b4d2ed8badb8bc2e659780f8ab28d22e0068dccc6ccf92b36c9caee0",
+    "Nen-Template-03-1080x1920.png": "44f88824d1386e4ca72dbe7111c54f29066a7b5ab1337532a9a648d3ccc832b2"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "BG 07",
+  "name": "Mật mơ",
+  "key": "bg-07",
+  "description": "Gradient kem vani và mật đào",
+  "base": "nen-goc-360x640.png",
+  "native_size": [
+    360,
+    640
+  ],
+  "master_size": [
+    1080,
+    1920
+  ],
+  "ratio": "9:16",
+  "anchor": [
+    0,
+    0
+  ],
+  "resampling": "nearest",
+  "center_clear_x": [
+    54,
+    299
+  ],
+  "seed": 73354,
+  "palette": [
+    "#F2CDB0",
+    "#EEBFA7",
+    "#EEC78D",
+    "#FFF3CF"
+  ],
+  "density": {
+    "new_sparks": 56,
+    "dot_clusters": 5,
+    "changed_native_pixels": 797
+  },
+  "exports": [
+    {
+      "file": "Nen-Template-07-360x640.png",
+      "size": [
+        360,
+        640
+      ],
+      "scale": 1,
+      "sha256_png": "dd36e5a633057aeb4c3d151b5863f7ec263d37405f8eab0e32080f7ba8160c57",
+      "sha256_rgb": "d1afa7293cd274f7c73f7e458c3402af3e799090ffe0696a19ca731fc0e39c3e"
+    },
+    {
+      "file": "Nen-Template-07-1080x1920.png",
+      "size": [
+        1080,
+        1920
+      ],
+      "scale": 3,
+      "sha256_png": "12bc7f907acb94c6d7c0c0cd06b0bb7ffe6572edbe74f54825720becf33924f7",
+      "sha256_rgb": "c901858952ae1b03eac2467ead91d8fa9b8a028925a34af8f3e565d0b912d156"
+    }
+  ],
+  "renderer": "nen_template_07.py"
+}

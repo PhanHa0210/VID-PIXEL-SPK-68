@@ -1,0 +1,39 @@
+{
+  "name": "Nền Template 02",
+  "id": "nen-template-02",
+  "version": 1,
+  "type": "background",
+  "mode": "RGB",
+  "ratio": "9:16",
+  "seed": 921,
+  "renderer": "nen_template_02.py",
+  "source": "Tại sao phải nhịn tiểu khi siêu âm thai? (V1)",
+  "palette": [
+    "#DCF0E9",
+    "#FFF6E5",
+    "#FAD8D3"
+  ],
+  "layers": [
+    "gradient",
+    "pixel-stars",
+    "dot-grids"
+  ],
+  "exports": [
+    {
+      "file": "Nen-Template-02-360x640.png",
+      "width": 360,
+      "height": 640,
+      "scale": 1,
+      "resampling": "native",
+      "sha256_rgb": "e313603fa891b93b004641f7edd9d636648aee4d3fb406abe296fa9a9c7bbb87"
+    },
+    {
+      "file": "Nen-Template-02-1080x1920.png",
+      "width": 1080,
+      "height": 1920,
+      "scale": 3,
+      "resampling": "nearest",
+      "sha256_rgb": "dc4cb93bcbf57b93ee5615dad23819f3b4d880e3cbadf1b399e1ec360c3b85a8"
+    }
+  ]
+}

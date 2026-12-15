@@ -52,3 +52,7 @@ Hai mốc đối chiếu thêm cho cảnh có điểm bám và cue dồn là [C�
 1. Kiểm định dạng theo brief. Với bản mặc định, MP4 H.264, yuv420p và AAC, dọc 1080 × 1920 ở 30 fps. Đối chiếu số khung và có luồng âm với timeline. Dùng [kiểm bản xuất](../camera-shot-direction-pixel-art/scripts/kiem-tra-ban-xuat.py) với MP4, timeline và bảng khung đích. Dùng [soi từng khung](../tao-video-pixel-art-y-khoa/scripts/soi-khung-hinh.py) khi cần nhìn theo chuỗi liên tiếp.
 2. Dùng [kiểm vùng che](../tao-video-pixel-art-y-khoa/scripts/kiem-tra-crop.py) với chính MP4 đó và thời điểm có chữ nhiều nhất, cú zoom lớn nhất và kết quả hiện ra. Đo bản phối trên MP4 bằng FFmpeg `-map 0:a:0 -af ebur128=peak=true -f null -`. Rà `performance.json` nếu đã dùng [Rhythmic SFX](../rhythmic-sfx-pixel-art/SKILL.md).
 3. Ghi **Đạt**, **Cần sửa** hoặc **Chưa kiểm** cho mỗi nhóm. Khi chưa đạt, ghi thời điểm/khung gây lỗi, thay đổi cần làm và cách kiểm lại. Nếu thay nhịp, kiểm lại cả hình, camera và âm tại đoạn đó. Nếu thay chữ, kiểm lại khoảng hở, dấu và vùng che trên MP4 mới. Đánh dấu bản đạt khi mọi mục áp dụng đã được kiểm và lỗi cần sửa đã được xử lý.
+
+## Kiểm chốt trên điện thoại
+
+So sub trắng viền đen với chuẩn Ngày rụng trứng V13; không để thẻ xanh lọt vào phụ đề. Kiểm các khung tiếp xúc, đường bao ở trước/trong/sau khi mở lớp, và dáng thay đổi khi khóa cam. Xem [bổ sung VID-PX](../tao-video-pixel-art-y-khoa/references/bo-sung-vid-px-tu-cac-ban-da-duyet.md).

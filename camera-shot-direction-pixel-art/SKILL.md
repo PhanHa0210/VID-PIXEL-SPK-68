@@ -30,3 +30,11 @@ Khi biến chứng làm vùng quan sát thay đổi, giữ điểm bám ở nơi
 
 - Chọn từ [thư viện chín preset](assets/camera-presets.json). Ghim tọa độ của chủ thể và tính camera ở số thực. Lấy mẫu nearest-neighbor trên khung đầu ra, giữ hai trục cùng tỷ lệ và lớp giải phẫu theo cùng hệ tọa độ. Duy trì pixel sắc, không motion blur, rung ngẫu nhiên, nghiêng vô cớ hay kéo méo sprite.
 - Kiểm một đoạn thử có đủ khung trước, đúng lúc và sau khi nối hai cảnh. Sau khi xuất, chạy [kiểm bản MP4](scripts/kiem-tra-ban-xuat.py) để đối chiếu 9:16, fps, số khung, audio và tạo bảng khung xem trước. Xem bản 360 px với vùng che social, rồi xem liền đoạn có tiếng để kiểm điểm bám, chuyển cảnh và nhịp. Sửa lỗi tại shot hoặc mốc đang gây ra lỗi trước khi trả bản xuất.
+
+## Đi từ thân áo vào mô
+
+Khi người xem cần đường bao để định hướng, giữ nó qua cả cú xoay và mở/đóng lớp. Khung khóa điểm chỉ là tín hiệu tạm thời, không phải hình dạng mặt cắt. Phân nhịp khóa, đà máy, đến đích; xem [bổ sung VID-PX](../tao-video-pixel-art-y-khoa/references/bo-sung-vid-px-tu-cac-ban-da-duyet.md).
+
+### Zoom của góc nhìn, không phải lắc chủ thể
+
+Khi feedback chỉ rõ một cảnh, gắn camera vào cue **của đúng cảnh đó**. Trong [Căng tức ngực V21](../tao-video-pixel-art-y-khoa/references/mau-nguc-cang-tuc-khi-co-thai-v21.md), các pop mô tuyến 2–4–1 điều khiển zoom vào và nhả ra toàn cảnh; đoạn máu bắt đầu có hai cú nhấn khác. Ghép chữ sau camera, chiếu lại điểm đầu dây chỉ.

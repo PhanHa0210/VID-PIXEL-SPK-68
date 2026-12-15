@@ -67,3 +67,21 @@ Ngay ở storyboard, tìm hành động đáng nhấn và khoảng cần giữ �
 - So riêng dấu tiếng Việt ở cỡ pixel gốc và trên bản nén rộng 360 px. Dùng mẫu trong [nhật ký lỗi hình và chữ](references/nhat-ky-loi.md) để kiểm lại các lỗi đã gặp trước khi xuất.
 - Chọn nhạc nền theo nhịp mẫu. Dùng chung bảng mốc theo khung cho hình và tiếng. Có thể dùng [công cụ tạo nhạc và tiếng động](scripts/phoi-hieu-ung.py) rồi chỉnh từng stem. Ưu tiên điểm chạm, mở lát cắt, bắt đầu tua và kết quả hiện ra. Chừa khoảng thở cho nhạc. [Cách phối không lời](references/am-thanh-tham-chieu.md)
 - Xuất MP4 H.264, yuv420p, AAC, faststart. Chạy [checklist kiểm thử bản xuất](../kiem-thu-video-pixel-art/SKILL.md) cho hình ảnh, âm thanh, hiệu ứng và chữ trên chính MP4. Xem có tiếng và tắt tiếng ở 360 × 640, rồi kiểm lại những đoạn đã sửa trước khi bàn giao.
+
+## Bổ sung từ các bản duyệt gần đây
+
+Đọc [bổ sung VID-PX](references/bo-sung-vid-px-tu-cac-ban-da-duyet.md) khi dựng bộ phận chưa có mẫu, chọn phong cách chữ theo Ngày rụng trứng V13, hoặc cần khớp đường viền giữa cảnh ngoài và mặt cắt. Tài liệu này bổ sung kinh nghiệm, không thay bộ mẫu và preset hiện có.
+
+### Mẫu thêm: Vì sao ngực căng tức khi có thai? V21
+
+Xem [video và timeline V21](references/mau-nguc-cang-tuc-khi-co-thai-v21.md) khi cần thử khung cận có áo trước khi vào mặt cắt, hoặc đồng bộ sao, tiếng và phản ứng zoom của **cả góc nhìn** mà vẫn giữ chữ ổn định. Mẫu này bổ sung trường hợp mới, không thay các mẫu hiện tại.
+
+### Mẫu thêm: Rút ra ngoài / Sao vẫn có thai? V13
+
+Xem [mã dựng V13 đã duyệt](examples/ma-dung-da-luu/rut-ra-ngoai-v13/README.md) khi cần dùng khối pixel trừu tượng, bám vệt dịch từ trước đến sau chuyển động, hoặc phối một cú zoom với nhiều điểm âm mạnh–nhẹ. Đây là mẫu bổ sung, không đổi preset mặc định.
+
+Nền tăng điểm pixel: [BG 05–08 và biến thể BG 04](references/thu-vien-tai-san.md#thư-viện-bg). Giữ nền cũ nếu đề bài chưa chỉ định đổi.
+
+### Mẫu thêm: Nấm âm đạo phát triển thế nào? V15
+
+Dùng [mẫu V15 đã duyệt](references/mau-nam-am-dao-v15.md) khi cần tách chồi theo điểm tiếp xúc, lùi máy cùng một điểm neo hoặc hạ cụm kết mà không che hình. Có [component RGBA gọi trực tiếp](assets/thu-vien/nam-am-dao-v15/README.md); không đổi mẫu mặc định.

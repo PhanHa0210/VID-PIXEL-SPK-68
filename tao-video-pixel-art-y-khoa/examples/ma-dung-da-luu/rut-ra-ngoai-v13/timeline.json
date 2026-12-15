@@ -1,0 +1,332 @@
+{
+  "fps": 30,
+  "frames": 545,
+  "canvas": [
+    1080,
+    1920
+  ],
+  "shots": [
+    {
+      "id": "entry",
+      "in": 0,
+      "out": 14
+    },
+    {
+      "id": "trace-before-exit",
+      "in": 14,
+      "out": 20
+    },
+    {
+      "id": "withdrawal",
+      "in": 20,
+      "out": 76
+    },
+    {
+      "id": "trace-still-there",
+      "in": 76,
+      "out": 158
+    },
+    {
+      "id": "group",
+      "in": 158,
+      "out": 254
+    },
+    {
+      "id": "hold",
+      "in": 254,
+      "out": 317
+    },
+    {
+      "id": "same_group",
+      "in": 317,
+      "out": 393
+    },
+    {
+      "id": "cervix",
+      "in": 393,
+      "out": 453
+    },
+    {
+      "id": "survival-note",
+      "in": 453,
+      "out": 545
+    }
+  ],
+  "events": [
+    {
+      "beat": 0.05,
+      "frame": 1,
+      "sample": 1600,
+      "event": "swish"
+    },
+    {
+      "beat": 1.12,
+      "frame": 14,
+      "sample": 22400,
+      "event": "wall-press"
+    },
+    {
+      "beat": 1.12,
+      "frame": 14,
+      "sample": 22400,
+      "event": "camera-land"
+    },
+    {
+      "beat": 1.45,
+      "frame": 18,
+      "sample": 28800,
+      "event": "trace-before-exit"
+    },
+    {
+      "beat": 1.59,
+      "frame": 20,
+      "sample": 32000,
+      "event": "swish-down"
+    },
+    {
+      "beat": 1.6,
+      "frame": 20,
+      "sample": 32000,
+      "event": "withdrawal"
+    },
+    {
+      "beat": 1.84,
+      "frame": 23,
+      "sample": 36800,
+      "event": "wall-release"
+    },
+    {
+      "beat": 2.26,
+      "frame": 29,
+      "sample": 46400,
+      "event": "wall-release"
+    },
+    {
+      "beat": 2.73,
+      "frame": 35,
+      "sample": 56000,
+      "event": "camera-lock"
+    },
+    {
+      "beat": 4.85,
+      "frame": 61,
+      "sample": 97600,
+      "event": "swish"
+    },
+    {
+      "beat": 7.0,
+      "frame": 89,
+      "sample": 142400,
+      "event": "fluid"
+    },
+    {
+      "beat": 7.5,
+      "frame": 95,
+      "sample": 152000,
+      "event": "fluid-soft"
+    },
+    {
+      "beat": 8.1,
+      "frame": 103,
+      "sample": 164800,
+      "event": "fluid"
+    },
+    {
+      "beat": 8.65,
+      "frame": 110,
+      "sample": 176000,
+      "event": "fluid-soft"
+    },
+    {
+      "beat": 9.2,
+      "frame": 117,
+      "sample": 187200,
+      "event": "fluid"
+    },
+    {
+      "beat": 10.1,
+      "frame": 128,
+      "sample": 204800,
+      "event": "camera-lock"
+    },
+    {
+      "beat": 10.95,
+      "frame": 139,
+      "sample": 222400,
+      "event": "swish"
+    },
+    {
+      "beat": 12.86,
+      "frame": 163,
+      "sample": 260800,
+      "event": "camera-land"
+    },
+    {
+      "beat": 13.0,
+      "frame": 165,
+      "sample": 264000,
+      "event": "sperm-pop"
+    },
+    {
+      "beat": 13.75,
+      "frame": 174,
+      "sample": 278400,
+      "event": "sperm-pop-soft"
+    },
+    {
+      "beat": 14.1,
+      "frame": 179,
+      "sample": 286400,
+      "event": "sperm-pop-soft"
+    },
+    {
+      "beat": 14.48,
+      "frame": 184,
+      "sample": 294400,
+      "event": "sperm-pop"
+    },
+    {
+      "beat": 15.35,
+      "frame": 195,
+      "sample": 312000,
+      "event": "sperm-pop-soft"
+    },
+    {
+      "beat": 15.73,
+      "frame": 199,
+      "sample": 318400,
+      "event": "sperm-pop-soft"
+    },
+    {
+      "beat": 16.15,
+      "frame": 205,
+      "sample": 328000,
+      "event": "sperm-pop"
+    },
+    {
+      "beat": 22.35,
+      "frame": 283,
+      "sample": 452800,
+      "event": "circle"
+    },
+    {
+      "beat": 25.55,
+      "frame": 324,
+      "sample": 518400,
+      "event": "swim-acceleration"
+    },
+    {
+      "beat": 26.29,
+      "frame": 333,
+      "sample": 532800,
+      "event": "swim-acceleration"
+    },
+    {
+      "beat": 27.19,
+      "frame": 345,
+      "sample": 552000,
+      "event": "swim-acceleration"
+    },
+    {
+      "beat": 27.4,
+      "frame": 347,
+      "sample": 555200,
+      "event": "swish"
+    },
+    {
+      "beat": 28.5,
+      "frame": 361,
+      "sample": 577600,
+      "event": "swim"
+    },
+    {
+      "beat": 29.5,
+      "frame": 374,
+      "sample": 598400,
+      "event": "swim-soft"
+    },
+    {
+      "beat": 30.5,
+      "frame": 387,
+      "sample": 619200,
+      "event": "swim-soft"
+    },
+    {
+      "beat": 31.5,
+      "frame": 399,
+      "sample": 638400,
+      "event": "swim"
+    },
+    {
+      "beat": 32.4,
+      "frame": 411,
+      "sample": 657600,
+      "event": "swim-soft"
+    },
+    {
+      "beat": 33.25,
+      "frame": 421,
+      "sample": 673600,
+      "event": "swim"
+    },
+    {
+      "beat": 34.2,
+      "frame": 434,
+      "sample": 694400,
+      "event": "swim-soft"
+    },
+    {
+      "beat": 34.35,
+      "frame": 435,
+      "sample": 696000,
+      "event": "cervix-focus"
+    },
+    {
+      "beat": 35.25,
+      "frame": 447,
+      "sample": 715200,
+      "event": "cervix-focus"
+    },
+    {
+      "beat": 35.44,
+      "frame": 449,
+      "sample": 718400,
+      "event": "swish-down"
+    },
+    {
+      "beat": 35.76,
+      "frame": 453,
+      "sample": 724800,
+      "event": "survival-note"
+    },
+    {
+      "beat": 37.3,
+      "frame": 473,
+      "sample": 756800,
+      "event": "outro"
+    },
+    {
+      "beat": 40.45,
+      "frame": 513,
+      "sample": 820800,
+      "event": "outro"
+    }
+  ],
+  "music": {
+    "seed": 603563,
+    "bpm": 142,
+    "key": "C",
+    "mood": "Adventure",
+    "source_trim_44100": 2205,
+    "gain_db": -10,
+    "ducking_db": -4,
+    "stem_gains": [
+      0.28,
+      0.58,
+      0.86,
+      0.76
+    ]
+  },
+  "reference": "https://www.mayoclinic.org/healthy-lifestyle/sexual-health/expert-answers/birth-control/faq-20058518",
+  "survival_source": "https://www.mayoclinic.org/healthy-lifestyle/getting-pregnant/expert-answers/ovulation-signs/faq-20058000"
+}

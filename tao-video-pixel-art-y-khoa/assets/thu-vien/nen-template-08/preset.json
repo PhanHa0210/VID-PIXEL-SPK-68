@@ -1,0 +1,60 @@
+{
+  "id": "BG 08",
+  "name": "Hồng sữa + điểm pixel",
+  "key": "bg-08",
+  "description": "Bản A: viền hồng sữa, nhiều điểm hơn",
+  "base": "nen-goc-360x640.png",
+  "native_size": [
+    360,
+    640
+  ],
+  "master_size": [
+    1080,
+    1920
+  ],
+  "ratio": "9:16",
+  "anchor": [
+    0,
+    0
+  ],
+  "resampling": "nearest",
+  "center_clear_x": [
+    54,
+    299
+  ],
+  "seed": 83829,
+  "palette": [
+    "#EAB5C7",
+    "#F1BCC8",
+    "#F1D0B8",
+    "#FFF3D7"
+  ],
+  "density": {
+    "new_sparks": 56,
+    "dot_clusters": 5,
+    "changed_native_pixels": 792
+  },
+  "exports": [
+    {
+      "file": "Nen-Template-08-360x640.png",
+      "size": [
+        360,
+        640
+      ],
+      "scale": 1,
+      "sha256_png": "977980fa5dc5e63dbca216199435f877d7f38cc4be744966cdb9c2982cc7bda4",
+      "sha256_rgb": "4c93f2c0c384250ca279fd8d1fb5337f10add411c0a5972365924d635add5420"
+    },
+    {
+      "file": "Nen-Template-08-1080x1920.png",
+      "size": [
+        1080,
+        1920
+      ],
+      "scale": 3,
+      "sha256_png": "8e403e0aa415a540d3b6229f60140dfb1beedaf7775e3aa098e8e8b245879d98",
+      "sha256_rgb": "73db84fd13284b83659b844f3655d7775578ffb18207c1ff8da9c5b2c263206c"
+    }
+  ],
+  "renderer": "nen_template_08.py"
+}

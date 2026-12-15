@@ -1,0 +1,26 @@
+{
+  "type": "music",
+  "seed": 603563,
+  "mood": "adventure",
+  "mood_label": "Adventure",
+  "mood_label_zh": "冒險旅程",
+  "key": "C",
+  "scale": "major",
+  "scale_cn": "大調",
+  "bpm": 142,
+  "bars": 16,
+  "duration": 27.042,
+  "sampleRate": 44100,
+  "normalized": false,
+  "files": {
+    "mix": "rut-ra-ngoai-v1/bgm/chip_adventure_C_603563_mix.wav",
+    "stems": {
+      "p1": "rut-ra-ngoai-v1/bgm/chip_adventure_C_603563_pulse1_lead.wav",
+      "p2": "rut-ra-ngoai-v1/bgm/chip_adventure_C_603563_pulse2_harmony.wav",
+      "bass": "rut-ra-ngoai-v1/bgm/chip_adventure_C_603563_triangle_bass.wav",
+      "drums": "rut-ra-ngoai-v1/bgm/chip_adventure_C_603563_noise_drums.wav"
+    },
+    "midi": "rut-ra-ngoai-v1/bgm/chip_adventure_C_603563.mid"
+  },
+  "variantIndex": 0
+}

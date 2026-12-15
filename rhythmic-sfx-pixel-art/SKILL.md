@@ -24,3 +24,11 @@ Với biến chứng cần nhịp tăng dần, tách các tiếng theo ba vai l�
 Với đoạn nhiều nhấn, lưu bảng cue có beat, khung hình, mốc mẫu âm (nếu có) và vai của tiếng. Đặt chung mốc hình, máy và tiếng trụ rồi nghe hoặc đo bản AAC đã giải mã. Đo mức SFX riêng hoặc so cửa sổ ngắn quanh cùng loại hit với bản duyệt trước. Chỉnh riêng lead, tăng SFX cần nghe rõ và cho duck nhả tự nhiên. Kiểm lại mono, true peak và khoảng nghỉ giữa cụm. Tempo và độ dày lấy theo từng bài. [POW và fanfare trong V11](../tao-video-pixel-art-y-khoa/references/mau-tinh-trung-gap-trung-v11.md) · [Bong và giọt chạm trong V9](../tao-video-pixel-art-y-khoa/references/mau-ngay-co-kinh-v9.md)
 
 [Thư viện 384 WAV tại 48 kHz](assets/bank/index.json) có 24 họ, mỗi họ 16 biến thể. [Công cụ tạo lại thư viện](scripts/tao-thu-vien.py) dùng seed cố định và hai công cụ âm thanh dự án.
+
+## Cụm khóa điểm, lướt và tiếp xúc
+
+Dùng tiếng riêng cho khóa, đà lướt và điểm đến; so âm nhau trên loa nhỏ/mono. Chuyển động trượt dùng tiếng lướt thay vì POP nếu chủ thể không thực sự bật ra. Xem [ví dụ từ VID-PX](../tao-video-pixel-art-y-khoa/references/bo-sung-vid-px-tu-cac-ban-da-duyet.md).
+
+### Cụm mở–dồn–chốt và nhịp phân nhánh
+
+[Mẫu Căng tức ngực V21](../tao-video-pixel-art-y-khoa/references/mau-nguc-cang-tuc-khi-co-thai-v21.md) tách cụm pop mô tuyến **2–4–1** khỏi tiếng mạch: tiếng trầm lúc vào mạch chính, đáp cao và mềm hơn khi tới nhánh nhỏ. Mỗi âm mở lớp, tiếng pip lấy nét và swoosh có một chức năng; giữ khoảng nghỉ để cú chốt nghe rõ.

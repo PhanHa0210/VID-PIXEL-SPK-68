@@ -1,0 +1,426 @@
+{
+  "native_canvas": [
+    360,
+    640
+  ],
+  "reference_fps": 30,
+  "reference": {
+    "v11": {
+      "video": "../../mau-tinh-trung-gap-trung-v11.mp4",
+      "sha256": "5e5956d762dbde03f40292f762708e91ad6b32a2aee8c5768cb9272fdae58b88",
+      "timeline": "../../mau-tinh-trung-gap-trung-v11-timeline.json",
+      "markers": {
+        "swoosh_mo": 44,
+        "pop_dau": 50,
+        "truot": 175,
+        "qua_co_tu_cung": 200,
+        "re_voi_trung": 362,
+        "rung_trung": 400,
+        "dau_voi_don": 450,
+        "can_long_voi": 538,
+        "pow_1": 575,
+        "pow_2": 583,
+        "pow_3": 591,
+        "pow_4": 612,
+        "pow_5": 620,
+        "pow_6": 628,
+        "khoa_mot_tinh_trung": 645,
+        "thu_tinh": 688
+      }
+    },
+    "v9": {
+      "video": "../../mau-ngay-co-kinh-v9.mp4",
+      "sha256": "de664994b81fd8729609d1cc58d8e731b58732a9b3dc3002c5c62220b9ab248f",
+      "timeline": "../../mau-ngay-co-kinh-v9-timeline.json",
+      "markers": {
+        "khoa_niem_mac": 29,
+        "bong_1": 67,
+        "bong_2": 76,
+        "bong_3": 95,
+        "bong_4": 101,
+        "bong_5": 108,
+        "bong_6": 114,
+        "bong_7": 120,
+        "lia_xuong_co_tu_cung": 124,
+        "ngay_2": 203,
+        "ngay_3": 355,
+        "toi_diem_can": 368,
+        "ngay_4": 507,
+        "ngay_5": 659
+      },
+      "drop_cues": [
+        371,
+        380,
+        390,
+        399,
+        412,
+        431,
+        456,
+        488,
+        520,
+        542,
+        567,
+        596,
+        631,
+        669,
+        681,
+        707,
+        745
+      ]
+    }
+  },
+  "layers": {
+    "anatomy": {
+      "file": "../vong-tranh-thai/tu-cung-mat-cat.png",
+      "origin": "canonical_shared",
+      "anchor": [
+        0,
+        0
+      ],
+      "provenance": "lớp gốc dùng chung"
+    },
+    "background": {
+      "file": "../vong-tranh-thai/nen-xanh-ngoc.png",
+      "origin": "canonical_shared",
+      "anchor": [
+        0,
+        0
+      ],
+      "provenance": "lớp gốc dùng chung"
+    },
+    "tubes": {
+      "file": "voi-trung.png",
+      "size": [
+        360,
+        640
+      ],
+      "anchor": [
+        0,
+        0
+      ],
+      "origin": "canonical_draw_operations",
+      "provenance": "tách từ lệnh vẽ gốc, ghép lại khớp từng pixel"
+    },
+    "ovaries": {
+      "file": "buong-trung.png",
+      "size": [
+        360,
+        640
+      ],
+      "anchor": [
+        0,
+        0
+      ],
+      "origin": "canonical_draw_operations",
+      "provenance": "tách từ lệnh vẽ gốc, ghép lại khớp từng pixel"
+    },
+    "uterine_body": {
+      "file": "than-tu-cung-va-ong-am-dao.png",
+      "size": [
+        360,
+        640
+      ],
+      "anchor": [
+        0,
+        0
+      ],
+      "origin": "canonical_draw_operations",
+      "provenance": "tách từ lệnh vẽ gốc, ghép lại khớp từng pixel"
+    },
+    "ampulla_wall": {
+      "file": "v11-thanh-voi-can.png",
+      "size": [
+        360,
+        640
+      ],
+      "anchor": [
+        0,
+        0
+      ],
+      "origin": "reconstructed_v11",
+      "frame_reference": 550,
+      "provenance": "lớp tái dựng theo bản duyệt"
+    },
+    "lumen_mask": {
+      "file": "v11-mat-na-long-voi.png",
+      "size": [
+        360,
+        640
+      ],
+      "anchor": [
+        0,
+        0
+      ],
+      "origin": "derived_mask_v11",
+      "purpose": "alpha_only",
+      "provenance": "lớp tái dựng theo bản duyệt"
+    },
+    "egg": {
+      "file": "v11-trung-can.png",
+      "size": [
+        72,
+        72
+      ],
+      "anchor": [
+        36,
+        36
+      ],
+      "origin": "reconstructed_v11",
+      "frame_reference": 550,
+      "provenance": "lớp tái dựng theo bản duyệt"
+    },
+    "egg_wide": {
+      "file": "v11-trung-toan.png",
+      "size": [
+        20,
+        20
+      ],
+      "anchor": [
+        10,
+        10
+      ],
+      "origin": "reconstructed_v11",
+      "frame_reference": 435,
+      "provenance": "lớp tái dựng theo bản duyệt"
+    },
+    "lining_early": {
+      "file": "v9-niem-mac-day.png",
+      "size": [
+        360,
+        640
+      ],
+      "anchor": [
+        0,
+        0
+      ],
+      "origin": "reconstructed_v9_on_original_cavity",
+      "frame_reference": 0,
+      "provenance": "lớp tái dựng theo bản duyệt"
+    },
+    "lining_shedding": {
+      "file": "v9-niem-mac-dang-bong.png",
+      "size": [
+        360,
+        640
+      ],
+      "anchor": [
+        0,
+        0
+      ],
+      "origin": "reconstructed_v9_on_original_cavity",
+      "frame_reference": 114,
+      "provenance": "lớp tái dựng theo bản duyệt"
+    },
+    "lining_late": {
+      "file": "v9-niem-mac-mong.png",
+      "size": [
+        360,
+        640
+      ],
+      "anchor": [
+        0,
+        0
+      ],
+      "origin": "reconstructed_v9_on_original_cavity",
+      "frame_reference": 372,
+      "provenance": "lớp tái dựng theo bản duyệt"
+    },
+    "menstrual_blood_drop_fall": {
+      "file": "v9-giot-mau-dang-roi.png",
+      "size": [
+        56,
+        80
+      ],
+      "anchor": [
+        28,
+        62
+      ],
+      "origin": "reconstructed_v9",
+      "atlas_frame": 6,
+      "draw_anchor": [
+        28,
+        29
+      ],
+      "purpose": "falling_still",
+      "provenance": "lớp tái dựng theo bản duyệt"
+    },
+    "menstrual_blood_drop_contact": {
+      "file": "v9-giot-mau-khi-cham.png",
+      "size": [
+        56,
+        80
+      ],
+      "anchor": [
+        28,
+        62
+      ],
+      "origin": "reconstructed_v9",
+      "atlas_frame": 9,
+      "draw_anchor": [
+        28,
+        62
+      ],
+      "purpose": "contact_still",
+      "provenance": "lớp tái dựng theo bản duyệt"
+    }
+  },
+  "animations": {
+    "sperm_bright": {
+      "file": "../vong-tranh-thai/tinh-trung-sang.png",
+      "frame_size": [
+        32,
+        40
+      ],
+      "columns": 6,
+      "frames": 12,
+      "anchor": [
+        16,
+        8
+      ],
+      "loop": true,
+      "origin": "canonical_shared",
+      "provenance": "lớp gốc dùng chung"
+    },
+    "sperm_muted": {
+      "file": "../vong-tranh-thai/tinh-trung-diu.png",
+      "frame_size": [
+        32,
+        40
+      ],
+      "columns": 6,
+      "frames": 12,
+      "anchor": [
+        16,
+        8
+      ],
+      "loop": true,
+      "origin": "canonical_shared",
+      "provenance": "lớp gốc dùng chung"
+    },
+    "pop": {
+      "file": "../vong-tranh-thai/pop.png",
+      "frame_size": [
+        52,
+        40
+      ],
+      "columns": 4,
+      "frames": 8,
+      "anchor": [
+        26,
+        20
+      ],
+      "loop": false,
+      "origin": "canonical_shared",
+      "provenance": "lớp gốc dùng chung"
+    },
+    "tissue": {
+      "file": "v9-manh-bong.png",
+      "frame_size": [
+        32,
+        32
+      ],
+      "anchor": [
+        10,
+        9
+      ],
+      "frames": 10,
+      "columns": 5,
+      "loop": false,
+      "origin": "reconstructed_v9",
+      "frame_reference": 114,
+      "provenance": "lớp tái dựng theo bản duyệt"
+    },
+    "flow": {
+      "file": "v9-dong-chay.png",
+      "frame_size": [
+        360,
+        640
+      ],
+      "anchor": [
+        0,
+        0
+      ],
+      "frames": 12,
+      "columns": 4,
+      "loop": true,
+      "origin": "reconstructed_v9",
+      "frame_reference": 205,
+      "provenance": "lớp tái dựng theo bản duyệt"
+    },
+    "drop": {
+      "file": "v9-giot-cham.png",
+      "frame_size": [
+        56,
+        80
+      ],
+      "anchor": [
+        28,
+        62
+      ],
+      "frames": 18,
+      "columns": 6,
+      "loop": false,
+      "origin": "reconstructed_v9",
+      "contact_frame": 9,
+      "placement": [
+        180,
+        463
+      ],
+      "frame_reference": 371,
+      "provenance": "lớp tái dựng theo bản duyệt"
+    }
+  },
+  "anchors": {
+    "ovary_left": [
+      53,
+      261
+    ],
+    "ovary_right": [
+      307,
+      261
+    ],
+    "cavity": [
+      180,
+      270
+    ],
+    "cervix": [
+      180,
+      385
+    ],
+    "drop_contact": [
+      180,
+      463
+    ]
+  },
+  "aliases": {
+    "Giọt máu V9": [
+      "menstrual_blood_drop_fall",
+      "menstrual_blood_drop_contact",
+      "drop"
+    ]
+  },
+  "composition_order": {
+    "v11_wide": [
+      "background",
+      "tubes",
+      "ovaries",
+      "uterine_body",
+      "sperm_bright",
+      "egg_wide"
+    ],
+    "v11_close": [
+      "#29213a",
+      "ampulla_wall",
+      "egg",
+      "sperm_bright"
+    ],
+    "v9": [
+      "background",
+      "anatomy",
+      "lining_early|lining_shedding|lining_late",
+      "flow|drop",
+      "tissue"
+    ]
+  },
+  "note": "Không dùng khung MP4 để cắt ảnh. Các lớp tái dựng theo bản duyệt không phải tài sản gốc trùng từng pixel."
+}

@@ -1,0 +1,30 @@
+{
+  "sample": "Vì sao ngực căng tức khi có thai? V21",
+  "format": {"width": 1080, "height": 1920, "fps": 30, "bpm": 142},
+  "units": "seconds",
+  "intro": {
+    "shirt_bounces": [0.633333, 1.166667],
+    "single_side_focus_pip": 1.466667,
+    "single_camera_push_starts": 1.733333,
+    "cutaway_iris_starts": 2.266667,
+    "full_scene_zooms": [
+      {"time": 2.321667, "scale": 1.24},
+      {"time": 2.506667, "scale": 1.015},
+      {"time": 2.731667, "scale": 1.205},
+      {"time": 3.116667, "scale": 1.0}
+    ]
+  },
+  "glands": {
+    "pattern": [2, 4, 1],
+    "pop_times": [6.333333, 6.666667, 7.6, 7.833333, 8.033333, 8.233333, 9.4],
+    "scene_peak_scales": [1.145, 1.13, 1.136, 1.097, 1.105, 1.119, 1.172],
+    "recovery": "return to wide between pops"
+  },
+  "vessels": {
+    "audio_pattern": [2, 3, 3],
+    "flow_cues": [11.633333, 11.933333, 12.666667, 12.9, 13.1, 14.166667, 14.466667, 14.8],
+    "camera_push_cues": [11.633333, 11.933333],
+    "scene_peak_scales": [1.181, 1.125]
+  },
+  "composite_order": "scene and effects, camera zoom, reproject leader-line targets, fixed captions"
+}

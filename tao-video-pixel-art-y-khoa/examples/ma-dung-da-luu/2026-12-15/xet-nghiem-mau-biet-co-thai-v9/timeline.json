@@ -1,0 +1,278 @@
+{
+  "fps": 30,
+  "frames": 574,
+  "canvas": [
+    1080,
+    1920
+  ],
+  "shots": [
+    {
+      "id": "hook",
+      "in": 0,
+      "out": 62
+    },
+    {
+      "id": "answer_hcg_tube",
+      "in": 62,
+      "out": 127
+    },
+    {
+      "id": "phoi_lam_to",
+      "in": 127,
+      "out": 191
+    },
+    {
+      "id": "hcg_vao_mau",
+      "in": 191,
+      "out": 345
+    },
+    {
+      "id": "hcg_theo_dong_mau",
+      "in": 345,
+      "out": 476
+    },
+    {
+      "id": "nguong_tham_khao",
+      "in": 476,
+      "out": 574
+    }
+  ],
+  "events": [
+    {
+      "event": "tube anticipation glide",
+      "beat": 0.035,
+      "frame": 0,
+      "sample": 0
+    },
+    {
+      "event": "tactile tube clack",
+      "beat": 1.35,
+      "frame": 17,
+      "sample": 27200
+    },
+    {
+      "event": "one isolated hCG shine",
+      "beat": 3.39,
+      "frame": 43,
+      "sample": 68800
+    },
+    {
+      "event": "one foreground camera push",
+      "beat": 4.93,
+      "frame": 62,
+      "sample": 99200
+    },
+    {
+      "event": "sample answer focus",
+      "beat": 6.23,
+      "frame": 79,
+      "sample": 126400
+    },
+    {
+      "event": "cut to tissue",
+      "beat": 10.0,
+      "frame": 127,
+      "sample": 203200
+    },
+    {
+      "event": "soft contact sinks into lining",
+      "beat": 13.55,
+      "frame": 172,
+      "sample": 275200
+    },
+    {
+      "event": "lining folds and settles",
+      "beat": 14.18,
+      "frame": 180,
+      "sample": 288000
+    },
+    {
+      "event": "group 1 onset",
+      "beat": 16.67,
+      "frame": 211,
+      "sample": 337600
+    },
+    {
+      "event": "group 1 soft subhit",
+      "beat": 17.22,
+      "frame": 218,
+      "sample": 348800
+    },
+    {
+      "event": "group 2 onset",
+      "beat": 17.94,
+      "frame": 227,
+      "sample": 363200
+    },
+    {
+      "event": "group 2 soft subhit",
+      "beat": 18.24,
+      "frame": 231,
+      "sample": 369600
+    },
+    {
+      "event": "group 2 soft subhit",
+      "beat": 18.54,
+      "frame": 235,
+      "sample": 376000
+    },
+    {
+      "event": "group 2 soft subhit",
+      "beat": 18.85,
+      "frame": 239,
+      "sample": 382400
+    },
+    {
+      "event": "group 2 soft subhit",
+      "beat": 19.18,
+      "frame": 243,
+      "sample": 388800
+    },
+    {
+      "event": "group 3 onset",
+      "beat": 21.04,
+      "frame": 267,
+      "sample": 427200
+    },
+    {
+      "event": "group 3 soft subhit",
+      "beat": 21.46,
+      "frame": 272,
+      "sample": 435200
+    },
+    {
+      "event": "group 3 soft subhit",
+      "beat": 21.87,
+      "frame": 277,
+      "sample": 443200
+    },
+    {
+      "event": "group 4 onset",
+      "beat": 23.0,
+      "frame": 292,
+      "sample": 467200
+    },
+    {
+      "event": "group 4 soft subhit",
+      "beat": 23.49,
+      "frame": 298,
+      "sample": 476800
+    },
+    {
+      "event": "soft vessel landing",
+      "beat": 25.86,
+      "frame": 328,
+      "sample": 524800
+    },
+    {
+      "event": "vessel cutaway",
+      "beat": 27.25,
+      "frame": 345,
+      "sample": 552000
+    },
+    {
+      "event": "vessel follow brush",
+      "beat": 34.68,
+      "frame": 440,
+      "sample": 704000
+    },
+    {
+      "event": "reference report opens",
+      "beat": 37.58,
+      "frame": 476,
+      "sample": 761600
+    },
+    {
+      "event": "reference row 1",
+      "beat": 37.6,
+      "frame": 477,
+      "sample": 763200
+    },
+    {
+      "event": "reference row 2",
+      "beat": 37.83,
+      "frame": 480,
+      "sample": 768000
+    },
+    {
+      "event": "reference row 3",
+      "beat": 38.07,
+      "frame": 483,
+      "sample": 772800
+    }
+  ],
+  "release_groups": [
+    {
+      "count": 2,
+      "beats": [
+        16.67,
+        17.22
+      ],
+      "frames": [
+        211,
+        218
+      ],
+      "new_scale": 1.067
+    },
+    {
+      "count": 5,
+      "beats": [
+        17.94,
+        18.24,
+        18.54,
+        18.85,
+        19.18
+      ],
+      "frames": [
+        227,
+        231,
+        235,
+        239,
+        243
+      ],
+      "new_scale": 1.141
+    },
+    {
+      "count": 3,
+      "beats": [
+        21.04,
+        21.46,
+        21.87
+      ],
+      "frames": [
+        267,
+        272,
+        277
+      ],
+      "new_scale": 1.219
+    },
+    {
+      "count": 2,
+      "beats": [
+        23.0,
+        23.49
+      ],
+      "frames": [
+        292,
+        298
+      ],
+      "new_scale": 1.304
+    }
+  ],
+  "music": {
+    "seed": 907283,
+    "key": "F",
+    "bpm": 142,
+    "mood": "Adventure",
+    "gain_db": -10,
+    "duck_db": -4,
+    "arrangement": "distinct new F tune; softly filtered single Pulse 1 motif and bass, light custom kick/brush; no second pulse/hats",
+    "foley_plan": "light swish/clack/glint; retained 2–5 | 3–2"
+  },
+  "references": [
+    "https://medlineplus.gov/lab-tests/pregnancy-test/",
+    "https://medlineplus.gov/ency/article/003510.htm",
+    "https://mlabs.umich.edu/tests/human-chorionic-gonadotropin-beta-subunit"
+  ],
+  "version": "V9 audio only"
+}

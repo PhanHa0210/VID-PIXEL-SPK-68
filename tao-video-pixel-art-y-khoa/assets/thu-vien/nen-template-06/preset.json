@@ -1,0 +1,60 @@
+{
+  "id": "BG 06",
+  "name": "Sương ngọc",
+  "key": "bg-06",
+  "description": "Gradient xanh sương và xanh ngọc",
+  "base": "nen-goc-360x640.png",
+  "native_size": [
+    360,
+    640
+  ],
+  "master_size": [
+    1080,
+    1920
+  ],
+  "ratio": "9:16",
+  "anchor": [
+    0,
+    0
+  ],
+  "resampling": "nearest",
+  "center_clear_x": [
+    54,
+    299
+  ],
+  "seed": 66038,
+  "palette": [
+    "#B1D3DA",
+    "#B9DACE",
+    "#DFC5CB",
+    "#FFF7D3"
+  ],
+  "density": {
+    "new_sparks": 56,
+    "dot_clusters": 5,
+    "changed_native_pixels": 799
+  },
+  "exports": [
+    {
+      "file": "Nen-Template-06-360x640.png",
+      "size": [
+        360,
+        640
+      ],
+      "scale": 1,
+      "sha256_png": "0f2bf241796391b615d8b25dc1945cc345739c319503a2bf9996a2235c414883",
+      "sha256_rgb": "84e8388820d21e2f45de0391b9182bd78c8a383fa1bdb75ebfd72ea4dc7bc7f7"
+    },
+    {
+      "file": "Nen-Template-06-1080x1920.png",
+      "size": [
+        1080,
+        1920
+      ],
+      "scale": 3,
+      "sha256_png": "ba4df5b358a8cc7acbc18f9a5dbab32b4769e2d0bd2a3c482f73fd53331415b8",
+      "sha256_rgb": "650fc9e7ee38eb0c25dd0346065edf3081896535251a814a976e14dbe2dec0cc"
+    }
+  ],
+  "renderer": "nen_template_06.py"
+}

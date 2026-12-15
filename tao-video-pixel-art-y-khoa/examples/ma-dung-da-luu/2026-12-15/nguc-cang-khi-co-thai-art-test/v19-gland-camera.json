@@ -1,0 +1,37 @@
+[
+  {
+    "pop": 6.333333333333333,
+    "max_scale": 1.145,
+    "settled_scale": 1
+  },
+  {
+    "pop": 6.666666666666667,
+    "max_scale": 1.13,
+    "settled_scale": 1
+  },
+  {
+    "pop": 7.6,
+    "max_scale": 1.136,
+    "settled_scale": 1
+  },
+  {
+    "pop": 7.833333333333333,
+    "max_scale": 1.097,
+    "settled_scale": 1
+  },
+  {
+    "pop": 8.033333333333333,
+    "max_scale": 1.105,
+    "settled_scale": 1
+  },
+  {
+    "pop": 8.233333333333333,
+    "max_scale": 1.119,
+    "settled_scale": 1
+  },
+  {
+    "pop": 9.4,
+    "max_scale": 1.172,
+    "settled_scale": 1
+  }
+]

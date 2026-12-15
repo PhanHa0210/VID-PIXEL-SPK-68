@@ -1,0 +1,13 @@
+{
+  "id": "candida-v15",
+  "source": "../../../examples/ma-dung-da-luu/nam-am-dao-v15/render.py",
+  "provenance": "Native drawing and kinematics taken from approved V15; wrapper and transparent preview are new.",
+  "dependency": "Pillow only, Python standard library",
+  "palette": {"cell": "#f4d9ad", "neck": "#ebbc9a", "fleck": "#d7bea0", "curd": "#f7edf0", "shadow": "#4f334b", "play": "#302430"},
+  "components": {
+    "yeast_bud_detach": {"returns": ["RGBA", "metadata"], "default_size": [165, 130], "anchors": ["base_anchor", "mother_anchor", "bud_anchor", "contact_anchor"], "default_base_anchor": [55, 62], "release_phase": 0.55, "landing_phase": 0.88, "phase_units": "normalized editorial progress, not clinical time"},
+    "wall_mottled_patch": {"default_size": [48, 48], "anchor": "surface_anchor", "position": [24, 24], "placement": "wall-local; separate from the lumen contents"},
+    "free_curdy_discharge": {"default_size": [48, 48], "anchor": "center_anchor", "position": [24, 24], "placement": "standalone lumen contents; no attached wall"},
+    "pixel_scrub_play": {"default_size": [360, 640], "anchor": "play_anchor", "position": [38, 115], "include_play": true, "variants": [0, 1, 2], "edge_safe_width_native_px": 64}
+  }
+}

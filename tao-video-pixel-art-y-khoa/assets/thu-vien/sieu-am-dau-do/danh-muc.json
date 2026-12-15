@@ -1,0 +1,150 @@
+{
+  "video": "Siêu âm đầu dò V7; component thêm theo yêu cầu riêng, không gắn cờ duyệt toàn clip",
+  "kind": "transparent_rgba",
+  "images": {
+    "dau-do-nguyen-than.png": {
+      "canvas_px": [
+        203,
+        53
+      ],
+      "content_box": [
+        13,
+        12,
+        194,
+        40
+      ],
+      "anchor_px": [
+        14,
+        26
+      ],
+      "use": "Đầu ống bên trái; tay cầm dùng ở cảnh ngoài cơ thể, không đưa vào mặt cắt. Dây/máy ghép theo thiết kế từng cảnh.",
+      "source": "covered_tip()"
+    },
+    "bcs-lop-bao-trong.png": {
+      "canvas_px": [
+        203,
+        53
+      ],
+      "content_box": [
+        7,
+        14,
+        116,
+        39
+      ],
+      "anchor_px": [
+        14,
+        26
+      ],
+      "use": "Ghép đúng neo lên đầu dò; lớp film alpha và vòng cuộn riêng với thân máy.",
+      "source": "sleeve()"
+    },
+    "dau-ong-do-mat-cat.png": {
+      "canvas_px": [
+        39,
+        244
+      ],
+      "content_box": [
+        8,
+        8,
+        31,
+        233
+      ],
+      "anchor_px": [
+        19,
+        11
+      ],
+      "use": "Chỉ phần đầu ống và thân thon, không kèm tay cầm. Phần dài có thể che/cắt theo mép khung.",
+      "source": "distal_tube()"
+    },
+    "chai-gel-nghieng.png": {
+      "canvas_px": [
+        55,
+        74
+      ],
+      "content_box": [
+        4,
+        4,
+        51,
+        70
+      ],
+      "anchor_px": [
+        46,
+        69
+      ],
+      "use": "Neo ở vòi rót để sinh giọt đúng chỗ. Hình chai không hàm ý loại gel cho mọi quy trình.",
+      "source": "gel_bottle()"
+    },
+    "giot-gel.png": {
+      "canvas_px": [
+        52,
+        52
+      ],
+      "content_box": [
+        21,
+        15,
+        32,
+        30
+      ],
+      "anchor_px": [
+        26,
+        24
+      ],
+      "use": "Điểm neo giữa giọt, triển khai thời gian rơi theo phách; không dùng độ dài file để suy ra số giọt.",
+      "source": "intro() V7, cùng hình giọt rơi"
+    },
+    "giot-gel-cham-atlas.png": {
+      "canvas_px": [
+        208,
+        156
+      ],
+      "content_box": [
+        13,
+        16,
+        193,
+        131
+      ],
+      "anchor_px": [
+        26,
+        24
+      ],
+      "use": "4 cột × 3 hàng, 12 ô 52×52. 0–5 rơi, 6–11 lan khi chạm. Neo trong từng ô; ghép trên vị trí gel chạm.",
+      "source": "Dựng atlas từ hình giọt và nảy khi chạm trong intro() V7"
+    },
+    "man-hinh-sieu-am.png": {
+      "canvas_px": [
+        213,
+        179
+      ],
+      "content_box": [
+        3,
+        3,
+        210,
+        176
+      ],
+      "anchor_px": [
+        104,
+        84
+      ],
+      "use": "Màn hình pixel tự dựng, không ảnh bệnh nhân; neo ở vị trí túi thai để track khi ảnh rõ.",
+      "source": "monitor() + chân màn trong reveal()"
+    },
+    "man-hinh-sieu-am-cho.png": {
+      "canvas_px": [
+        213,
+        179
+      ],
+      "content_box": [
+        3,
+        3,
+        210,
+        176
+      ],
+      "anchor_px": [
+        104,
+        84
+      ],
+      "use": "Màn hình pixel tự dựng, không ảnh bệnh nhân; neo ở vị trí túi thai để track khi ảnh rõ.",
+      "source": "monitor() + chân màn trong reveal()"
+    }
+  }
+}

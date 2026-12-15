@@ -1,0 +1,60 @@
+{
+  "id": "BG 05",
+  "name": "Hồng kem",
+  "key": "bg-05",
+  "description": "Gradient hồng sang kem",
+  "base": "nen-goc-360x640.png",
+  "native_size": [
+    360,
+    640
+  ],
+  "master_size": [
+    1080,
+    1920
+  ],
+  "ratio": "9:16",
+  "anchor": [
+    0,
+    0
+  ],
+  "resampling": "nearest",
+  "center_clear_x": [
+    54,
+    299
+  ],
+  "seed": 53354,
+  "palette": [
+    "#ECC6D1",
+    "#F4D6D1",
+    "#EBD0B7",
+    "#FFF7D3"
+  ],
+  "density": {
+    "new_sparks": 56,
+    "dot_clusters": 5,
+    "changed_native_pixels": 793
+  },
+  "exports": [
+    {
+      "file": "Nen-Template-05-360x640.png",
+      "size": [
+        360,
+        640
+      ],
+      "scale": 1,
+      "sha256_png": "d53e3a15fe20a1a880a42d7e38a6d05903dcbbb3b820f0901627ded91c6cb9c0",
+      "sha256_rgb": "1bd67acd3e0211dcd17b5f457dae6d74ba2f9ebc65d9ee63fc85f678099cc258"
+    },
+    {
+      "file": "Nen-Template-05-1080x1920.png",
+      "size": [
+        1080,
+        1920
+      ],
+      "scale": 3,
+      "sha256_png": "b58f5fd12377c68ee3ee01e49a0d2e1a9052a54b5e8827c72f5f4e1f62719216",
+      "sha256_rgb": "62534aa6b3b73218f803072785c9c475c33985f826323d154fcc7e92a311504d"
+    }
+  ],
+  "renderer": "nen_template_05.py"
+}

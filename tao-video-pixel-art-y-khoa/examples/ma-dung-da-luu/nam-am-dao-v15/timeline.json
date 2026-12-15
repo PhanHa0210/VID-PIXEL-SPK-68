@@ -1,0 +1,339 @@
+{
+  "fps": 30,
+  "canvas": [
+    1080,
+    1920
+  ],
+  "frames": 565,
+  "play_indicator": {
+    "in": 84,
+    "out": 288,
+    "style": "triangle only"
+  },
+  "microscope_out_zooms": [
+    {
+      "in": 131,
+      "out": 139
+    },
+    {
+      "in": 197,
+      "out": 205
+    },
+    {
+      "in": 259,
+      "out": 268
+    }
+  ],
+  "shots": [
+    {
+      "id": "anatomical_hold",
+      "in": 0,
+      "out": 84
+    },
+    {
+      "id": "one_candida_and_bud",
+      "in": 84,
+      "out": 147
+    },
+    {
+      "id": "overgrowth_build",
+      "in": 147,
+      "out": 288
+    },
+    {
+      "id": "irritation_climax",
+      "in": 288,
+      "out": 415
+    },
+    {
+      "id": "return_to_canal",
+      "in": 415,
+      "out": 508
+    },
+    {
+      "id": "caution",
+      "in": 508,
+      "out": 565
+    }
+  ],
+  "events": [
+    {
+      "beat": 0.86,
+      "event": "square autofocus holds",
+      "frame": 11,
+      "sample": 17600
+    },
+    {
+      "beat": 1.12,
+      "event": "foreground track toward adhered patch",
+      "frame": 14,
+      "sample": 22400
+    },
+    {
+      "beat": 3.25,
+      "event": "hold on rough deposits at vaginal wall",
+      "frame": 41,
+      "sample": 65600
+    },
+    {
+      "beat": 5.27,
+      "event": "push into microscopy after wall label holds",
+      "frame": 67,
+      "sample": 107200
+    },
+    {
+      "beat": 6.6,
+      "event": "single Candida visual answer",
+      "frame": 84,
+      "sample": 134400
+    },
+    {
+      "beat": 8.6,
+      "event": "small bud starts",
+      "frame": 109,
+      "sample": 174400
+    },
+    {
+      "beat": 9.479507389162562,
+      "event": "short visible sticky neck stretches",
+      "frame": 120,
+      "sample": 192000
+    },
+    {
+      "beat": 9.73,
+      "event": "bud neck pinches off",
+      "frame": 123,
+      "sample": 196800
+    },
+    {
+      "beat": 10.2,
+      "event": "daughter settles",
+      "frame": 129,
+      "sample": 206400
+    },
+    {
+      "beat": 10.3,
+      "event": "sliding feature-locked zoom out with peripheral analog scrub",
+      "frame": 131,
+      "sample": 209600
+    },
+    {
+      "beat": 12.538265682656826,
+      "event": "three neighboring buds separate",
+      "frame": 159,
+      "sample": 254400
+    },
+    {
+      "beat": 13.204858548585484,
+      "event": "three neighboring buds separate",
+      "frame": 167,
+      "sample": 267200
+    },
+    {
+      "beat": 13.946273062730626,
+      "event": "three neighboring buds separate",
+      "frame": 177,
+      "sample": 283200
+    },
+    {
+      "beat": 15.52,
+      "event": "sliding feature-locked zoom out with peripheral analog scrub",
+      "frame": 197,
+      "sample": 315200
+    },
+    {
+      "beat": 16.74,
+      "event": "anchored bud cadence accelerates",
+      "frame": 212,
+      "sample": 339200
+    },
+    {
+      "beat": 17.43,
+      "event": "anchored bud cadence accelerates",
+      "frame": 221,
+      "sample": 353600
+    },
+    {
+      "beat": 18.06,
+      "event": "anchored bud cadence accelerates",
+      "frame": 229,
+      "sample": 366400
+    },
+    {
+      "beat": 18.63,
+      "event": "anchored bud cadence accelerates",
+      "frame": 236,
+      "sample": 377600
+    },
+    {
+      "beat": 19.14,
+      "event": "anchored bud cadence accelerates",
+      "frame": 243,
+      "sample": 388800
+    },
+    {
+      "beat": 19.58,
+      "event": "anchored bud cadence accelerates",
+      "frame": 248,
+      "sample": 396800
+    },
+    {
+      "beat": 19.97,
+      "event": "anchored bud cadence accelerates",
+      "frame": 253,
+      "sample": 404800
+    },
+    {
+      "beat": 20.31,
+      "event": "anchored bud cadence accelerates",
+      "frame": 257,
+      "sample": 411200
+    },
+    {
+      "beat": 20.46,
+      "event": "sliding feature-locked zoom out with peripheral analog scrub",
+      "frame": 259,
+      "sample": 414400
+    },
+    {
+      "beat": 20.61,
+      "event": "anchored bud cadence accelerates",
+      "frame": 261,
+      "sample": 417600
+    },
+    {
+      "beat": 20.88,
+      "event": "anchored bud cadence accelerates",
+      "frame": 265,
+      "sample": 424000
+    },
+    {
+      "beat": 21.12,
+      "event": "anchored bud cadence accelerates",
+      "frame": 268,
+      "sample": 428800
+    },
+    {
+      "beat": 21.34,
+      "event": "anchored bud cadence accelerates",
+      "frame": 271,
+      "sample": 433600
+    },
+    {
+      "beat": 21.54,
+      "event": "anchored bud cadence accelerates",
+      "frame": 273,
+      "sample": 436800
+    },
+    {
+      "beat": 21.72,
+      "event": "anchored bud cadence accelerates",
+      "frame": 275,
+      "sample": 440000
+    },
+    {
+      "beat": 21.89,
+      "event": "anchored bud cadence accelerates",
+      "frame": 277,
+      "sample": 443200
+    },
+    {
+      "beat": 22.05,
+      "event": "anchored bud cadence accelerates",
+      "frame": 280,
+      "sample": 448000
+    },
+    {
+      "beat": 22.74,
+      "event": "first tactile tissue reaction",
+      "frame": 288,
+      "sample": 460800
+    },
+    {
+      "beat": 23.74,
+      "event": "stronger tissue reaction under local colony",
+      "frame": 301,
+      "sample": 481600
+    },
+    {
+      "beat": 26.32,
+      "event": "lingering itch ticks",
+      "frame": 334,
+      "sample": 534400
+    },
+    {
+      "beat": 28.27,
+      "event": "lingering itch ticks",
+      "frame": 358,
+      "sample": 572800
+    },
+    {
+      "beat": 31.45,
+      "event": "foreground begins continuous backing out",
+      "frame": 399,
+      "sample": 638400
+    },
+    {
+      "beat": 32.76,
+      "event": "zoom-out hands off from mucosa to canal",
+      "frame": 415,
+      "sample": 664000
+    },
+    {
+      "beat": 35.36,
+      "event": "walls and independent curdy clumps come into view",
+      "frame": 448,
+      "sample": 716800
+    },
+    {
+      "beat": 36.38,
+      "event": "soft separate exudate accent",
+      "frame": 461,
+      "sample": 737600
+    },
+    {
+      "beat": 40.1,
+      "event": "closing note",
+      "frame": 508,
+      "sample": 812800
+    }
+  ],
+  "music": {
+    "seed": 603563,
+    "bpm": 142,
+    "key": "C",
+    "mood": "Adventure",
+    "source_trim_44100": 2205,
+    "gain_db": -10,
+    "ducking_db": -4,
+    "stem_gains": [
+      0.28,
+      0.58,
+      0.86,
+      0.76
+    ]
+  },
+  "editorial_accel_frames": [
+    212,
+    221,
+    229,
+    236,
+    243,
+    248,
+    253,
+    257,
+    261,
+    265,
+    268,
+    271,
+    273,
+    275,
+    277,
+    280
+  ],
+  "medical_context": "Educational staging. Itch/discharge not specific; no timing, treatments or culture instructions.",
+  "references": [
+    "https://www.cdc.gov/std/treatment-guidelines/candidiasis.htm",
+    "https://www.cdc.gov/candidiasis/signs-symptoms/index.html"
+  ]
+}

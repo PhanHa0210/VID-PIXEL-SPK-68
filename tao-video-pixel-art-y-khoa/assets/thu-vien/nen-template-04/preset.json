@@ -1,0 +1,31 @@
+{
+  "id": "BG 04",
+  "name": "Nắng mơ",
+  "base_size": [
+    360,
+    640
+  ],
+  "master_size": [
+    1080,
+    1920
+  ],
+  "scale": 3,
+  "resampling": "nearest",
+  "anchor": [
+    0,
+    0
+  ],
+  "static": true,
+  "assets_sha256": {
+    "Nen-Template-04-360x640.png": "511e93f9e62cea9b4cf986836965099492d3be3c544b795a1211decdebcb33a0",
+    "Nen-Template-04-1080x1920.png": "efefe2034424ccc436a1c4208847f0a27a6c6d8e65d1cc3dff96830c832f779d"
+  },
+  "variants": [
+    {
+      "id": "bg-04-nhieu-diem",
+      "name": "Nắng mơ + điểm pixel",
+      "preset": "preset-nhieu-diem.json",
+      "renderer": "nen_template_04_nhieu_diem.py"
+    }
+  ]
+}

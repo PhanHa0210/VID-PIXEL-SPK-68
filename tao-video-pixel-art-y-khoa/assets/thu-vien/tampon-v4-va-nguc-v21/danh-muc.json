@@ -1,0 +1,160 @@
+{
+  "kind": "native_reusable_asset_pack",
+  "images": {
+    "tampon-kho.png": {
+      "canvas_px": [
+        120,
+        178
+      ],
+      "content_box": [
+        44,
+        18,
+        76,
+        153
+      ],
+      "anchor_px": [
+        60,
+        58
+      ],
+      "use": "Sprite kèm dây; ghép trên lớp giải phẫu. Cùng điểm neo; đổi trạng thái theo thời gian thấm.",
+      "source": "Tampon V4/render.py, capsule() / cotton()"
+    },
+    "tampon-tham-mot-phan.png": {
+      "canvas_px": [
+        120,
+        178
+      ],
+      "content_box": [
+        42,
+        18,
+        79,
+        153
+      ],
+      "anchor_px": [
+        60,
+        58
+      ],
+      "use": "Sprite kèm dây; ghép trên lớp giải phẫu. Cùng điểm neo; đổi trạng thái theo thời gian thấm.",
+      "source": "Tampon V4/render.py, capsule() / cotton()"
+    },
+    "tampon-da-tham.png": {
+      "canvas_px": [
+        120,
+        178
+      ],
+      "content_box": [
+        38,
+        18,
+        81,
+        153
+      ],
+      "anchor_px": [
+        60,
+        58
+      ],
+      "use": "Sprite kèm dây; ghép trên lớp giải phẫu. Cùng điểm neo; đổi trạng thái theo thời gian thấm.",
+      "source": "Tampon V4/render.py, capsule() / cotton()"
+    },
+    "can-ao-tim-goc-thang.png": {
+      "canvas_px": [
+        360,
+        640
+      ],
+      "content_box": [
+        40,
+        214,
+        288,
+        446
+      ],
+      "anchor_px": [
+        207,
+        330
+      ],
+      "use": "Khung cận áo vải tím, góc thẳng không xoay hoặc khung trang trí, không chữ; giữ nền tách rời.",
+      "source": "Ngực căng V21, locked_front(0) trên nền alpha"
+    },
+    "mat-cat-nen-mo-nguc.png": {
+      "canvas_px": [
+        216,
+        177
+      ],
+      "content_box": [
+        24,
+        11,
+        200,
+        170
+      ],
+      "anchor_px": [
+        108,
+        88
+      ],
+      "use": "Silhouette mặt cắt gồm thành ngực và mô; nền dưới ống tuyến và mạch.",
+      "source": "Ngực căng V21, tissue"
+    },
+    "mat-cat-mo-tuyen-ong-dan.png": {
+      "canvas_px": [
+        216,
+        177
+      ],
+      "content_box": [
+        24,
+        11,
+        200,
+        170
+      ],
+      "anchor_px": [
+        108,
+        88
+      ],
+      "use": "Mô tuyến và ống dẫn đã phát triển, chưa hiện nhóm mạch nổi; lớp giải phẫu ghép trực tiếp lên nền.",
+      "source": "Ngực căng V21, anat(blood-0.10)"
+    },
+    "mat-cat-mo-tuyen-va-mach.png": {
+      "canvas_px": [
+        216,
+        177
+      ],
+      "content_box": [
+        24,
+        11,
+        200,
+        170
+      ],
+      "anchor_px": [
+        108,
+        88
+      ],
+      "use": "Bản mặt cắt với mạng mạch đã hiện; có thể thay thế lớp mô tuyến tại cùng neo.",
+      "source": "Ngực căng V21, anat(vbeats[-1]+0.80)"
+    },
+    "lop-mach-ghep-vao-mo-tuyen.png": {
+      "canvas_px": [
+        216,
+        177
+      ],
+      "content_box": [
+        52,
+        32,
+        182,
+        152
+      ],
+      "anchor_px": [
+        108,
+        88
+      ],
+      "use": "Ghép đúng pixel trên mat-cat-mo-tuyen-ong-dan.png (cùng canvas/neo 108,88); không ghép thẳng trên nền trống.",
+      "source": "Ngực căng V21; phần khác nhau giữa hai trạng thái xuất từ anat()"
+    }
+  },
+  "routes": "duong-ve-tuyen-va-mach.json",
+  "existing_references": {
+    "mat_cat_dat_tampon": {
+      "png": "../vong-tranh-thai/tu-cung-mat-cat.png",
+      "anchor_px": [
+        180,
+        445
+      ],
+      "same_pixels": true
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "seed": 603563,
+  "bpm": 142,
+  "key": "C",
+  "mood": "Adventure",
+  "source_trim_44100": 2205,
+  "gain_db": -10,
+  "ducking_db": -4,
+  "stem_gains": [
+    0.28,
+    0.58,
+    0.86,
+    0.76
+  ]
+}

@@ -29,3 +29,7 @@ Dùng [Audience & Character Direction](../audience-character-direction/SKILL.md)
 - [ ] Trang phục, biểu cảm và không gian hợp cảnh đời thường tại Hà Nội. So nét với ảnh chuẩn và bản đã duyệt gần nhất; kiểm thêm ở khung cận nhất của video.
 
 Để dựng lại bộ mẫu, chạy `python scripts/character_art.py --out assets/sprites` từ thư mục skill bằng Python có Pillow. Mỗi sprite rời dùng PNG trong suốt trên lưới gốc. Bảng tổng hợp dùng để duyệt, còn biểu cảm và cử chỉ trong video lấy từ cùng hàm vẽ nhân vật.
+
+## Khi không cần cả nhân vật
+
+Nếu ý chính đọc rõ hơn khi chỉ thấy một vùng cơ thể có mặc áo, dùng đúng phần đó. Kiểm hình khối và phối cảnh ở khung tĩnh trước khi làm motion. Xem [bổ sung VID-PX về tài sản ngoài kho giải phẫu](../tao-video-pixel-art-y-khoa/references/bo-sung-vid-px-tu-cac-ban-da-duyet.md#khi-đề-tài-nằm-ngoài-kho-giải-phẫu-đã-chuẩn-hóa).
