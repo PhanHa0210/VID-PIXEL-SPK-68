@@ -15,7 +15,7 @@ python scripts/phoi-theo-nhip.py score.json timeline.json bgm-analysis.json musi
 - Khi nghe so, mở cùng đoạn phản xạ, dây và màn hình ở cả ba bản. Chú ý khoảng cách giữa các tiếng, tông có cọ nhạc hay không, và lúc nhìn thấy một thay đổi có nghe được tiếng nhấn tương ứng hay không. Dùng dữ liệu meter và bản mono để kiểm kỹ thuật.
 - Để viết câu nhịp riêng cho một cơ chế, đặt `patterns` trong score và gắn ID vào `motion_phrases`. Mỗi tiếng trụ nằm ở vị trí `at: "0"`. Tiếng đáp có thể đi ở phân nhịp như `"1/8"` hoặc `"1/4"`. Chọn chất âm theo hành động và giữ khoảng nghỉ giữa các cụm.
 - Có thể đặt `pan` cho một nhấn trong `motion_phrases` hoặc cho từng tiếng trong pattern. Dùng hướng trái và phải khi nó đi cùng vị trí trên hình, rồi kiểm bản mono để bảo đảm tiếng trụ vẫn rõ.
-- Khi cần SFX dẫn bản phối, có thể chỉnh `mix.bgm_gain_db`, `mix.duck_db`, `mix.bus_gain_db` và `mix.target_lufs` trong score. Đối chiếu mức của bus lead với nhạc nền và kiểm lại peak sau mã hóa AAC.
+- Khi chọn nhạc nền đều, đặt `mix.duck_db: 0` trong score để không dùng mức duck của profile. Nếu brief chọn duck, nắn theo tiếng trụ và nghe độ nhả; cũng có `mix.bgm_gain_db`, `mix.bus_gain_db`, `mix.target_lufs`. Đối chiếu mức của bus lead với nhạc nền, kiểm peak AAC. [Chỉ chỉnh âm, không dựng lại hình](../../tao-video-pixel-art-y-khoa/references/luong-am-thanh-vid-px.md).
 
 ## Phối cụm dày theo mẫu siêu âm
 

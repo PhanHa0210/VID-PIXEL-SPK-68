@@ -25,7 +25,7 @@ Bắt đầu với một hiện tượng quen thuộc nhìn thấy được. Đi
 
 Ở khung đầu, cho thấy chủ thể đi cùng tên gọi ngắn như trong mẫu vòng tránh thai. Trước khi chia cảnh, xác định thay đổi nào sẽ trả lời câu hỏi ngay trên hình. Với một cơ chế liền mạch, bám chủ thể trong cùng mặt cắt. Với một khác biệt cần đối chiếu, giữ hai trường hợp cùng góc, tỷ lệ và hướng chuyển động.
 
-**Thử đề tài trước khi chia cảnh.** Chốt một câu trả lời và chọn khoảnh khắc mà người xem có thể nhìn thấy nguyên nhân tạo ra kết quả. Nếu cơ chế chủ yếu hiện ra qua lời giải thích, thử thu hẹp vào một tương tác dễ diễn bằng hình hoặc đề xuất đề tài khác. Sau đó ghi điểm neo, thay đổi và nhãn cho từng mặt cắt. [Cách lên luồng nội dung và kiểm một lượt xem](references/luong-noi-dung.md)
+**Thử đề tài trước khi chia cảnh.** Chốt một câu trả lời và chọn khoảnh khắc mà người xem có thể nhìn thấy nguyên nhân tạo ra kết quả. Cho người xem thấy trạng thái ban đầu, hành động hoặc vấn đề xảy ra ở đâu, rồi điều thay đổi. Nếu cơ chế chủ yếu hiện ra qua lời giải thích, thử thu hẹp vào một tương tác dễ diễn bằng hình hoặc đề xuất đề tài khác. Sau đó ghi điểm neo, thay đổi và nhãn cho từng mặt cắt. [Cách lên luồng nội dung và kiểm một lượt xem](references/luong-noi-dung.md)
 
 **Bàn giao kịch bản theo diễn biến.** Ghi mạch hình và chữ cần thiết, góc/cỡ cảnh, điểm neo zoom, hiệu ứng hình và các mốc hành động có thể bắt nhịp cho SFX và camera. Bản nội dung dùng tên hành động thay cho số giây, số khung hay vị trí phách. Ở khâu dựng, phân tích BGM đã chọn rồi chốt nhịp và thời lượng theo lưới nhạc, thứ tự cơ chế và thời gian cần để nhìn rõ hành động hoặc đọc chữ. [Mẫu bàn giao](references/luong-noi-dung.md#bàn-giao-kịch-bản-sang-dựng)
 
@@ -68,7 +68,7 @@ Ngay ở storyboard, tìm hành động đáng nhấn và khoảng cần giữ �
 - So riêng dấu tiếng Việt ở cỡ pixel gốc và trên bản nén rộng 360 px. Dùng mẫu trong [nhật ký lỗi hình và chữ](references/nhat-ky-loi.md) để kiểm lại các lỗi đã gặp trước khi xuất.
 - Chọn nhạc nền theo nhịp mẫu. Dùng chung bảng mốc theo khung cho hình và tiếng. Có thể dùng [công cụ tạo nhạc và tiếng động](scripts/phoi-hieu-ung.py) rồi chỉnh từng stem. Ưu tiên điểm chạm, mở lát cắt, bắt đầu tua và kết quả hiện ra. Chừa khoảng thở cho nhạc. [Cách phối không lời](references/am-thanh-tham-chieu.md)
 - Xuất MP4 H.264, yuv420p, AAC, faststart. Chạy [checklist kiểm thử bản xuất](../kiem-thu-video-pixel-art/SKILL.md) cho hình ảnh, âm thanh, hiệu ứng và chữ trên chính MP4. Xem có tiếng và tắt tiếng ở 360 × 640, rồi kiểm lại những đoạn đã sửa trước khi bàn giao.
-- **Tua thời gian có diễn biến:** [Mẫu tua nhanh mặc định](assets/thu-vien/tua-nhanh-pixel/README.md) ghép icon và chữ thành một cụm cố định ở góc trên trái, trong vùng social; vệt/tiếng tua là lớp riêng, không chồng âm cũ.
+- **Tua thời gian có diễn biến:** Nếu người xem cần biết bao lâu, hiện ngày với mốc tính ghi rõ và tăng theo thứ tự; nếu không có ích hoặc không có căn cứ, dùng icon/vệt thay cho số. Chủ thể tiếp tục thay đổi khi tua. [Mẫu tua nhanh](assets/thu-vien/tua-nhanh-pixel/README.md) mặc định nằm trên trái; chọn góc an toàn khác khi bố cục cần, không cố định dưới trái cho mọi bài. [Chọn kiểu tua](references/chon-tua-va-lop-giai-phau.md#chọn-kiểu-tua).
 
 ## Bổ sung từ các bản duyệt gần đây
 
@@ -88,7 +88,7 @@ Nền tăng điểm pixel: [BG 05–08 và biến thể BG 04](references/thu-vi
 
 Dùng [mẫu V15 đã duyệt](references/mau-nam-am-dao-v15.md) khi cần tách chồi theo điểm tiếp xúc, lùi máy cùng một điểm neo hoặc hạ cụm kết mà không che hình. Có [component RGBA gọi trực tiếp](assets/thu-vien/nam-am-dao-v15/README.md); không đổi mẫu mặc định.
 
-**Phom tử cung – cổ tử cung – âm đạo chính diện:** Với cảnh mới **ngoài chuyển dạ**, dùng [phom CTC hẹp phát triển từ Nấm V15](references/mau-mat-cat-tu-cung-am-dao-nghi.md), `nhom("tu-cung-am-dao-nghi").mat_cat()`: có ống hẹp, lỗ trong và lỗ ngoài, không vẽ bít kín. Dùng cùng neo khi lia/zoom và giữ thuốc/thiết bị âm đạo dưới CTC. Không dùng phom này cho cảnh giãn CTC hoặc góc khác. Tái dựng bản lưu vẫn gọi khóa gốc `tu-cung-am-dao-v15` để giữ đúng hình cũ.
+**Phom tử cung – cổ tử cung – âm đạo chính diện:** Với cảnh mới **ngoài chuyển dạ**, dùng [phom CTC hẹp phát triển từ Nấm V15](references/mau-mat-cat-tu-cung-am-dao-nghi.md), `nhom("tu-cung-am-dao-nghi").mat_cat()`: có ống hẹp, lỗ trong và lỗ ngoài, không vẽ bít kín. Dùng cùng neo khi lia/zoom và giữ thuốc/thiết bị âm đạo dưới CTC. Không dùng phom này cho cảnh giãn CTC hoặc góc khác. Tái dựng bản lưu vẫn gọi khóa gốc `tu-cung-am-dao-v15` để giữ đúng hình cũ. Tách lớp mô, dụng cụ, chất dịch và hiệu ứng; so vị trí, điểm tì và đường đi ở [các mẫu giải phẫu đã chốt](references/chon-tua-va-lop-giai-phau.md#tái-dùng-lớp-giải-phẫu-và-vật-liệu).
 
 **Vỉ/viên đặt, POP–nghỉ–vút và tác động tại chỗ:** Tra [mã lớp và âm thanh Viên đặt V16](assets/thu-vien/vien-dat-am-dao-v16/README.md), ghép bộ phận dùng lại trên [phom CTC hẹp](references/mau-mat-cat-tu-cung-am-dao-nghi.md) cho cảnh mới cùng góc; không dùng phom cũ của video kỹ thuật V16.
 

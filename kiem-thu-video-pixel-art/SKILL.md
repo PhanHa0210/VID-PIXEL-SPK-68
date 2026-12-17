@@ -5,7 +5,7 @@ description: Kiểm thử MP4 9:16 của bộ video pixel art sản phụ khoa t
 
 # Kiểm thử video Pixel Art trước khi bàn giao
 
-Dùng **MP4 vừa xuất**, kịch bản đã chốt, timeline và các stem/báo cáo phối nếu có. Dùng [mẫu vòng tránh thai](../tao-video-pixel-art-y-khoa/references/mau-vong-tranh-thai.md) để so khung mở, khả năng theo dõi mặt cắt khi tắt tiếng và độ rõ của cụm kết. Lấy khung trực tiếp từ MP4 để thấy lỗi nén. Khi sửa video, kiểm lại đoạn đã sửa và hai cảnh liền kề.
+Dùng **MP4 vừa xuất**, kịch bản đã chốt, timeline và các stem/báo cáo phối nếu có. Dùng [mẫu vòng tránh thai](../tao-video-pixel-art-y-khoa/references/mau-vong-tranh-thai.md) để so khung mở, khả năng theo dõi mặt cắt khi tắt tiếng và độ rõ của cụm kết. Lấy khung trực tiếp từ MP4 để thấy lỗi nén. Khi sửa hẹp, so đoạn sửa, hai cảnh liền kề và những phần phải giữ với bản trước. Nếu chỉ đổi âm, chép nguyên luồng hình rồi so frame/stream; nếu chỉ đổi chữ, kiểm cả AAC giữ nguyên khi brief yêu cầu.
 
 ## Hình ảnh
 
@@ -31,8 +31,9 @@ Dùng **MP4 vừa xuất**, kịch bản đã chốt, timeline và các stem/bá
 ## Hiệu ứng và camera
 
 - [ ] Qua mỗi chuyển cảnh, nhận ra đối tượng đang theo, điểm bám và thông tin vừa lộ. Cú zoom tới đúng điểm cần xem. Xem thêm các khung đầu và cuối của cú nối để tìm tình trạng dừng dư, cắt sớm, mất hướng hoặc đổi cỡ đột ngột.
-- [ ] Với đoạn kết có nhãn và các bước zoom, kiểm người xem nhìn thấy đúng kết quả trước cú lùi rồi đọc được nhãn khi điểm chỉ đã tới đích. Nếu dùng hai ô, kiểm cả kết quả hiện rõ ở từng bên trước khi rời cảnh.
+- [ ] Với đoạn kết có nhãn và các bước zoom, kiểm người xem nhìn thấy đúng kết quả trước cú lùi rồi đọc được nhãn khi điểm chỉ đã tới đích. Nếu thao tác gây hậu quả ở một khe/điểm nhỏ, kiểm chính khung người xem thấy nguồn rồi mới đánh giá cú lùi. Nếu dùng hai ô, kiểm cả kết quả hiện rõ ở từng bên trước khi rời cảnh.
 - [ ] Kiểm một câu nhịp hoàn chỉnh. Mỗi tiếng pop có hành động hoặc thay đổi nhìn được, mỗi cú máy có điểm dừng và lý do. Khi mở hai ô, so cỡ camera ở từng mốc chung. Kiểm máy đã ổn định vào lúc người xem so sánh kết quả. Dùng số khung trên timeline để phân biệt khoảng đứng có chủ đích với khoảng trống do mốc dựng bị lệch.
+- [ ] Khi có tua, phôi/mô/vật phải tiếp tục thay đổi trên hình. Kiểm sau cú khóa: nếu có số ngày, mốc tính giữ rõ và số không nhảy ngược; đừng đánh đồng khoảng chờ trước rụng trứng với số ngày từ rụng trứng. Nếu chỉ cần biết thời gian trôi, không chèn số đoán.
 - [ ] Với cảnh đối chiếu, xác nhận cùng góc, tỷ lệ và chiều chuyển động. Sau nhịp chốt, phải thấy rõ vật đã đi qua đâu và phần còn lại nằm ở đâu. Nếu dùng vòng khoanh, đường chỉ và chữ ở kết, kiểm đúng thứ tự và để người xem kịp nhìn đích trước cú máy cuối.
 - [ ] Với cao trào gồm nhiều bước trong cùng mặt cắt, lấy khung trước, trong và sau từng cụm. Đếm trạng thái hoàn tất khi nhãn tương ứng xuất hiện. Đối chiếu tiếng trụ với khung bắt đầu hành động và xem lại điểm giữ hình sau nhịp chốt. [Mẫu phôi làm tổ](../tao-video-pixel-art-y-khoa/references/mau-phoi-lam-to.md)
 - [ ] Ở các cảnh nhiều lớp, kiểm hiệu ứng trang trí không che phần giải thích, không khiến chuyển động nhìn như rung máy ngẫu nhiên. So âm và hình cùng đoạn quanh chuyển lớp, tracking, macro zoom và chữ xuất hiện.
@@ -41,7 +42,7 @@ Dùng **MP4 vừa xuất**, kịch bản đã chốt, timeline và các stem/bá
 
 - [ ] Kiểm hộp chữ đã render, gồm dấu tiếng Việt và viền. Toàn bộ chữ nằm trong lề ngang 15% mỗi bên của dự án. Dùng vùng che dự kiến của Reels và TikTok để kiểm tựa, chú thích và thông tin cần đọc. Thử thêm bản cắt phù hợp khi brief có yêu cầu.
 - [ ] So các hộp chữ ở khung đông chữ nhất, đầu/cuối hiệu ứng chữ và mức zoom lớn nhất. Dấu trên và dấu dưới tách rõ. Các dòng tách nhau và có khoảng hở với hình đang diễn hoạt. Nhãn phụ có thứ bậc, đường chỉ mảnh, đầu chỉ bám đúng vật qua các khung.
-- [ ] Ở cú zoom cận nhất, so cả cấu trúc đang giải thích với vùng che dự kiến của caption dài, gồm phần thấp nhất cần thấy để hiểu. Với nhãn có đường chỉ, kiểm đầu chỉ ở cả hai đầu cú máy và ngay sau khi đổi mặt cắt.
+- [ ] Trên MP4 đã giải mã rộng 360 px, phủ UI dự kiến của từng nơi đăng; kiểm **chữ và hành động chính** cả trước, đỉnh và sau mỗi cú zoom/lắc, không chỉ khung tĩnh. Nền/phần giải phẫu phụ được tràn. Giữ chữ ở khoảng trống, đầu đường chỉ bám đúng mô và không cắt chữ; nhãn phải đủ đọc từ mốc nó giải thích đến khi người xem thấy kết quả.
 - [ ] Với Nunito ở cỡ nhỏ, soi riêng nét mảnh và phần viền tương phản sau nén. Tựa có thẻ phải xét toàn bộ kích thước của thẻ. Khi zoom giữ nhãn, kiểm lại đầu chỉ và hộp chữ ở mỗi đích máy. [Mẫu vòng tránh thai nội tiết](../tao-video-pixel-art-y-khoa/references/mau-vong-tranh-thai.md)
 - [ ] Đọc từng dòng ở 360 px. Dùng tương phản theo quy tắc dự án, tránh chữ vàng viền trắng. Nhãn hai ô phải xác định được hai trường hợp. Kiểm thời gian đủ để đọc câu chính và không có nhãn biến mất trước lúc nó giúp hiểu hình.
 
