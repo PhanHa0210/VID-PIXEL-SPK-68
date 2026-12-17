@@ -1,0 +1,47 @@
+{
+  "ten": "vien-dat-am-dao-v17",
+  "master": "VID-PX-Vien-Dat-Am-Dao-Hoat-Dong-The-Nao-V17-1080p.mp4",
+  "master_sha256": "07fdf2eb9505ab0ad54d0ea21690681a35ac06cf56658902a3ad0a4a76d9f287",
+  "audio_aac_sha256": "358638bc5c6f0b0aa712f42ec7b1602045f857480b0fb90958570d1b64e096c6",
+  "source_sha256": "56e0dba74ef88df3aec5837a74b5456b48219d4692d27c94955029a66dd65790",
+  "thong_so": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "30/1",
+        "nb_frames": "646"
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "nb_frames": "1005"
+      }
+    ],
+    "format": {
+      "duration": "21.501667"
+    }
+  },
+  "rgb24_frame_sha256": {
+    "0": "29a7be520536b397509609cff936fbf2ae1eea92c1147508d2f021ab30124c2a",
+    "19": "ddf120c79d0a729634d38b4b470d5098f5169d46c5bc884af96539a634eadc5c",
+    "47": "2bbab0b1106b31606b82e965e6d314688ba3092b01efe9160b7ae4d8281da1e7",
+    "87": "3b4911cb72f7b66d92c639af7d4d5905e58368c5a21403f8a41b734d6f247d5a",
+    "175": "9cae22e3e7b4bb045a4b0e75cde35e6928da2fb2017a37337ce5945c6c3ef5e8",
+    "195": "b6c44e2834126c038f72d2ee5a1264a8017dea0f0c9ff538daaea23baa0d07b3",
+    "266": "a90dd3a2ea3d7454f87134a86523654d2a9731ce2c55c4dbc1d10b7395f2b4b5",
+    "297": "be00cf13ebc612dd5fe11034b2fa4817c6eee81d1fa3db504d3cd10e1358d467",
+    "346": "1505692288ccc333daf44a9b1cb7aab1077b60f8e48c4395690b629e62193d2c",
+    "369": "020b659af3ae82a81b2196e32a0d8489f3e8a2c8a64fce8cc68857f631fb0732",
+    "457": "65eed0410571a1970b3a771012e8b5d20055604ab25c1b3b51980de38551aac2",
+    "472": "a797d04f5da3bb979db608682b2753c27103f36e4b116d242be30c8a98ac54d3",
+    "520": "0b6f0f541b9f0befb2f2510e59f5ab64f858d0c181364e774dcdf9f108556183",
+    "605": "20d2e591be7e31659d075c2705a7b8956f7d80991eb63f47a1f55985d02d65b0",
+    "644": "20d2e591be7e31659d075c2705a7b8956f7d80991eb63f47a1f55985d02d65b0"
+  }
+}

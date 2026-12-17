@@ -1,0 +1,290 @@
+{
+  "fps": 30,
+  "frames": 786,
+  "bpm": 142,
+  "shots": [
+    [
+      "Cùng mặt cắt: trứng đến lúc thụ tinh, tên Trứng",
+      0,
+      96
+    ],
+    [
+      "Cùng mặt cắt: phôi và lông chuyển, hướng về buồng tử cung",
+      96,
+      270
+    ],
+    [
+      "Cùng mặt cắt: lòng vòi vẫn thông; phôi chững ở vùng lông chuyển yếu rồi tiếp tục trôi, phân chia",
+      270,
+      401
+    ],
+    [
+      "Cùng mặt cắt: phôi bám thành vòi",
+      401,
+      464
+    ],
+    [
+      "Cùng điểm bám: tua, thành vòi phồng rồi rách trong cận; máy lùi sau khi thấy vết rách",
+      464,
+      644
+    ],
+    [
+      "Giữ vị trí vừa thấy và lời khuyên cấp cứu",
+      644,
+      786
+    ]
+  ],
+  "events": [
+    [
+      11,
+      "six tracked sperm pop while already swimming in 1",
+      false
+    ],
+    [
+      15,
+      "six tracked sperm pop while already swimming in 2",
+      false
+    ],
+    [
+      26,
+      "six tracked sperm pop while already swimming in 3",
+      false
+    ],
+    [
+      30,
+      "six tracked sperm pop while already swimming in 4",
+      false
+    ],
+    [
+      35,
+      "six tracked sperm pop while already swimming in 5",
+      false
+    ],
+    [
+      40,
+      "six tracked sperm pop while already swimming in 6",
+      false
+    ],
+    [
+      45,
+      "distinct egg-envelope contact and recoil 1",
+      true
+    ],
+    [
+      57,
+      "distinct egg-envelope contact and recoil 2",
+      true
+    ],
+    [
+      68,
+      "distinct egg-envelope contact and recoil 3",
+      true
+    ],
+    [
+      74,
+      "single final sperm push-in with separate paper fiber and wiggle 1",
+      true
+    ],
+    [
+      79,
+      "single final sperm push-in with separate paper fiber and wiggle 2",
+      false
+    ],
+    [
+      85,
+      "one fertilization, not implantation",
+      true
+    ],
+    [
+      85,
+      "single final sperm push-in with separate paper fiber and wiggle 3",
+      false
+    ],
+    [
+      130,
+      "a small pulley accent as the same embryo travels toward the uterus",
+      false
+    ],
+    [
+      154,
+      "healthy wave and distinct anatomical landmark passes before injury",
+      false
+    ],
+    [
+      183,
+      "healthy wave and distinct anatomical landmark passes before injury",
+      false
+    ],
+    [
+      214,
+      "healthy wave and distinct anatomical landmark passes before injury",
+      false
+    ],
+    [
+      244,
+      "healthy wave and distinct anatomical landmark passes before injury",
+      false
+    ],
+    [
+      270,
+      "example of localized reduced motion, not rupture",
+      true
+    ],
+    [
+      288,
+      "local warm highlights identify the previously inflamed section",
+      false
+    ],
+    [
+      300,
+      "dry tracking-corner lock on the approaching embryo",
+      false
+    ],
+    [
+      307,
+      "short whoosh on the actual inward camera move",
+      false
+    ],
+    [
+      308,
+      "three local checks at weak cilia and embryo slows in an open lumen",
+      true
+    ],
+    [
+      321,
+      "three local checks at weak cilia and embryo slows in an open lumen",
+      true
+    ],
+    [
+      331,
+      "three local checks at weak cilia and embryo slows in an open lumen",
+      true
+    ],
+    [
+      337,
+      "cleavage visibly divides cells during slow drift",
+      false
+    ],
+    [
+      345,
+      "a separate passage of time after contact, before implantation",
+      false
+    ],
+    [
+      349,
+      "cleavage visibly divides cells during slow drift",
+      false
+    ],
+    [
+      359,
+      "cleavage visibly divides cells during slow drift",
+      false
+    ],
+    [
+      367,
+      "the internal cavity opens gradually while the embryo moves",
+      false
+    ],
+    [
+      401,
+      "camera follows the same embryo toward the tubal wall",
+      true
+    ],
+    [
+      433,
+      "soft attachment sound distinct from fertilization",
+      true
+    ],
+    [
+      438,
+      "tissue folds gently settle around the attachment",
+      false
+    ],
+    [
+      446,
+      "tissue folds gently settle around the attachment",
+      false
+    ],
+    [
+      455,
+      "hold the already named location",
+      false
+    ],
+    [
+      456,
+      "pixel fast-forward; passage of time only, same location",
+      false
+    ],
+    [
+      472,
+      "local tubal-wall strain while held close 1",
+      true
+    ],
+    [
+      496,
+      "local tubal-wall strain while held close 2",
+      true
+    ],
+    [
+      509,
+      "local tubal-wall strain while held close 3",
+      true
+    ],
+    [
+      513,
+      "tension holds below the last taut fold just before rupture",
+      false
+    ],
+    [
+      517,
+      "local tubal-wall strain while held close 4",
+      true
+    ],
+    [
+      523,
+      "one restrained tear at the existing wall, separate from fertilization",
+      true
+    ],
+    [
+      524,
+      "brief stylized red spurt preceding the slower seep",
+      false
+    ],
+    [
+      530,
+      "small connected seep emerging externally",
+      false
+    ],
+    [
+      540,
+      "drop tail meets the small external pool",
+      false
+    ],
+    [
+      550,
+      "slow reveal only after the close rupture hold",
+      false
+    ],
+    [
+      644,
+      "quiet transition into urgent-action caption",
+      false
+    ]
+  ],
+  "sources": [
+    "https://www.nhs.uk/conditions/ectopic-pregnancy/",
+    "https://www.rcog.org.uk/for-the-public/browse-our-patient-information/ectopic-pregnancy/",
+    "https://www.ncbi.nlm.nih.gov/sites/books/NBK539860/?report=reader",
+    "https://www.mayoclinic.org/diseases-conditions/ectopic-pregnancy/symptoms-causes/syc-20372088?lang=en"
+  ],
+  "background": "BG05 Hồng kem",
+  "v20_picture_notes": {
+    "paper_camera_frames": [
+      74,
+      79,
+      85
+    ],
+    "affected_wall": "Local coral lining separate from a patent lumen, weaker cilia, one short wall ripple on the existing graze marker.",
+    "tear": "First clearly open from f524; two lips apart, short spurt followed by seep from the same source. Keep close until camera pullback."
+  }
+}

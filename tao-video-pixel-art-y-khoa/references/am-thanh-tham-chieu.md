@@ -22,3 +22,5 @@ Khi chưa có nhạc người dùng chỉ định, bắt đầu bằng đà củ
 ## Tạo cụm nhịp thay cho chuỗi tiếng giống nhau
 
 Lấy một hành động làm tiếng trụ. Chừa một khoảng ngắn rồi cho các tiếng đáp gọn hơn trên phách lẻ. Đổi âm sắc theo hành động, ví dụ phản xạ dùng nốt trầm rồi vọng xuống, xung vào mạch dùng một cú chạm và các khấc sáng dần, màn hình mở dùng chuông rồi vài tiếng chíp nhẹ. Có thể ghép mỗi cụm thành một WAV, giữ chung mốc hình cho tất cả tiếng đáp. Giảm lớp lướt khi vướng âm trụ, kiểm độ gắt của mẫu Chipgen đã lọc và kiểm bản AAC gộp mono.
+
+**Chỉnh audio của video đã duyệt:** [luồng tách nhạc nền–Foley–master và mẫu V20](luong-am-thanh-vid-px.md), dùng mix riêng và chép nguyên hình khi chỉ đổi tiếng.

@@ -1,0 +1,28 @@
+{
+  "seed": 846578,
+  "key": "C major",
+  "bpm": 142,
+  "mood": "Adventure",
+  "trim_samples": 2400,
+  "source_sample_rate": 48000,
+  "stems": {
+    "pulse1_lead": [
+      0.349,
+      1430
+    ],
+    "pulse2_harmony": [
+      0.455,
+      2150
+    ],
+    "triangle_bass": [
+      0.88,
+      2600
+    ],
+    "noise_drums": [
+      0.62,
+      4950
+    ]
+  },
+  "music_db": -12.3,
+  "duck_db": -3.8
+}

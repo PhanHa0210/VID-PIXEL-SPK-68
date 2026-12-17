@@ -1,0 +1,261 @@
+{
+  "frames": 496,
+  "fps": 30,
+  "canvas": [
+    1080,
+    1920
+  ],
+  "music": {
+    "type": "music",
+    "seed": 670841,
+    "mood": "adventure",
+    "mood_label": "Adventure",
+    "mood_label_zh": "冒險旅程",
+    "key": "E",
+    "scale": "major",
+    "scale_cn": "大調",
+    "bpm": 142,
+    "bars": 8,
+    "duration": 13.521,
+    "sampleRate": 44100,
+    "normalized": false,
+    "files": {
+      "mix": "bgm/chip_adventure_E_670841_mix.wav",
+      "stems": {
+        "p1": "bgm/chip_adventure_E_670841_pulse1_lead.wav",
+        "p2": "bgm/chip_adventure_E_670841_pulse2_harmony.wav",
+        "bass": "bgm/chip_adventure_E_670841_triangle_bass.wav",
+        "drums": "bgm/chip_adventure_E_670841_noise_drums.wav"
+      },
+      "midi": "bgm/chip_adventure_E_670841.mid"
+    },
+    "variantIndex": 0,
+    "key_selection": "Random",
+    "loop": true,
+    "loop_samples_48000": 649014,
+    "ui_sliders_approx_percent": {
+      "p1": 34,
+      "p2": 34,
+      "bass": 26,
+      "drums": 35
+    },
+    "all_channels_unmuted": true,
+    "stage_music_gain_db": -1.827248780860622,
+    "stage_duck_db": -5.1,
+    "lo_pass_hz": {
+      "p1": 1410,
+      "p2": 2130,
+      "bass": 2590,
+      "drums": 5130
+    },
+    "dry_stem_48k_pcm_sha256": {
+      "p1": "923c0639e15cdcabb4d39fe1c032fb54720e008be9a5a145d36eb72dd2238e96",
+      "p2": "9f5efc84843dc19a6ad23374c5ea714e337fecb71d897527d7f61fb853065782",
+      "bass": "6e1d2d228dc609657536cc3e47b094c27927c5ab83f76d8b2b83f5b8d6e01d42",
+      "drums": "6e59dea5b4c04d15093361bd95b396c4609aa8c3698837660b1b0898d52b39e0"
+    },
+    "shifted_original_clinical_foley_float64_sha256": "923ea872b5987d48a63f4dc139a87135d0c6a6cbc313f1cb08056ba8da319dea",
+    "shifted_foley_from_frame": 313,
+    "exact_opener_mix_until_frame": 259,
+    "added_tension_frames": 38
+  },
+  "shots": [
+    [
+      "Unbranded clear wrapper tears down its right-side weld",
+      0,
+      24
+    ],
+    [
+      "Same squeeze-handle device in profile; one isolated clack then three fast clacks",
+      24,
+      111
+    ],
+    [
+      "Same device swishes right while the fixed horizontal anatomy comes into view",
+      93,
+      151
+    ],
+    [
+      "Closed twin bills depress the lip on contact and glide beneath moving folds",
+      151,
+      241
+    ],
+    [
+      "First attempt; a second gentle squeeze meets resistance without a usable opening; stop and breathe",
+      263,
+      332
+    ],
+    [
+      "Three gentle squeezes after relaxation hold the vaginal walls apart",
+      332,
+      433
+    ],
+    [
+      "Cervix comes into view without opening itself",
+      433,
+      496
+    ]
+  ],
+  "events": [
+    {
+      "frame": 2,
+      "beat": 0.19,
+      "sample": 3200,
+      "name": "taut upper-right seal: a fine film rustle",
+      "duck": false
+    },
+    {
+      "frame": 8,
+      "beat": 0.63,
+      "sample": 12800,
+      "name": "corner pops; right seam draws downward",
+      "duck": true
+    },
+    {
+      "frame": 24,
+      "beat": 1.93,
+      "sample": 38400,
+      "name": "edge lets go; clear plastic springs through the open side",
+      "duck": true
+    },
+    {
+      "frame": 45,
+      "beat": 3.55,
+      "sample": 72000,
+      "name": "intro plastic tip closure 1",
+      "duck": true
+    },
+    {
+      "frame": 62,
+      "beat": 4.891111111111111,
+      "sample": 99200,
+      "name": "intro plastic tip closure 2",
+      "duck": true
+    },
+    {
+      "frame": 71,
+      "beat": 5.601111111111111,
+      "sample": 113600,
+      "name": "intro plastic tip closure 3",
+      "duck": true
+    },
+    {
+      "frame": 80,
+      "beat": 6.311111111111111,
+      "sample": 128000,
+      "name": "intro plastic tip closure 4",
+      "duck": true
+    },
+    {
+      "frame": 98,
+      "beat": 7.706666666666666,
+      "sample": 156800,
+      "name": "swift lateral swish; same tool flies right with no rotation",
+      "duck": false
+    },
+    {
+      "frame": 151,
+      "beat": 11.912222222222221,
+      "sample": 241600,
+      "name": "closed bills first meet and visibly indent the mouth",
+      "duck": true
+    },
+    {
+      "frame": 166,
+      "beat": 13.122222222222222,
+      "sample": 265600,
+      "name": "round plastic nose moves forward; folds follow 1",
+      "duck": true
+    },
+    {
+      "frame": 196,
+      "beat": 15.452222222222222,
+      "sample": 313600,
+      "name": "round plastic nose moves forward; folds follow 2",
+      "duck": true
+    },
+    {
+      "frame": 227,
+      "beat": 17.88222222222222,
+      "sample": 363200,
+      "name": "round plastic nose moves forward; folds follow 3",
+      "duck": true
+    },
+    {
+      "frame": 241,
+      "beat": 19.04222222222222,
+      "sample": 385600,
+      "name": "the tip finishes gliding and the handle stays outside",
+      "duck": false
+    },
+    {
+      "frame": 263,
+      "beat": 20.78222222222222,
+      "sample": 420800,
+      "name": "muscles may tighten; shallow squeeze pauses without force",
+      "duck": true
+    },
+    {
+      "frame": 270,
+      "beat": 21.33222222222222,
+      "sample": 432000,
+      "name": "release handle, no second thrust",
+      "duck": false
+    },
+    {
+      "frame": 283,
+      "beat": 22.35222222222222,
+      "sample": 452800,
+      "name": "second gentle handle squeeze stalls; spring settles without opening or moving inward",
+      "duck": true
+    },
+    {
+      "frame": 318,
+      "beat": 25.089999999999996,
+      "sample": 508800,
+      "name": "soft air cue as muscle tension visibly subsides",
+      "duck": false
+    },
+    {
+      "frame": 332,
+      "beat": 26.22555555555555,
+      "sample": 531200,
+      "name": "mechanical squeeze pulls the lever and opens step 1",
+      "duck": true
+    },
+    {
+      "frame": 360,
+      "beat": 28.415555555555557,
+      "sample": 576000,
+      "name": "mechanical squeeze pulls the lever and opens step 2",
+      "duck": true
+    },
+    {
+      "frame": 388,
+      "beat": 30.645555555555553,
+      "sample": 620800,
+      "name": "mechanical squeeze pulls the lever and opens step 3",
+      "duck": true
+    },
+    {
+      "frame": 407,
+      "beat": 32.105555555555554,
+      "sample": 651200,
+      "name": "linkage holds at the end of the squeezed movement",
+      "duck": false
+    },
+    {
+      "frame": 433,
+      "beat": 34.19555555555556,
+      "sample": 692800,
+      "name": "soft payoff: the cervix is seen and does not move",
+      "duck": true
+    }
+  ],
+  "sources": [
+    "https://www.nhs.uk/tests-and-treatments/cervical-screening/what-happens/",
+    "https://www.nhs.uk/conditions/vaginismus/",
+    "https://www.health.ny.gov/publications/26171.pdf",
+    "https://www.accessdata.fda.gov/cdrh_docs/pdf6/K061339.pdf#page=2"
+  ]
+}

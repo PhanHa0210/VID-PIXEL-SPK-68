@@ -62,11 +62,13 @@ Ngay ở storyboard, tìm hành động đáng nhấn và khoảng cần giữ �
 ## Chữ, âm và kiểm bản xuất
 
 - Bìa mở với tựa chính vàng trên thẻ đen bo nhẹ, căn giữa như mẫu vòng tránh thai. Câu hỏi hoặc dòng định loại vào ở nhấn sau nếu cần. Đặt nhãn cạnh từng cấu trúc khi nó tham gia hành động. Chừa 15% mỗi lề ngang cho cả dấu, viền và thẻ, tức x = 162–918 ở master. So bìa, khung zoom và vùng che khi đăng.
+- **Vùng an toàn social áp dụng cho cả chữ và hành động chính.** Giữ chủ thể, điểm chạm/đích và phần hiệu ứng giúp hiểu cơ chế ngoài lớp UI che. Lia, bám hoặc đổi điểm neo camera đúng nhịp để thấy trọn hành động; nền và phần giải phẫu phụ được tràn mép, không thu nhỏ cả cảnh. Rà trên MP4 đã xuất với vùng che Reels/TikTok ở [quy chuẩn hình và nhịp](references/quy-chuan-hinh-va-nhip.md#chữ-và-nhịp-nghe).
 - Chú thích thường dùng đen viền trắng. Nhãn phụ nhỏ hơn có thể dùng vàng viền đen. Chỉ dùng thẻ nền khi tiêu đề hoặc thông tin rất quan trọng cần thêm tương phản. Đặt chú thích ở khoảng trống và dùng đường chỉ trắng viền đen bám vào đúng điểm. [Bảng màu và công cụ chữ](references/quy-chuan-hinh-va-nhip.md#chữ-và-nhịp-nghe)
 - Dựng hình trên lưới 360 × 640, phóng nguyên 3× bằng nearest-neighbor. Ghép lớp chữ Nunito sau camera ở master bằng `render_vong_tranh_thai_label` hoặc `--vong-tranh-thai-style`. Dùng lưới chữ 2 px và viền 3–4 px ở master. Chữ nhỏ giảm độ đậm theo cỡ sau khi vừa chiều ngang. [Cấu hình bìa, hình và chữ](references/mau-vong-tranh-thai.md#hình-bìa-và-chữ)
 - So riêng dấu tiếng Việt ở cỡ pixel gốc và trên bản nén rộng 360 px. Dùng mẫu trong [nhật ký lỗi hình và chữ](references/nhat-ky-loi.md) để kiểm lại các lỗi đã gặp trước khi xuất.
 - Chọn nhạc nền theo nhịp mẫu. Dùng chung bảng mốc theo khung cho hình và tiếng. Có thể dùng [công cụ tạo nhạc và tiếng động](scripts/phoi-hieu-ung.py) rồi chỉnh từng stem. Ưu tiên điểm chạm, mở lát cắt, bắt đầu tua và kết quả hiện ra. Chừa khoảng thở cho nhạc. [Cách phối không lời](references/am-thanh-tham-chieu.md)
 - Xuất MP4 H.264, yuv420p, AAC, faststart. Chạy [checklist kiểm thử bản xuất](../kiem-thu-video-pixel-art/SKILL.md) cho hình ảnh, âm thanh, hiệu ứng và chữ trên chính MP4. Xem có tiếng và tắt tiếng ở 360 × 640, rồi kiểm lại những đoạn đã sửa trước khi bàn giao.
+- **Tua thời gian có diễn biến:** [Mẫu tua nhanh mặc định](assets/thu-vien/tua-nhanh-pixel/README.md) ghép icon và chữ thành một cụm cố định ở góc trên trái, trong vùng social; vệt/tiếng tua là lớp riêng, không chồng âm cũ.
 
 ## Bổ sung từ các bản duyệt gần đây
 
@@ -85,3 +87,13 @@ Nền tăng điểm pixel: [BG 05–08 và biến thể BG 04](references/thu-vi
 ### Mẫu thêm: Nấm âm đạo phát triển thế nào? V15
 
 Dùng [mẫu V15 đã duyệt](references/mau-nam-am-dao-v15.md) khi cần tách chồi theo điểm tiếp xúc, lùi máy cùng một điểm neo hoặc hạ cụm kết mà không che hình. Có [component RGBA gọi trực tiếp](assets/thu-vien/nam-am-dao-v15/README.md); không đổi mẫu mặc định.
+
+**Phom tử cung – cổ tử cung – âm đạo chính diện:** Với cảnh mới **ngoài chuyển dạ**, dùng [phom CTC hẹp phát triển từ Nấm V15](references/mau-mat-cat-tu-cung-am-dao-nghi.md), `nhom("tu-cung-am-dao-nghi").mat_cat()`: có ống hẹp, lỗ trong và lỗ ngoài, không vẽ bít kín. Dùng cùng neo khi lia/zoom và giữ thuốc/thiết bị âm đạo dưới CTC. Không dùng phom này cho cảnh giãn CTC hoặc góc khác. Tái dựng bản lưu vẫn gọi khóa gốc `tu-cung-am-dao-v15` để giữ đúng hình cũ.
+
+**Vỉ/viên đặt, POP–nghỉ–vút và tác động tại chỗ:** Tra [mã lớp và âm thanh Viên đặt V16](assets/thu-vien/vien-dat-am-dao-v16/README.md), ghép bộ phận dùng lại trên [phom CTC hẹp](references/mau-mat-cat-tu-cung-am-dao-nghi.md) cho cảnh mới cùng góc; không dùng phom cũ của video kỹ thuật V16.
+
+**Mỏ vịt, tái dùng lớp giữ điểm chạm; giọt máu có khối:** Tra [thư viện các mẫu V17](references/thu-vien-tai-san.md#các-mẫu-v17-bổ-sung) nếu đề bài liên quan. Chọn bản đối chiếu theo nội dung, không thay mặc định cho tất cả video.
+
+**Thai ngoài tử cung V20:** đọc [mẫu cùng mặt cắt](references/mau-thai-ngoai-tu-cung-v20.md) khi cần khóa cùng điểm chạm qua nhiều nhịp zoom, phân biệt mô lành/mô tổn thương hoặc dựng khe rách rồi dòng rỉ. Bổ sung cho V05, không đổi mặc định.
+
+**Nếu chỉ sửa tiếng:** làm qua [luồng âm thanh tách khỏi hình](references/luong-am-thanh-vid-px.md). Tra [thư viện nhạc nền](assets/thu-vien/nhac-nen/README.md) và [thư viện sound effect đã dùng](assets/thu-vien/sound-effect/README.md) riêng; giữ hình, mốc hành động và phần phối không được yêu cầu đổi.

@@ -1,0 +1,109 @@
+{
+  "sha256": "b2c830e389d92ead569ff4ee19c65f63556652aa09e8d3192338efa97e030871",
+  "aac_sha256_identical_to_v16": "a51e741300ccbdf336516d86b6d746c1f9a8268064e1850291be73726f67dcff",
+  "faststart": true,
+  "full_decode_passed": true,
+  "master_frames": 496,
+  "letter_bounding_rectangles": [
+    [
+      "Bóp tay cầm, hai lá mở",
+      179,
+      395,
+      829,
+      469
+    ],
+    [
+      "Cơ có thể siết lại",
+      235,
+      388,
+      773,
+      476
+    ],
+    [
+      "Cơ quanh âm đạo",
+      181,
+      532,
+      563,
+      590
+    ],
+    [
+      "Cổ tử cung",
+      494,
+      532,
+      826,
+      608
+    ],
+    [
+      "Dụng cụ mỏ vịt nhựa",
+      217,
+      624,
+      707,
+      684
+    ],
+    [
+      "Khi cơ dịu, mở nhẹ",
+      214,
+      392,
+      794,
+      472
+    ],
+    [
+      "Khám phụ khoa thế nào?",
+      168,
+      492,
+      840,
+      570
+    ],
+    [
+      "MỎ VỊT",
+      312,
+      346,
+      690,
+      488
+    ],
+    [
+      "Mỏ vịt đi vào âm đạo",
+      178,
+      392,
+      830,
+      472
+    ],
+    [
+      "Thành âm đạo",
+      176,
+      538,
+      562,
+      602
+    ],
+    [
+      "Âm đạo",
+      263,
+      531,
+      493,
+      615
+    ],
+    [
+      "Để nhìn rõ cổ tử cung",
+      176,
+      393,
+      832,
+      471
+    ]
+  ],
+  "labels_checked_not_on_art_in_sample_frames": true,
+  "visual_opening_packets_exact_count": 116,
+  "text_dwell_frames": {
+    "MỎ VỊT": 56,
+    "Khám phụ khoa thế nào?": 56,
+    "Dụng cụ mỏ vịt nhựa": 58,
+    "Mỏ vịt đi vào âm đạo": 111,
+    "Âm đạo": 91,
+    "Cơ có thể siết lại": 56,
+    "Cơ quanh âm đạo": 56,
+    "Khi cơ dịu, mở nhẹ": 40,
+    "Thành âm đạo": 99,
+    "Bóp tay cầm, hai lá mở": 74,
+    "Để nhìn rõ cổ tử cung": 63,
+    "Cổ tử cung": 63
+  }
+}

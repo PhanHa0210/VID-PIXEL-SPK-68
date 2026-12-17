@@ -1,0 +1,331 @@
+[
+  {
+    "id": "pop-tinh-trung",
+    "event": "six tracked sperm pop while already swimming in 1",
+    "frame": 11,
+    "seconds": 0.36666666666666664,
+    "duck_eligible": false
+  },
+  {
+    "id": "cue-02-f015",
+    "event": "six tracked sperm pop while already swimming in 2",
+    "frame": 15,
+    "seconds": 0.5,
+    "duck_eligible": false
+  },
+  {
+    "id": "cue-03-f026",
+    "event": "six tracked sperm pop while already swimming in 3",
+    "frame": 26,
+    "seconds": 0.8666666666666667,
+    "duck_eligible": false
+  },
+  {
+    "id": "cue-04-f030",
+    "event": "six tracked sperm pop while already swimming in 4",
+    "frame": 30,
+    "seconds": 1.0,
+    "duck_eligible": false
+  },
+  {
+    "id": "cue-05-f035",
+    "event": "six tracked sperm pop while already swimming in 5",
+    "frame": 35,
+    "seconds": 1.1666666666666667,
+    "duck_eligible": false
+  },
+  {
+    "id": "cue-06-f040",
+    "event": "six tracked sperm pop while already swimming in 6",
+    "frame": 40,
+    "seconds": 1.3333333333333333,
+    "duck_eligible": false
+  },
+  {
+    "id": "cham-trung-bat-ra",
+    "event": "distinct egg-envelope contact and recoil 1",
+    "frame": 45,
+    "seconds": 1.5,
+    "duck_eligible": true
+  },
+  {
+    "id": "cue-08-f057",
+    "event": "distinct egg-envelope contact and recoil 2",
+    "frame": 57,
+    "seconds": 1.9,
+    "duck_eligible": true
+  },
+  {
+    "id": "cue-09-f068",
+    "event": "distinct egg-envelope contact and recoil 3",
+    "frame": 68,
+    "seconds": 2.2666666666666666,
+    "duck_eligible": true
+  },
+  {
+    "id": "soat-giay-1",
+    "event": "single final sperm push-in with separate paper fiber and wiggle 1",
+    "frame": 74,
+    "seconds": 2.466666666666667,
+    "duck_eligible": true
+  },
+  {
+    "id": "soat-giay-2",
+    "event": "single final sperm push-in with separate paper fiber and wiggle 2",
+    "frame": 79,
+    "seconds": 2.6333333333333333,
+    "duck_eligible": false
+  },
+  {
+    "id": "soat-giay-3",
+    "event": "single final sperm push-in with separate paper fiber and wiggle 3",
+    "frame": 85,
+    "seconds": 2.8333333333333335,
+    "duck_eligible": false
+  },
+  {
+    "id": "cue-13-f085",
+    "event": "one fertilization, not implantation",
+    "frame": 85,
+    "seconds": 2.8333333333333335,
+    "duck_eligible": true
+  },
+  {
+    "id": "cue-14-f130",
+    "event": "a small pulley accent as the same embryo travels toward the uterus",
+    "frame": 130,
+    "seconds": 4.333333333333333,
+    "duck_eligible": false
+  },
+  {
+    "id": "cue-15-f154",
+    "event": "healthy wave and distinct anatomical landmark passes before injury",
+    "frame": 154,
+    "seconds": 5.133333333333334,
+    "duck_eligible": false
+  },
+  {
+    "id": "cue-16-f183",
+    "event": "healthy wave and distinct anatomical landmark passes before injury",
+    "frame": 183,
+    "seconds": 6.1,
+    "duck_eligible": false
+  },
+  {
+    "id": "cue-17-f214",
+    "event": "healthy wave and distinct anatomical landmark passes before injury",
+    "frame": 214,
+    "seconds": 7.133333333333334,
+    "duck_eligible": false
+  },
+  {
+    "id": "cue-18-f244",
+    "event": "healthy wave and distinct anatomical landmark passes before injury",
+    "frame": 244,
+    "seconds": 8.133333333333333,
+    "duck_eligible": false
+  },
+  {
+    "id": "cue-19-f270",
+    "event": "example of localized reduced motion, not rupture",
+    "frame": 270,
+    "seconds": 9.0,
+    "duck_eligible": true
+  },
+  {
+    "id": "click-khoa-khung",
+    "event": "dry tracking-corner lock on the approaching embryo",
+    "frame": 300,
+    "seconds": 10.0,
+    "duck_eligible": false
+  },
+  {
+    "id": "vut-zoom-vao",
+    "event": "short whoosh on the actual inward camera move",
+    "frame": 307,
+    "seconds": 10.233333333333333,
+    "duck_eligible": false
+  },
+  {
+    "id": "cue-22-f308",
+    "event": "three local checks at weak cilia and embryo slows in an open lumen",
+    "frame": 308,
+    "seconds": 10.266666666666667,
+    "duck_eligible": true
+  },
+  {
+    "id": "cue-23-f321",
+    "event": "three local checks at weak cilia and embryo slows in an open lumen",
+    "frame": 321,
+    "seconds": 10.7,
+    "duck_eligible": true
+  },
+  {
+    "id": "cue-24-f331",
+    "event": "three local checks at weak cilia and embryo slows in an open lumen",
+    "frame": 331,
+    "seconds": 11.033333333333333,
+    "duck_eligible": true
+  },
+  {
+    "id": "tua-seek-ngan",
+    "event": "a separate passage of time after contact, before implantation",
+    "frame": 345,
+    "seconds": 11.5,
+    "duck_eligible": false
+  },
+  {
+    "id": "cue-26-f337",
+    "event": "cleavage visibly divides cells during slow drift",
+    "frame": 337,
+    "seconds": 11.233333333333333,
+    "duck_eligible": false
+  },
+  {
+    "id": "cue-27-f349",
+    "event": "cleavage visibly divides cells during slow drift",
+    "frame": 349,
+    "seconds": 11.633333333333333,
+    "duck_eligible": false
+  },
+  {
+    "id": "cue-28-f359",
+    "event": "cleavage visibly divides cells during slow drift",
+    "frame": 359,
+    "seconds": 11.966666666666667,
+    "duck_eligible": false
+  },
+  {
+    "id": "cue-29-f367",
+    "event": "the internal cavity opens gradually while the embryo moves",
+    "frame": 367,
+    "seconds": 12.233333333333333,
+    "duck_eligible": false
+  },
+  {
+    "id": "cue-30-f401",
+    "event": "camera follows the same embryo toward the tubal wall",
+    "frame": 401,
+    "seconds": 13.366666666666667,
+    "duck_eligible": true
+  },
+  {
+    "id": "cham-lam-to",
+    "event": "soft attachment sound distinct from fertilization",
+    "frame": 433,
+    "seconds": 14.433333333333334,
+    "duck_eligible": true
+  },
+  {
+    "id": "cue-32-f438",
+    "event": "tissue folds gently settle around the attachment",
+    "frame": 438,
+    "seconds": 14.6,
+    "duck_eligible": false
+  },
+  {
+    "id": "cue-33-f446",
+    "event": "tissue folds gently settle around the attachment",
+    "frame": 446,
+    "seconds": 14.866666666666667,
+    "duck_eligible": false
+  },
+  {
+    "id": "cue-34-f455",
+    "event": "hold the already named location",
+    "frame": 455,
+    "seconds": 15.166666666666666,
+    "duck_eligible": false
+  },
+  {
+    "id": "tua-sot-len",
+    "event": "pixel fast-forward; passage of time only, same location",
+    "frame": 456,
+    "seconds": 15.2,
+    "duck_eligible": false
+  },
+  {
+    "id": "cue-36-f288",
+    "event": "local warm highlights identify the previously inflamed section",
+    "frame": 288,
+    "seconds": 9.6,
+    "duck_eligible": false
+  },
+  {
+    "id": "cang-thanh-1",
+    "event": "local tubal-wall strain while held close 1",
+    "frame": 472,
+    "seconds": 15.733333333333333,
+    "duck_eligible": true
+  },
+  {
+    "id": "cue-38-f496",
+    "event": "local tubal-wall strain while held close 2",
+    "frame": 496,
+    "seconds": 16.533333333333335,
+    "duck_eligible": true
+  },
+  {
+    "id": "cang-thanh-3",
+    "event": "local tubal-wall strain while held close 3",
+    "frame": 509,
+    "seconds": 16.966666666666665,
+    "duck_eligible": true
+  },
+  {
+    "id": "cue-40-f517",
+    "event": "local tubal-wall strain while held close 4",
+    "frame": 517,
+    "seconds": 17.233333333333334,
+    "duck_eligible": true
+  },
+  {
+    "id": "cang-gioi-han",
+    "event": "tension holds below the last taut fold just before rupture",
+    "frame": 513,
+    "seconds": 17.1,
+    "duck_eligible": false
+  },
+  {
+    "id": "pop-rach",
+    "event": "one restrained tear at the existing wall, separate from fertilization",
+    "frame": 523,
+    "seconds": 17.433333333333334,
+    "duck_eligible": true
+  },
+  {
+    "id": "tia-ban",
+    "event": "brief stylized red spurt preceding the slower seep",
+    "frame": 524,
+    "seconds": 17.466666666666665,
+    "duck_eligible": false
+  },
+  {
+    "id": "dong-ri",
+    "event": "small connected seep emerging externally",
+    "frame": 530,
+    "seconds": 17.666666666666668,
+    "duck_eligible": false
+  },
+  {
+    "id": "giot-cham-vung-mau",
+    "event": "drop tail meets the small external pool",
+    "frame": 540,
+    "seconds": 18.0,
+    "duck_eligible": false
+  },
+  {
+    "id": "cue-46-f550",
+    "event": "slow reveal only after the close rupture hold",
+    "frame": 550,
+    "seconds": 18.333333333333332,
+    "duck_eligible": false
+  },
+  {
+    "id": "cue-47-f644",
+    "event": "quiet transition into urgent-action caption",
+    "frame": 644,
+    "seconds": 21.466666666666665,
+    "duck_eligible": false
+  }
+]

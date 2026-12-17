@@ -63,3 +63,22 @@ Dùng neo đầu dò để chọn điểm tracking, neo vòi và điểm gel ch�
 ### Nấm âm đạo V15: bốn lớp gọi riêng
 
 `nhom("candida-v15").yeast_bud_detach(phase)`, `wall_mottled_patch(radius, seed=...)`, `free_curdy_discharge(width, height)`, `pixel_scrub_play(phase, reveal=0)`. Đầu ra RGBA và neo; lấy [ví dụ gọi, nguồn và bảng pha](../assets/thu-vien/nam-am-dao-v15/README.md). Tách mốc âm riêng ở pha tiếp xúc; pha không phải thời gian lâm sàng.
+
+### Mặt cắt tử cung – cổ tử cung – âm đạo
+
+Cảnh mới ngoài chuyển dạ: [`nhom("tu-cung-am-dao-nghi").mat_cat(scale=1)`](mau-mat-cat-tu-cung-am-dao-nghi.md) trả RGBA và neo lỗ trong/ngoài. Bản lưu nguyên gốc tiếp tục gọi `nhom("tu-cung-am-dao-v15").mat_cat(scale=1)`. Cùng gọi `camera` cho lớp foreground và `chieu_neo` cho đầu đường chỉ. `gioi_han_long_am_dao` cắt lớp thuốc/hạt bên trong ống nhưng không thay đổi phom. [PNG, neo, và ví dụ đầy đủ](../assets/thu-vien/nam-am-dao-v15/README.md).
+
+### Viên đặt âm đạo V16
+
+`nhom("vien-dat-am-dao-v16")` mở được vỉ, viên, POP–nghỉ–vút, các lớp ẩm/vụn/hạt/đáp ứng, tua và Foley dry. [API và điểm neo](../assets/thu-vien/vien-dat-am-dao-v16/README.md). Các phom chính diện `tu-cung-am-dao-nghi` và `tu-cung-am-dao-v15` vẫn tách riêng.
+
+### Mỏ vịt nhựa và giọt máu V17
+
+- [Mỏ vịt](../assets/thu-vien/mo-vit-nhua-v17/README.md): `mo-vit-nhua-v17` để vẽ dụng cụ/bao với điểm neo, `mo-vit-nhip-v17` cho chuyển động mẫu và `mo-vit-foley-v17` cho nhịp mở bị vướng. Ghép với mặt cắt chuẩn khi cần, không vẽ lại CTC.
+- [Giọt máu](../assets/thu-vien/giot-mau-v17/README.md): `giot-mau-v17` cho tụ/rơi/chạm với palette có khối; nhịp/cam đi theo nguồn mẫu, không ràng buộc API tô giọt.
+
+### Vết dịch / vết nấm / vệt loang
+
+[`vet-dich-nam-loang`](../assets/thu-vien/vet-dich-nam-loang/README.md) trả sprite trong suốt và điểm neo: `dich_trang_v15`, `dich_trong_v13`, `nam_bam_v15`, `nam_vien_dat_v17`, `vet_thuoc_v17`. Chọn vệt thuốc theo lớp và pha thay vì chụp lại khung video; giữ mảng nấm bám và khí hư rời là hai chất liệu.
+
+**Vòi trứng V20:** `nhom("voi-trung-v20")` lấy [lớp RGBA, zoom/foley và leader](../assets/thu-vien/voi-trung-v20/README.md). Giữ nền và chữ ngoài camera; phom và mốc thời gian chỉ là sơ đồ sản xuất.

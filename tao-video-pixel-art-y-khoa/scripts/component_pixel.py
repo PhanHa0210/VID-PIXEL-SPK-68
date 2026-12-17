@@ -6,6 +6,17 @@ from pathlib import Path
 LIB=Path(__file__).resolve().parents[1]/'assets'/'thu-vien'
 _MODULES={
     'candida-v15': ('nam-am-dao-v15','ve_thanh_phan.py'),
+    'tua-nhanh-pixel': ('tua-nhanh-pixel','ve_thanh_phan.py'),
+    'tua-nam-v15': ('tua-nam-v15','ve_thanh_phan.py'),
+    'tu-cung-am-dao-v15': ('nam-am-dao-v15','mat_cat_tu_cung_am_dao.py'),
+    'tu-cung-am-dao-nghi': ('nam-am-dao-v15','mat_cat_tu_cung_am_dao_nghi.py'),
+    'vien-dat-am-dao-v16': ('vien-dat-am-dao-v16','ve_thanh_phan.py'),
+    'mo-vit-nhua-v17': ('mo-vit-nhua-v17','ve_thanh_phan.py'),
+    'mo-vit-nhip-v17': ('mo-vit-nhua-v17','chuyen_dong.py'),
+    'mo-vit-foley-v17': ('mo-vit-nhua-v17','foley.py'),
+    'giot-mau-v17': ('giot-mau-v17','ve_thanh_phan.py'),
+    'voi-trung-v20': ('voi-trung-v20','ve_thanh_phan.py'),
+    'vet-dich-nam-loang': ('vet-dich-nam-loang','ve_thanh_phan.py'),
     'tampon-nguc': ('tampon-v4-va-nguc-v21','ve_thanh_phan.py'),
     'v11-v9': ('tinh-trung-gap-trung-va-ngay-kinh','xuat_lop.py'),
     'sieu-am-dau-do': ('sieu-am-dau-do','ve_thanh_phan.py'),

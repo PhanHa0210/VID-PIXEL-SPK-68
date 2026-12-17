@@ -1,0 +1,94 @@
+{
+  "id": "tu-cung-am-dao-nghi",
+  "base_id": "tu-cung-am-dao-v15",
+  "base_png": "mat-cat-tu-cung-am-dao-v15-360x640.png",
+  "base_rgba_sha256": "f6b0dfc448b34280bb2e9977ca62827ebe79e352cfaf93d5d514893fad7bf2fc",
+  "anatomy_png": "mat-cat-tu-cung-am-dao-nghi-360x640.png",
+  "lumen_mask_png": "mat-na-long-am-dao-v15-360x640.png",
+  "png_sha256": "e5f52f05158195b8e9461a3b223e0767e54a30145c52b6cdce1d63849e31bd26",
+  "rgba_sha256": "86f3903f5cb87c29a45b056cf60a14bbd5b752e52f91c56a2103e9a717652325",
+  "edit_bbox": [
+    173,
+    354,
+    190,
+    415
+  ],
+  "alpha_bbox": [
+    27,
+    182,
+    334,
+    528
+  ],
+  "anchors": {
+    "day_tu_cung": [
+      180,
+      194
+    ],
+    "buong_tu_cung": [
+      180,
+      270
+    ],
+    "co_tu_cung": [
+      180,
+      392
+    ],
+    "lo_ngoai_co_tu_cung": [
+      180,
+      413
+    ],
+    "am_dao_dau_ong": [
+      180,
+      423
+    ],
+    "am_dao_giua_ong": [
+      180,
+      467
+    ],
+    "cua_am_dao": [
+      180,
+      521
+    ],
+    "ben_ngoai_am_dao": [
+      180,
+      542
+    ],
+    "thanh_trai_am_dao": [
+      165,
+      447
+    ],
+    "thanh_phai_am_dao": [
+      196,
+      447
+    ],
+    "voi_trung_trai": [
+      72,
+      206
+    ],
+    "voi_trung_phai": [
+      288,
+      206
+    ],
+    "buong_trung_trai": [
+      53,
+      261
+    ],
+    "buong_trung_phai": [
+      307,
+      261
+    ],
+    "lo_trong_co_tu_cung": [
+      179,
+      380
+    ],
+    "ong_co_tu_cung": [
+      179,
+      393
+    ]
+  },
+  "size": [
+    360,
+    640
+  ],
+  "scale": 1,
+  "annotations_are_illustration_anchors_not_clinical_measurements": true
+}

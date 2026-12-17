@@ -1,0 +1,40 @@
+{
+  "phoi_lam_to_frames": [
+    51,
+    177
+  ],
+  "niem_mac_frames": [
+    85,
+    169
+  ],
+  "phoi_thai_frames": [
+    119,
+    173
+  ],
+  "physical_contact_frame": 79,
+  "fold_cues_frames": [
+    95,
+    105,
+    121
+  ],
+  "settle_first_and_last_clear_frames": [
+    139,
+    147
+  ],
+  "next_scene_first_frame": 178,
+  "safe_text_no_box_overlap_in_501_frames": true,
+  "aac_bit_exact_v16": "6a481d51716629b17bb118499f2387cea98b13668465452ab583e34f1a8fae28",
+  "sha256": "2dc19529eb0911825fb5d5e713b216bb590e358f6f3a3f0816843b246c282db7",
+  "decoded_frame_proof": [
+    51,
+    79,
+    95,
+    105,
+    121,
+    139,
+    146,
+    147,
+    177,
+    178
+  ]
+}

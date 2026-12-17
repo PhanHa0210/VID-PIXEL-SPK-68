@@ -1,0 +1,66 @@
+{
+  "resolution": [
+    1080,
+    1920
+  ],
+  "duration_s": 26.2,
+  "fps": 30,
+  "frames": 786,
+  "mp4_sha256": "7b93c1a083143b427bfcecdff5d9c25d7dc02abb577ad5eef3dd259d7b59963e",
+  "source_frame_rgb_sha256": {
+    "0": "53113aecf33b001b5a1424c68d532e337a0354f4b08c7c63c89a158c2c026714",
+    "48": "e7a072fcc6ecd71ec92c3b778faf38cbc7f9da9362e81d0e4a3e2dafd1990060",
+    "73": "6a604fd93a79a5ceec5c2c8d236309d3b04a9be7f195421211c4c37d80d31dc2",
+    "76": "fb9f212186a663d6cf54b3fff62ea36f4cae2d2eb857d6834208724e3dbc294f",
+    "81": "886721964b4f8e3a42891857af99d0cbd3a9138b9105d7e055e10db43fe11aa8",
+    "87": "66a9a21dfa6d27275f8ff57642632673ade64165ca744c1e1b52c93c54baff02",
+    "97": "ace20099cfe8f4cb063b5fd5cf2a1df6dd369595b64b61715fa0cd7754e723ac",
+    "130": "c3f4e931bda6ab5a0caea25a64f442f06858e8ace7a988cff5d6643d1ff154a7",
+    "170": "e6e7c25b03a38b731db38961df19ebe5a2fb8333ddbdf3409d59b492d3ddd1db",
+    "238": "cea82068504956d1933ee3aed6db1617453ff61d52c6bb33691b145aa2683c40",
+    "279": "a1b2683156a9c5f903af49496ab2b44c5524c437062c768c9b1e3c98c2f18b59",
+    "310": "d80ee5bc3172093c8d5d1eb766c2de08768341b0d1653af5f9ba6f0bdebd5715",
+    "333": "dc360907e29825d0821815794ce9b51371c51f6ab39cf78073f4aacab319ab94",
+    "350": "bbaf49cf6f7c9141c7fb5b669b7d7f7e2ce5a964c8755fc05fe46b32c2cc7650",
+    "380": "91eb943567d35702dd5e7328a5a90aa663c081cb580cfdc70488fea3f6a2c38f",
+    "410": "792235f19fddc743bfceb4f3682968bece39200a0dd7ea22f6f623ca703ebb46",
+    "435": "dbdc25032af0d5f16ebc10f702030af60b0c13c66fb699617b2e7b92824b10e7",
+    "470": "508a401e989c2e53b5647a8bb3029e2474466f85801bb27d343af1fcaa758e4f",
+    "510": "94d4e9f5463a6d46e39c0601fa72b5ea1ecf712ea1c2c9c478110f721e2550ce",
+    "523": "e202d87f1c928f334ea6962edce8ea335bb726aee0f6abbd9f420f155bb63708",
+    "524": "cdcbc8b0935c454e9ddd91c6d96c28361f8ec072fca4e253fd78549d3a9671e0",
+    "526": "cbec3f8c0806d51327d88a19c6e4a1821fd1d35f041db2a782de6b3ca8861441",
+    "533": "751b5cd8bf8330f26997975d7dc45ff02835fea8a275d08f038b21542f741725",
+    "548": "7337c49842653b961b9daab250fd8eb5d28f79f59a0b4b1c82f755eb2a233733",
+    "575": "173157c5dccc790a05f68be9cdb770bb784a53294b0bf130a764aac79de6c123",
+    "629": "312d71479389cf4f00a6f01f2b17485d4fba64b13a884c359cb0f71a3e87004d",
+    "704": "b5b9d5eba76cf8084d68673b9e1abd5a43e0cd0d35a0e0db8c9a17e7b45e5b5c",
+    "785": "8499ddbefb1d374353c10ef1857f1fb0339e1e7c3850799fd24e949fed17d108"
+  },
+  "background": "BG 05 Hồng kem",
+  "paper_cues_frames": [
+    74,
+    79,
+    85
+  ],
+  "depiction": "Stylized educational diagram, not a diagnosis or physical scale",
+  "dry_s16le_sha256": {
+    "p1": "a814f0b17171046aaf48710adaf50bfca221c0c4a8291866b7402052412357f3",
+    "p2": "eb30131c4afdcae2d26390e56749ebfe6305f64f738dfb11a8e29ed464056525",
+    "bass": "832d55dad213960ace0b31b7fc4c2d914558c4ea46922200f17af0bfe84d134b",
+    "drums": "95ea441a080a1ef92d2eb4d791a54f4851d5f6ba50513c9e579c0afc5914e86b"
+  },
+  "mp4_name": "VID-PX-Tai-Sao-Thai-Ngoai-Tu-Cung-V20-1080p.mp4",
+  "mp4_parts": [
+    {
+      "file": "VID-PX-Tai-Sao-Thai-Ngoai-Tu-Cung-V20-1080p.mp4.part01",
+      "bytes": 6354000,
+      "sha256": "8c906c1db4c022060e13d523cc82f00b39fd58e04c6dd9316c54bd59eb1dd96e"
+    },
+    {
+      "file": "VID-PX-Tai-Sao-Thai-Ngoai-Tu-Cung-V20-1080p.mp4.part02",
+      "bytes": 6353896,
+      "sha256": "86bcd41ae818b21d6477380c55da5b605d5691d0d84bf3d1e4c867e9be4e0116"
+    }
+  ]
+}

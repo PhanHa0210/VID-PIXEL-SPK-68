@@ -1,0 +1,47 @@
+{
+  "ten": "mo-vit-v17",
+  "master": "VID-PX-Dung-Cu-Mo-Vit-Kham-Phu-Khoa-V17-1080p.mp4",
+  "master_sha256": "b2c830e389d92ead569ff4ee19c65f63556652aa09e8d3192338efa97e030871",
+  "audio_aac_sha256": "a51e741300ccbdf336516d86b6d746c1f9a8268064e1850291be73726f67dcff",
+  "source_sha256": "5e0c3e7867121278e1046a46b01b4395b06f4fea4d62c14e0635d2ceb946f07a",
+  "thong_so": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "30/1",
+        "nb_frames": "496"
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "nb_frames": "771"
+      }
+    ],
+    "format": {
+      "duration": "16.501667"
+    }
+  },
+  "rgb24_frame_sha256": {
+    "0": "62339ee76d4c58282d4e21386124f2b1461c174f3f3492d73810d40310a073a2",
+    "12": "bc4992c8ced29c165fe9d79bd2bf9428766c79b86489f3a0f3d495acec88f5af",
+    "45": "44f9d88891de1b93256d8f069a312a39d2685d379af09f63cf8da0325c113bf5",
+    "83": "a22efa52ff937e292a20993cd125915b06ed4a1494bc99fa4986804e84473c4b",
+    "151": "88a4d420cbaa01c2efc507da36cf84995c3cef4c51cf6cc3b9ca0a57c5e560ff",
+    "259": "101d0e9dfbff7c5fda37f3a9acb54175fa805bdfcb8eb0f82fb2bbe6d2049903",
+    "262": "a52c6619749085570d7d0768ac5e36f262073d1d02f89b567d460f970f57c07d",
+    "279": "16decaa74283062230a44a837fcc254ff657e69b5b932f9c817119873f73c283",
+    "287": "167241ebc4a0a079fcb5918ac905571f2104f4bce4c03aa4f6bf091b34fa0571",
+    "295": "44c0b9c711b4b9db9f1b93e1572c14e82cad44f14a399aa74a28ae54560718f7",
+    "317": "3c5f70ddd3a57e5ea766108f5b0f6632782cfdcecf39a9a37b2c7ff6c8b4075b",
+    "335": "2b030f2a827b32332b39902c11a8dad54a31f7d1887381aad36c9940230280ed",
+    "387": "847a021681111a4dce5c147ce44388020fefe76d043d7d2e48b28050a89ce981",
+    "450": "5eca9e54040605506fc452937a48da92c3fe89a8e7bb5c00783472663d2e2436",
+    "493": "6f28525a93384d98f0db1d605e95c6ba1d4cdfbc30bd5a9693ce74f1af76a214"
+  }
+}

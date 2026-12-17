@@ -1,0 +1,37 @@
+{
+  "seed": 325784,
+  "key": "C major",
+  "bpm": 142,
+  "mood": "Adventure",
+  "trim_samples": 2400,
+  "source_sample_rate": 48000,
+  "stems": {
+    "pulse1_lead": [
+      0.29,
+      1420
+    ],
+    "pulse2_harmony": [
+      0.49,
+      2170
+    ],
+    "triangle_bass": [
+      0.85,
+      2600
+    ],
+    "noise_drums": [
+      0.63,
+      4900
+    ]
+  },
+  "music_db": -12.3,
+  "duck_db": -3.8,
+  "source": "Vi\u00ean \u0111\u1eb7t \u00e2m \u0111\u1ea1o V13 \u00b7 exact earlier dry backing",
+  "sfx_source": "V14 unchanged sound cues with same SFX gain",
+  "sfx_local_boost_db": 0.83,
+  "verified_pcm_sha256": {
+    "pulse1_lead": "5282a3bb2ee3496ce194b43a71d0d8b3ac0882d74e36403ae14cd1c9dce9f4c3",
+    "pulse2_harmony": "7e612818de2f9d0ee9d835d19ec9412c8101e490a9a98bb1914ed4db5f769ed6",
+    "triangle_bass": "cfaf0d034c9854df3824b2a5128157a4f2c4285e8b1c41d7524a37aeaab88ff2",
+    "noise_drums": "20263cf3f1bae84835ea1056a87f247ebaa8428cbdd75d1f4d3ee21e4c76518c"
+  }
+}

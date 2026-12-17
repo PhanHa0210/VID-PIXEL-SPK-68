@@ -1,0 +1,56 @@
+{
+  "streams": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "30/1",
+        "nb_read_frames": "786"
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "r_frame_rate": "0/0",
+        "nb_read_frames": "1229"
+      }
+    ],
+    "format": {
+      "duration": "26.200000",
+      "size": "12707896"
+    }
+  },
+  "full_decode": true,
+  "faststart": true,
+  "tested": [
+    {
+      "frame": 238,
+      "ripple_pin_visible": false,
+      "pixels_delta_gt21": 0,
+      "open_lumen_width_in_illustration": 59.68
+    },
+    {
+      "frame": 279,
+      "ripple_pin_visible": true,
+      "pixels_delta_gt21": 2226,
+      "open_lumen_width_in_illustration": 60.05
+    },
+    {
+      "frame": 310,
+      "ripple_pin_visible": true,
+      "pixels_delta_gt21": 2763,
+      "open_lumen_width_in_illustration": 53.16
+    },
+    {
+      "frame": 333,
+      "ripple_pin_visible": true,
+      "pixels_delta_gt21": 3447,
+      "open_lumen_width_in_illustration": 57.2
+    }
+  ],
+  "audio_exact": "2df4f4222160f25d92de1a990a811f46775680e1579cc8f94452d0fed68c5f3d",
+  "same_h264_first_170": "ecdfbb4eb67d87f4888c3eee61a1128f17798b5d6f90100d282e7c3412c277b3",
+  "same_h264_from_510": "0c69e2a4fff6de787b31200e5e2ef5133bf24ed313ab2acfc32f30b2ae61cf5a"
+}

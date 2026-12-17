@@ -1,0 +1,47 @@
+{
+  "ten": "mau-bao-thai-v17",
+  "master": "VID-PX-Mau-Bao-Thai-Tu-Dau-Ra-V17-1080p.mp4",
+  "master_sha256": "2dc19529eb0911825fb5d5e713b216bb590e358f6f3a3f0816843b246c282db7",
+  "audio_aac_sha256": "a2f24b40edaeebce218e7fadf010c0e5036e4c5df8ffb1e31c8fb9533ea94670",
+  "source_sha256": "9dfa01d81d1b6f83af98e82c2fe752ab550a597a80583147d10718cbaaa82e84",
+  "thong_so": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "30/1",
+        "nb_frames": "501"
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "nb_frames": "784"
+      }
+    ],
+    "format": {
+      "duration": "16.700000"
+    }
+  },
+  "rgb24_frame_sha256": {
+    "0": "87fb0882defbf1584dc7a0ea6f8e494e45b1fc3cf5443cb22bab9c625a0c0e2d",
+    "51": "2294ace547f64f491580864e42a33cab170b388d58c682fbae415dc018d94b4a",
+    "79": "c9b859609981aa92e519c95f7bddb0214ae733b50a46867757c0de74e47f56d0",
+    "95": "89922b4ce0e2bf66fbd08d23ff344676b190ab1948b3c7cffe8c1107065d5e6a",
+    "120": "e8c482e7a2f21aa302980f370b0d9215223c34364e5b2592c971e58e1e8293cf",
+    "146": "4af9cbae9a939f9763ce9463038763544cb1be42084b993ef4f9203554f25521",
+    "177": "f83ba731304b5a5dc14372d7ae01dbde2d68a37a79fb4e89da362f069d4ff375",
+    "178": "ed1ef6a0d1efcb5028aa767101e776910c2437240acf11860c86aa698f2eb2a9",
+    "253": "d1c1147e5bda29b1c2b9440734d5a800f10853c0155396a0245234e4509b2da1",
+    "261": "79d3227dcd5d267b596a030bd66d57d3952207ac13c530cb91259e0b6f8721ed",
+    "269": "e897b0a09a8d75dc6050993041991dd2b9266560bc5e0d35f47ea47842b69825",
+    "287": "06c109e473b40504fe3477eb01347bda7aa36282b883e698689ede7fbc5ca388",
+    "295": "684f5b6220029ca8d77ffff74b810b29449df502f1d282e4d7a4a15e6f8fa3a6",
+    "303": "4f02dd3b346a802ec10df340d531cad955faa9689af0fd5942ee41b023e688bc",
+    "472": "9f9b743df7fed9b185c88c815aad19ee2b6be10a1e71e57d69de21f9fae3eadd"
+  }
+}

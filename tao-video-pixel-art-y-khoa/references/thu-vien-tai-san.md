@@ -101,3 +101,39 @@ Xem thêm [mã dựng và âm thanh đã tối ưu](ma-dung-va-am-thanh-da-toi-u
 ### Nấm âm đạo V15 đã duyệt
 
 [Component chia lớp và điểm neo](../assets/thu-vien/nam-am-dao-v15/README.md) · [Danh mục](../assets/thu-vien/nam-am-dao-v15/danh-muc.json) · [Mã dựng, MP4 và proof](../examples/ma-dung-da-luu/nam-am-dao-v15/README.md). Gọi `nhom("candida-v15")` để vẽ cổ chồi tách–bật–đáp, fleck bám thành, cụm trắng rời và Play/vệt tua. Không ghép mảng bám và khí hư thành một sprite.
+
+### Phom tử cung – cổ tử cung – âm đạo chính diện
+
+**Cho cảnh mới ngoài chuyển dạ:** [Bản CTC hẹp](mau-mat-cat-tu-cung-am-dao-nghi.md), khóa `tu-cung-am-dao-nghi`. Khe thông hẹp tại hai lỗ, mặt nạ âm đạo giữ nguyên. Bản chính xác V15 bên dưới dành cho phát lại mẫu đã lưu.
+
+[PNG gốc 360×640](../assets/thu-vien/nam-am-dao-v15/mat-cat-tu-cung-am-dao-v15-360x640.png) · [neo và mặt nạ](../assets/thu-vien/nam-am-dao-v15/mat-cat-v15.json) · [cách gọi](../assets/thu-vien/nam-am-dao-v15/README.md). Tái dùng đúng lớp giải phẫu gốc của Nấm âm đạo V15, gồm phần nối cổ tử cung của V15; bỏ mọi mảng nấm và đồ họa bài cũ. Khi tái dựng Nấm âm đạo V15, dùng bản gốc ở đây. Nấm, thuốc, máu và thiết bị đi trên lớp riêng tùy cơ chế.
+
+### Viên đặt âm đạo V16: vỉ/viên, lớp phản ứng và Foley
+
+[API, neo và ví dụ](../assets/thu-vien/vien-dat-am-dao-v16/README.md) · [master/mã/âm thanh](../examples/ma-dung-da-luu/vien-dat-am-dao-v16/README.md). Nhóm `vien-dat-am-dao-v16` có vỉ, viên, lớp ẩm/vụn/hạt/đáp ứng, tua 1–4, Foley khô và nền chàm tím dẫn xuất. Không thay BG02. Với cảnh mới ngoài chuyển dạ, dùng `tu-cung-am-dao-nghi` riêng; không lấy phom cũ trong master kỹ thuật V16.
+
+**Bàn giao V17:** Bản Viên đặt hiện tại đã chuyển toàn bộ mặt cắt sang đúng phom chính diện Nấm âm đạo V15 và giữ lớp thuốc ở dưới cổ tử cung. V16 lưu để tái dùng vỉ, viên, chuyển động và âm thanh; không lấy phom cũ từ V16 và không cần sao chép lại bộ mã đó cho V17.
+
+### Các mẫu V17 bổ sung
+
+- **Mỏ vịt / Khám phụ khoa thế nào?**: [MP4 + mã và nhịp](../examples/ma-dung-da-luu/mo-vit-v17/README.md), [nhựa hai lá–bản lề–tay bóp, bao rách và Foley](../assets/thu-vien/mo-vit-nhua-v17/README.md). Tiếp xúc thật → thử mở nhẹ rồi dừng → thả lỏng rồi mới mở; giới hạn lớp vận động ở thành âm đạo. Chữ chỉ vùng nằm ngoài mặt cắt cả khi zoom.
+- **Máu báo thai / Từ đâu ra?**: [MP4 + mã và nhịp 3 POP/3 TONG](../examples/ma-dung-da-luu/mau-bao-thai-v17/README.md), [lớp giọt đỏ tương phản](../assets/thu-vien/giot-mau-v17/README.md). Không dùng thay atlas giọt máu kinh V9; không đồng nhất chảy máu đầu thai kỳ với phôi làm tổ.
+- **Viên đặt âm đạo V17**: [MP4 và mã đúng phom Nấm V15](../examples/ma-dung-da-luu/vien-dat-am-dao-v17/README.md), dùng lại timeline, stem và bộ vỉ/viên/tan/tua từ V16; nội dung và lớp nền không thay.
+
+### Vết dịch, mảng nấm và vệt thuốc tan
+
+[Mở bảng nét và 10 PNG alpha](../assets/thu-vien/vet-dich-nam-loang/README.md) · [Bảng xem nhanh](../assets/thu-vien/vet-dich-nam-loang/bang-net-mau.png). Tách trực tiếp từ Nấm âm đạo V15 (dịch trắng vón/mảng bám), Rút ra ngoài V13 (dịch trong) và Viên đặt V17 (mảng trước/sau và năm pha ẩm–rã–loang). Dùng `nhom('vet-dich-nam-loang')` để lấy ảnh, điểm neo và beat; giữ nguyên các nhóm vẽ riêng trước đó.
+
+### Tua kiểu Nấm âm đạo V15
+
+[Lớp Play và vệt hai mép dùng lại](../assets/thu-vien/tua-nam-v15/README.md), gọi `nhom('tua-nam-v15')`. Nét glyph/vệt đúng V15, có neo ghép chữ ngày tùy bài và không dùng thẻ/scan giữa chủ thể làm mặc định.
+
+### Mẫu tua nhanh mặc định
+
+[HUD ⏩ / TUA NHANH, vệt quét và tiếng seek tùy chọn](../assets/thu-vien/tua-nhanh-pixel/README.md), gọi `nhom('tua-nhanh-pixel')`. Dùng cùng một cụm cố định góc trên trái trong vùng social cho cảnh tua có diễn biến thực; nhịp hình/tiếng chỉnh riêng. Giữ mẫu Nấm V15 để tái dựng nguyên bản.
+
+### Vòi trứng V20 đã duyệt
+[Lớp có API và bảng nét](../assets/thu-vien/voi-trung-v20/README.md), khóa `nhom('voi-trung-v20')`: hai thành vòi, lông chuyển, viền viêm, thành căng mỏng, khe rách hai mép, tia và vệt rỉ tách lớp; camera giữ neo, cụm 3 soạt dry và đường chỉ ngoài hình. [Mẫu V20](mau-thai-ngoai-tu-cung-v20.md) lưu riêng, không đổi V05, mẫu giọt V17 hoặc vị trí trên-trái của mẫu tua chung.
+
+### Thư viện âm tách lớp
+[Nhạc nền](../assets/thu-vien/nhac-nen/README.md) · [Sound effect đã dùng](../assets/thu-vien/sound-effect/README.md) · [Luồng chỉnh/mux mà không dựng hình](luong-am-thanh-vid-px.md).

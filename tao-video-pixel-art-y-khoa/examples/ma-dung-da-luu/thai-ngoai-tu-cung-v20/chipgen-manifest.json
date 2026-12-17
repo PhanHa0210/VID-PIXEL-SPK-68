@@ -1,0 +1,25 @@
+{
+  "type": "music",
+  "seed": 727209,
+  "mood": "adventure",
+  "mood_label": "Adventure",
+  "mood_label_zh": "冒險旅程",
+  "key": "G",
+  "scale": "major",
+  "scale_cn": "大調",
+  "bpm": 142,
+  "bars": 8,
+  "duration": 13.521,
+  "sampleRate": 44100,
+  "normalized": false,
+  "files": {
+    "stems": {
+      "p1": "bgm/chip_adventure_G_727209_pulse1_lead.flac",
+      "p2": "bgm/chip_adventure_G_727209_pulse2_harmony.flac",
+      "bass": "bgm/chip_adventure_G_727209_triangle_bass.flac",
+      "drums": "bgm/chip_adventure_G_727209_noise_drums.flac"
+    },
+    "midi": "bgm/chip_adventure_G_727209.mid"
+  },
+  "variantIndex": 0
+}

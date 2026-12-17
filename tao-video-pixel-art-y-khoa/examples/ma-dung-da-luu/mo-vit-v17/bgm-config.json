@@ -1,0 +1,54 @@
+{
+  "type": "music",
+  "seed": 670841,
+  "mood": "adventure",
+  "mood_label": "Adventure",
+  "mood_label_zh": "\u5192\u96aa\u65c5\u7a0b",
+  "key": "E",
+  "scale": "major",
+  "scale_cn": "\u5927\u8abf",
+  "bpm": 142,
+  "bars": 8,
+  "duration": 13.521,
+  "sampleRate": 44100,
+  "normalized": false,
+  "files": {
+    "mix": "bgm/chip_adventure_E_670841_mix.wav",
+    "stems": {
+      "p1": "bgm/chip_adventure_E_670841_pulse1_lead.wav",
+      "p2": "bgm/chip_adventure_E_670841_pulse2_harmony.wav",
+      "bass": "bgm/chip_adventure_E_670841_triangle_bass.wav",
+      "drums": "bgm/chip_adventure_E_670841_noise_drums.wav"
+    },
+    "midi": "bgm/chip_adventure_E_670841.mid"
+  },
+  "variantIndex": 0,
+  "key_selection": "Random",
+  "loop": true,
+  "loop_samples_48000": 649014,
+  "ui_sliders_approx_percent": {
+    "p1": 34,
+    "p2": 34,
+    "bass": 26,
+    "drums": 35
+  },
+  "all_channels_unmuted": true,
+  "stage_music_gain_db": -1.827248780860622,
+  "stage_duck_db": -5.1,
+  "lo_pass_hz": {
+    "p1": 1410,
+    "p2": 2130,
+    "bass": 2590,
+    "drums": 5130
+  },
+  "dry_stem_48k_pcm_sha256": {
+    "p1": "923c0639e15cdcabb4d39fe1c032fb54720e008be9a5a145d36eb72dd2238e96",
+    "p2": "9f5efc84843dc19a6ad23374c5ea714e337fecb71d897527d7f61fb853065782",
+    "bass": "6e1d2d228dc609657536cc3e47b094c27927c5ab83f76d8b2b83f5b8d6e01d42",
+    "drums": "6e59dea5b4c04d15093361bd95b396c4609aa8c3698837660b1b0898d52b39e0"
+  },
+  "shifted_original_clinical_foley_float64_sha256": "923ea872b5987d48a63f4dc139a87135d0c6a6cbc313f1cb08056ba8da319dea",
+  "shifted_foley_from_frame": 313,
+  "exact_opener_mix_until_frame": 259,
+  "added_tension_frames": 38
+}

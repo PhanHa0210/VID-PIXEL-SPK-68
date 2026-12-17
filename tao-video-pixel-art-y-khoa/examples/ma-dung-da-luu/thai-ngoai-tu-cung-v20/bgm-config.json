@@ -1,0 +1,50 @@
+{
+  "type": "music",
+  "seed": 727209,
+  "mood": "adventure",
+  "mood_label": "Adventure",
+  "mood_label_zh": "冒險旅程",
+  "key": "G",
+  "scale": "major",
+  "scale_cn": "大調",
+  "bpm": 142,
+  "bars": 8,
+  "duration": 13.521,
+  "sampleRate": 44100,
+  "normalized": false,
+  "files": {
+    "stems": {
+      "p1": "bgm/chip_adventure_G_727209_pulse1_lead.flac",
+      "p2": "bgm/chip_adventure_G_727209_pulse2_harmony.flac",
+      "bass": "bgm/chip_adventure_G_727209_triangle_bass.flac",
+      "drums": "bgm/chip_adventure_G_727209_noise_drums.flac"
+    },
+    "midi": "bgm/chip_adventure_G_727209.mid"
+  },
+  "variantIndex": 0,
+  "gains": {
+    "p1": 0.5,
+    "p2": 0.35,
+    "bass": 0.4,
+    "drums": 0.35
+  },
+  "lowpass_hz": {
+    "p1": 3420,
+    "p2": 1970,
+    "bass": 2380,
+    "drums": 4220
+  },
+  "duck_db": 0,
+  "duck_enabled": false,
+  "lead_filter_order": 2,
+  "loop": true,
+  "bgm_gain": 0.412,
+  "master_linear_gain": 2.2591363612861284,
+  "fx_gain": 0.98,
+  "fx_trimdrive": 1.63,
+  "fx_soft_ceiling": 0.315,
+  "master_compression": false,
+  "fade_in_ms": 65,
+  "fade_out_ms": 660,
+  "gain_provenance": "four explicit requested slider gains: Lead .50, Harmony .35, Bass .40, Drums .35"
+}

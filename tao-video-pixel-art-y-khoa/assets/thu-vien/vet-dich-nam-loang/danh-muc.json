@@ -1,0 +1,536 @@
+{
+  "format": "pixel-native-rgba-v1",
+  "sprites": [
+    {
+      "source": "nam-am-dao-v15:return_to_canal/free_curd",
+      "beat": 36.72,
+      "native_origin": [
+        134,
+        405
+      ],
+      "native_anchor": [
+        181,
+        469
+      ],
+      "anchor": [
+        47,
+        64
+      ],
+      "bbox": [
+        37,
+        39,
+        59,
+        93
+      ],
+      "scale": 1,
+      "opacity": 1,
+      "palette": [
+        "#f7edf0",
+        "#917c9b",
+        "#fffdf8",
+        "#dacee2",
+        "#4f334b"
+      ],
+      "phan": "dich-ri",
+      "file": "dich-trang-nam-v15.png",
+      "title": "Dịch trắng vón",
+      "source_ref": "Nấm âm đạo V15",
+      "rgba_sha256": "2752717434b06aeadf1e533c056e0b12069ec13a169b6ed3f414153b6ff69427"
+    },
+    {
+      "source": "rut-ra-ngoai-v13:liquid/lamp",
+      "beat": 3.45,
+      "native_origin": [
+        134,
+        405
+      ],
+      "native_anchor": [
+        181,
+        441
+      ],
+      "anchor": [
+        47,
+        36
+      ],
+      "bbox": [
+        29,
+        23,
+        62,
+        105
+      ],
+      "scale": 1,
+      "opacity": 1,
+      "palette": [
+        [
+          121,
+          205,
+          184,
+          141
+        ],
+        [
+          170,
+          239,
+          210,
+          224
+        ],
+        [
+          248,
+          253,
+          211,
+          246
+        ]
+      ],
+      "original_paste": "paste(lamp,(0,0),lamp)",
+      "file": "dich-trong-rut-ra-v13.png",
+      "title": "Màng dịch trong",
+      "source_ref": "Rút ra ngoài V13",
+      "rgba_sha256": "0eec06c41a9161966b9fe903b057dae2a564846cb73ac814645064086817629c"
+    },
+    {
+      "source": "nam-am-dao-v15:return_to_canal/lobes/yeast",
+      "beat": 36.72,
+      "native_origin": [
+        134,
+        405
+      ],
+      "native_anchor": [
+        165,
+        447
+      ],
+      "anchor": [
+        31,
+        42
+      ],
+      "bbox": [
+        19,
+        9,
+        75,
+        101
+      ],
+      "scale": 1,
+      "opacity": 1,
+      "palette": [
+        "#f1d6a6",
+        "#dcb886",
+        "#b18469",
+        "#ecd09f",
+        "#9f745e"
+      ],
+      "phan": "bam-vach",
+      "file": "nam-bam-thanh-v15.png",
+      "title": "Mảng nấm bám thành",
+      "source_ref": "Nấm âm đạo V15",
+      "rgba_sha256": "c7a997f601b060cdbe7db1d6a0c3061c2ba012c389cf0b9b538331a4cccbc9c0"
+    },
+    {
+      "source": "vien-dat-am-dao-v17:candida",
+      "beat": 17.8,
+      "native_origin": [
+        134,
+        405
+      ],
+      "native_anchor": [
+        163,
+        443
+      ],
+      "anchor": [
+        29,
+        38
+      ],
+      "bbox": [
+        22,
+        9,
+        73,
+        109
+      ],
+      "scale": 1,
+      "opacity": 1,
+      "palette": [
+        "#f1d6a6",
+        "#dcb886",
+        "#b18469",
+        "#ecd09f",
+        "#9f745e"
+      ],
+      "mang_chinh": [
+        [
+          166,
+          432
+        ],
+        [
+          196,
+          473
+        ],
+        [
+          165,
+          490
+        ]
+      ],
+      "file": "nam-vien-dat-truoc-v17.png",
+      "title": "Mảng trước khi giảm",
+      "source_ref": "Viên đặt V17",
+      "rgba_sha256": "d8c42b1b07d77c71c786e30a9acbd7373d0851d3b4ffc3569a41abb809b5e4e5"
+    },
+    {
+      "source": "vien-dat-am-dao-v17:candida",
+      "beat": 41.1,
+      "native_origin": [
+        134,
+        405
+      ],
+      "native_anchor": [
+        163,
+        443
+      ],
+      "anchor": [
+        29,
+        38
+      ],
+      "bbox": [
+        22,
+        11,
+        69,
+        106
+      ],
+      "scale": 1,
+      "opacity": 1,
+      "palette": [
+        "#f1d6a6",
+        "#dcb886",
+        "#b18469",
+        "#ecd09f",
+        "#9f745e"
+      ],
+      "mang_chinh": [
+        [
+          166,
+          432
+        ],
+        [
+          196,
+          473
+        ],
+        [
+          165,
+          490
+        ]
+      ],
+      "file": "nam-vien-dat-sau-v17.png",
+      "title": "Mảng thưa hơn",
+      "source_ref": "Viên đặt V17",
+      "rgba_sha256": "4de9e9998bb22d04c75aa9ab29b92fec8c4d6c5c658410f48b26ad02e335796d"
+    },
+    {
+      "source": "vien-dat-am-dao-v17:moisture",
+      "beat": 16.81,
+      "native_origin": [
+        134,
+        405
+      ],
+      "native_anchor": [
+        182,
+        464
+      ],
+      "anchor": [
+        48,
+        59
+      ],
+      "bbox": [
+        33,
+        42,
+        59,
+        70
+      ],
+      "scale": 1,
+      "opacity": 1,
+      "palette": [
+        "#83bdba",
+        "#bce3d8",
+        "#eeffe5"
+      ],
+      "phase": "am-cham",
+      "mask": "tu-cung-am-dao-v15/mat_na_long_am_dao",
+      "dich_mang": [
+        [
+          166,
+          432
+        ],
+        [
+          196,
+          473
+        ],
+        [
+          165,
+          490
+        ]
+      ],
+      "parts": [
+        "am"
+      ],
+      "file": "vien-dat-am-cham-v17.png",
+      "title": "Ẩm chạm",
+      "source_ref": "Viên đặt V17",
+      "rgba_sha256": "26225323eeab58827d60754d13ed61391450f13b25c93010ece4bc0129f886b5"
+    },
+    {
+      "source": "vien-dat-am-dao-v17:dissolve",
+      "beat": 20.58,
+      "native_origin": [
+        134,
+        405
+      ],
+      "native_anchor": [
+        182,
+        464
+      ],
+      "anchor": [
+        48,
+        59
+      ],
+      "bbox": [
+        34,
+        45,
+        53,
+        68
+      ],
+      "scale": 1,
+      "opacity": 1,
+      "palette": [
+        "#fff1cb",
+        "#b99a93",
+        "#d9f0be",
+        "#9bd6b2"
+      ],
+      "phase": "vun-tan",
+      "mask": "tu-cung-am-dao-v15/mat_na_long_am_dao",
+      "dich_mang": [
+        [
+          166,
+          432
+        ],
+        [
+          196,
+          473
+        ],
+        [
+          165,
+          490
+        ]
+      ],
+      "parts": [
+        "vun"
+      ],
+      "file": "vien-dat-vun-tan-v17.png",
+      "title": "Vụn rã từ mép",
+      "source_ref": "Viên đặt V17",
+      "rgba_sha256": "475687c0fe01231c1b0e86071f1265112c22bb58073f4d867e61b01c1ad10228"
+    },
+    {
+      "source": "vien-dat-am-dao-v17:local_film,visible_carrier",
+      "beat": 23.82,
+      "native_origin": [
+        134,
+        405
+      ],
+      "native_anchor": [
+        182,
+        464
+      ],
+      "anchor": [
+        48,
+        59
+      ],
+      "bbox": [
+        38,
+        51,
+        55,
+        66
+      ],
+      "scale": 1,
+      "opacity": 1,
+      "palette": [
+        [
+          184,
+          222,
+          163,
+          112
+        ],
+        [
+          101,
+          177,
+          147,
+          130
+        ],
+        [
+          205,
+          234,
+          184,
+          146
+        ],
+        "#e5f7c3"
+      ],
+      "phase": "loang-khoi-diem",
+      "mask": "tu-cung-am-dao-v15/mat_na_long_am_dao",
+      "dich_mang": [
+        [
+          166,
+          432
+        ],
+        [
+          196,
+          473
+        ],
+        [
+          165,
+          490
+        ]
+      ],
+      "parts": [
+        "film",
+        "hat"
+      ],
+      "file": "vien-dat-loang-khoi-diem-v17.png",
+      "title": "Loang gần điểm tan",
+      "source_ref": "Viên đặt V17",
+      "rgba_sha256": "3883225bac2f2d71c1ec31d89d4c140c01a3d46e942611041c7ed57a669077c9"
+    },
+    {
+      "source": "vien-dat-am-dao-v17:local_film,visible_carrier",
+      "beat": 25.94,
+      "native_origin": [
+        134,
+        405
+      ],
+      "native_anchor": [
+        182,
+        464
+      ],
+      "anchor": [
+        48,
+        59
+      ],
+      "bbox": [
+        33,
+        28,
+        61,
+        75
+      ],
+      "scale": 1,
+      "opacity": 1,
+      "palette": [
+        [
+          184,
+          222,
+          163,
+          112
+        ],
+        [
+          101,
+          177,
+          147,
+          130
+        ],
+        [
+          205,
+          234,
+          184,
+          146
+        ],
+        "#e5f7c3"
+      ],
+      "phase": "loang-lan",
+      "mask": "tu-cung-am-dao-v15/mat_na_long_am_dao",
+      "dich_mang": [
+        [
+          166,
+          432
+        ],
+        [
+          196,
+          473
+        ],
+        [
+          165,
+          490
+        ]
+      ],
+      "parts": [
+        "film",
+        "hat"
+      ],
+      "file": "vien-dat-loang-lan-v17.png",
+      "title": "Lan dọc vách",
+      "source_ref": "Viên đặt V17",
+      "rgba_sha256": "7b58c1a7fea15b839f2a7e41c705c6d1f571a3e4b90a99d6406ab9c85b7eb137"
+    },
+    {
+      "source": "vien-dat-am-dao-v17:local_film,visible_carrier",
+      "beat": 29.22,
+      "native_origin": [
+        134,
+        405
+      ],
+      "native_anchor": [
+        182,
+        464
+      ],
+      "anchor": [
+        48,
+        59
+      ],
+      "bbox": [
+        27,
+        14,
+        65,
+        100
+      ],
+      "scale": 1,
+      "opacity": 1,
+      "palette": [
+        [
+          184,
+          222,
+          163,
+          112
+        ],
+        [
+          101,
+          177,
+          147,
+          130
+        ],
+        [
+          205,
+          234,
+          184,
+          146
+        ],
+        "#e5f7c3"
+      ],
+      "phase": "loang-toi-mang",
+      "mask": "tu-cung-am-dao-v15/mat_na_long_am_dao",
+      "dich_mang": [
+        [
+          166,
+          432
+        ],
+        [
+          196,
+          473
+        ],
+        [
+          165,
+          490
+        ]
+      ],
+      "parts": [
+        "film",
+        "hat"
+      ],
+      "file": "vien-dat-loang-toi-mang-v17.png",
+      "title": "Hạt tới mảng bám",
+      "source_ref": "Viên đặt V17",
+      "rgba_sha256": "44cb5a324f2f1ea13a41f8b1b5ca7b582f27ddecf9df1b234dd7d2fd1918e35e"
+    }
+  ]
+}

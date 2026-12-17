@@ -1,0 +1,275 @@
+{
+  "frames": 501,
+  "fps": 30,
+  "canvas": [
+    1080,
+    1920
+  ],
+  "shots": [
+    {
+      "id": "Opening cutaway",
+      "in": 0,
+      "out": 59
+    },
+    {
+      "id": "Embryo at lateral lining",
+      "in": 59,
+      "out": 177
+    },
+    {
+      "id": "Spotting may happen around implantation, three fast detachments",
+      "in": 177,
+      "out": 304
+    },
+    {
+      "id": "A small bleed near expected period",
+      "in": 304,
+      "out": 414
+    },
+    {
+      "id": "Can be mistaken for a period",
+      "in": 414,
+      "out": 501
+    }
+  ],
+  "events": [
+    {
+      "beat": 1.38,
+      "frame": 17,
+      "sample": 27200,
+      "id": "soft forward turn in the cavity",
+      "foreground_hit": false
+    },
+    {
+      "beat": 2.91,
+      "frame": 37,
+      "sample": 59200,
+      "id": "soft whip-pan toward the embryo",
+      "foreground_hit": false
+    },
+    {
+      "beat": 3.38,
+      "frame": 43,
+      "sample": 68800,
+      "id": "focal axis locks to embryo",
+      "foreground_hit": true
+    },
+    {
+      "beat": 5.93,
+      "frame": 75,
+      "sample": 120000,
+      "id": "fast quiet closer before the soft touch",
+      "foreground_hit": false
+    },
+    {
+      "beat": 6.18,
+      "frame": 78,
+      "sample": 124800,
+      "id": "embryo first contact",
+      "foreground_hit": true
+    },
+    {
+      "beat": 6.215999999999999,
+      "frame": 79,
+      "sample": 126400,
+      "id": "soft compression accent",
+      "foreground_hit": false
+    },
+    {
+      "beat": 6.3999999999999995,
+      "frame": 81,
+      "sample": 129600,
+      "id": "the single physical rebound",
+      "foreground_hit": false
+    },
+    {
+      "beat": 7.51,
+      "frame": 95,
+      "sample": 152000,
+      "id": "lining wraps gently 1",
+      "foreground_hit": false
+    },
+    {
+      "beat": 7.583,
+      "frame": 96,
+      "sample": 153600,
+      "id": "macro sheen on actual wrapping fold 1",
+      "foreground_hit": false
+    },
+    {
+      "beat": 8.3,
+      "frame": 105,
+      "sample": 168000,
+      "id": "lining wraps gently 2",
+      "foreground_hit": false
+    },
+    {
+      "beat": 8.373000000000001,
+      "frame": 106,
+      "sample": 169600,
+      "id": "macro sheen on actual wrapping fold 2",
+      "foreground_hit": false
+    },
+    {
+      "beat": 9.52,
+      "frame": 121,
+      "sample": 193600,
+      "id": "lining wraps gently 3",
+      "foreground_hit": true
+    },
+    {
+      "beat": 9.593,
+      "frame": 122,
+      "sample": 195200,
+      "id": "macro sheen on actual wrapping fold 3",
+      "foreground_hit": false
+    },
+    {
+      "beat": 11.0,
+      "frame": 139,
+      "sample": 222400,
+      "id": "settled, no rupture",
+      "foreground_hit": true
+    },
+    {
+      "beat": 12.22,
+      "frame": 155,
+      "sample": 248000,
+      "id": "lens opens to reveal placement in the side wall",
+      "foreground_hit": false
+    },
+    {
+      "beat": 14.0,
+      "frame": 177,
+      "sample": 283200,
+      "id": "separate camera pivot after the implanted embryo has settled",
+      "foreground_hit": false
+    },
+    {
+      "beat": 17.03,
+      "frame": 216,
+      "sample": 345600,
+      "id": "short whoosh into the adjacent lining",
+      "foreground_hit": false
+    },
+    {
+      "beat": 17.34,
+      "frame": 220,
+      "sample": 352000,
+      "id": "independent-site lock after the condition",
+      "foreground_hit": false
+    },
+    {
+      "beat": 17.986666666666668,
+      "frame": 228,
+      "sample": 364800,
+      "id": "liquid bead takes form 1",
+      "foreground_hit": false
+    },
+    {
+      "beat": 19.95888888888889,
+      "frame": 253,
+      "sample": 404800,
+      "id": "hero pop at droplet separation 1",
+      "foreground_hit": true
+    },
+    {
+      "beat": 20.03777777777778,
+      "frame": 254,
+      "sample": 406400,
+      "id": "liquid bead takes form 2",
+      "foreground_hit": false
+    },
+    {
+      "beat": 20.590000000000003,
+      "frame": 261,
+      "sample": 417600,
+      "id": "hero pop at droplet separation 2",
+      "foreground_hit": true
+    },
+    {
+      "beat": 20.66888888888889,
+      "frame": 262,
+      "sample": 419200,
+      "id": "liquid bead takes form 3",
+      "foreground_hit": false
+    },
+    {
+      "beat": 21.221111111111114,
+      "frame": 269,
+      "sample": 430400,
+      "id": "hero pop at droplet separation 3",
+      "foreground_hit": true
+    },
+    {
+      "beat": 21.73,
+      "frame": 275,
+      "sample": 440000,
+      "id": "soft glide following the three separated drops",
+      "foreground_hit": false
+    },
+    {
+      "beat": 22.641111111111112,
+      "frame": 287,
+      "sample": 459200,
+      "id": "wet tong at droplet contact 1",
+      "foreground_hit": true
+    },
+    {
+      "beat": 23.272222222222226,
+      "frame": 295,
+      "sample": 472000,
+      "id": "wet tong at droplet contact 2",
+      "foreground_hit": true
+    },
+    {
+      "beat": 23.903333333333336,
+      "frame": 303,
+      "sample": 484800,
+      "id": "wet tong at droplet contact 3",
+      "foreground_hit": true
+    },
+    {
+      "beat": 32.65,
+      "frame": 414,
+      "sample": 662400,
+      "id": "strong readable period-timing title",
+      "foreground_hit": true
+    }
+  ],
+  "music": {
+    "seed": 846578,
+    "key": "C major",
+    "bpm": 142,
+    "mood": "Adventure",
+    "trim_samples": 2400,
+    "source_sample_rate": 48000,
+    "stems": {
+      "pulse1_lead": [
+        0.349,
+        1430
+      ],
+      "pulse2_harmony": [
+        0.455,
+        2150
+      ],
+      "triangle_bass": [
+        0.88,
+        2600
+      ],
+      "noise_drums": [
+        0.62,
+        4950
+      ]
+    },
+    "music_db": -12.3,
+    "duck_db": -3.8
+  },
+  "sources": [
+    "https://www.nhs.uk/pregnancy/common-symptoms/vaginal-bleeding/",
+    "https://pubmed.ncbi.nlm.nih.gov/12923154/",
+    "https://www.jstage.jst.go.jp/article/jnms/70/3/70_3_250/_pdf",
+    "https://www.nhs.uk/pregnancy/trying-for-a-baby/signs-and-symptoms-that-might-mean-youre-pregnant/"
+  ],
+  "revision": "V15: Pulse 1 Lead +3.003 dB; all V14 video packets and cue timings unchanged."
+}

@@ -19,3 +19,10 @@ Nhấn tại điểm tiếp xúc, một cú khóa–zoom vào vệt dịch, bả
 ## Nấm âm đạo phát triển thế nào? · V15 đã duyệt
 
 [Bản lưu + kiểm/khôi phục](../examples/ma-dung-da-luu/nam-am-dao-v15/README.md) · [MP4 duyệt](../examples/ma-dung-da-luu/nam-am-dao-v15/VID-PX-Nam-Am-Dao-Phat-Trien-The-Nao-V15-1080p.mp4) · [Ghi chú V15](mau-nam-am-dao-v15.md). Giữ nguyên bốn stem lossless Adventure C 603563/142 BPM từ mẫu Rút ra ngoài V13; âm phối của bài này nằm trong MP4 V15.
+
+### Mẫu dọc V17: mỏ vịt, máu báo thai, viên đặt
+
+[Mỏ vịt V17](../examples/ma-dung-da-luu/mo-vit-v17/README.md) · [Máu báo thai V17](../examples/ma-dung-da-luu/mau-bao-thai-v17/README.md) · [Viên đặt V17](../examples/ma-dung-da-luu/vien-dat-am-dao-v17/README.md). Dùng [trình kiểm và dựng lại từ local skill](../examples/ma-dung-da-luu/replay_v17.py). MP4 gốc và AAC giữ nguyên, mã dựng lại kiểm pixel ở khung mẫu; dry stem cùng seed lưu riêng lossless cho hai bài mới và dùng lại kho V16 cho Viên đặt. Không chọn các giá trị timing của một video làm preset chung.
+
+## Tại sao thai ngoài tử cung? · V20 đã duyệt
+[Bản lưu độc lập và MP4](../examples/ma-dung-da-luu/thai-ngoai-tu-cung-v20/README.md) · [Bài học](mau-thai-ngoai-tu-cung-v20.md) · [Component](../assets/thu-vien/voi-trung-v20/README.md). 4 stem lossless Adventure G, 727209/142 BPM, 50/35/40/35, không duck của riêng clip; có mã phối, marker 3 soạt/zoom, timeline và proof phồng–rách–rỉ.

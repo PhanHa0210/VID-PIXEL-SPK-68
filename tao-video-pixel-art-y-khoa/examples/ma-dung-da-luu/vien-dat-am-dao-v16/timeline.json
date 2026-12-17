@@ -1,0 +1,367 @@
+{
+  "frames": 646,
+  "fps": 30,
+  "canvas": [
+    1080,
+    1920
+  ],
+  "shots": [
+    {
+      "id": "Clear blister breaks at its aluminium back; tablet rushes toward camera",
+      "in": 0,
+      "out": 88
+    },
+    {
+      "id": "Tablet flies straight up and seats in vaginal canal only",
+      "in": 88,
+      "out": 205
+    },
+    {
+      "id": "Moisture and three camera/erosion beats",
+      "in": 205,
+      "out": 295
+    },
+    {
+      "id": "Clotrimazole reaches the same patches; budding slows",
+      "in": 295,
+      "out": 457
+    },
+    {
+      "id": "Elapsed time, fewer visible fungal deposits",
+      "in": 457,
+      "out": 646
+    }
+  ],
+  "events": [
+    {
+      "beat": 0.34,
+      "frame": 4,
+      "sample": 6400,
+      "id": "foil visibly compresses",
+      "foreground_hit": false
+    },
+    {
+      "beat": 0.5,
+      "frame": 6,
+      "sample": 9600,
+      "id": "soft visual focus pip at clear blister",
+      "foreground_hit": false
+    },
+    {
+      "beat": 0.75,
+      "frame": 10,
+      "sample": 16000,
+      "id": "clear blister compresses against backing",
+      "foreground_hit": false
+    },
+    {
+      "beat": 1.52,
+      "frame": 19,
+      "sample": 30400,
+      "id": "foil back snaps open with one reinforced layered POP; clear shell stays whole",
+      "foreground_hit": true
+    },
+    {
+      "beat": 2.63,
+      "frame": 33,
+      "sample": 52800,
+      "id": "eased whoosh starts after foil and rhythmic hold",
+      "foreground_hit": false
+    },
+    {
+      "beat": 3.36,
+      "frame": 43,
+      "sample": 68800,
+      "id": "tablet arrives close after a separate soft whoosh",
+      "foreground_hit": true
+    },
+    {
+      "beat": 6.97,
+      "frame": 88,
+      "sample": 140800,
+      "id": "hero tablet recedes to launch from below",
+      "foreground_hit": true
+    },
+    {
+      "beat": 7.66,
+      "frame": 97,
+      "sample": 155200,
+      "id": "tablet streams upward from below",
+      "foreground_hit": false
+    },
+    {
+      "beat": 8.8,
+      "frame": 112,
+      "sample": 179200,
+      "id": "upward acceleration toward the opening",
+      "foreground_hit": true
+    },
+    {
+      "beat": 10.17,
+      "frame": 129,
+      "sample": 206400,
+      "id": "tablet orients with the channel",
+      "foreground_hit": false
+    },
+    {
+      "beat": 10.8,
+      "frame": 137,
+      "sample": 219200,
+      "id": "single brief check outside the opening",
+      "foreground_hit": false
+    },
+    {
+      "beat": 11.31,
+      "frame": 143,
+      "sample": 228800,
+      "id": "tablet passes vaginal opening",
+      "foreground_hit": true
+    },
+    {
+      "beat": 11.87,
+      "frame": 150,
+      "sample": 240000,
+      "id": "tablet glides in and soft edge rebounds",
+      "foreground_hit": false
+    },
+    {
+      "beat": 13.25,
+      "frame": 168,
+      "sample": 268800,
+      "id": "tablet settles short of cervix",
+      "foreground_hit": true
+    },
+    {
+      "beat": 13.79,
+      "frame": 175,
+      "sample": 280000,
+      "id": "existing fungal fleck emphasized 1",
+      "foreground_hit": true
+    },
+    {
+      "beat": 14.69,
+      "frame": 186,
+      "sample": 297600,
+      "id": "existing fungal fleck emphasized 2",
+      "foreground_hit": false
+    },
+    {
+      "beat": 14.94,
+      "frame": 189,
+      "sample": 302400,
+      "id": "existing fungal fleck emphasized 3",
+      "foreground_hit": false
+    },
+    {
+      "beat": 15.19,
+      "frame": 193,
+      "sample": 308800,
+      "id": "existing fungal fleck emphasized 4",
+      "foreground_hit": true
+    },
+    {
+      "beat": 16.53,
+      "frame": 210,
+      "sample": 336000,
+      "id": "wall moisture droplet reaches intact tablet 1",
+      "foreground_hit": true
+    },
+    {
+      "beat": 16.94,
+      "frame": 215,
+      "sample": 344000,
+      "id": "wall moisture droplet reaches intact tablet 2",
+      "foreground_hit": false
+    },
+    {
+      "beat": 17.29,
+      "frame": 219,
+      "sample": 350400,
+      "id": "wall moisture droplet reaches intact tablet 3",
+      "foreground_hit": false
+    },
+    {
+      "beat": 17.65,
+      "frame": 224,
+      "sample": 358400,
+      "id": "new wet mineral edge chips break visibly 1",
+      "foreground_hit": true
+    },
+    {
+      "beat": 18.49,
+      "frame": 234,
+      "sample": 374400,
+      "id": "new wet mineral edge chips break visibly 2",
+      "foreground_hit": false
+    },
+    {
+      "beat": 20.1,
+      "frame": 255,
+      "sample": 408000,
+      "id": "new wet mineral edge chips break visibly 3",
+      "foreground_hit": true
+    },
+    {
+      "beat": 20.95,
+      "frame": 266,
+      "sample": 425600,
+      "id": "new wet mineral edge chips break visibly 4",
+      "foreground_hit": false
+    },
+    {
+      "beat": 21.82,
+      "frame": 277,
+      "sample": 443200,
+      "id": "new wet mineral edge chips break visibly 5",
+      "foreground_hit": true
+    },
+    {
+      "beat": 23.3,
+      "frame": 295,
+      "sample": 472000,
+      "id": "identifiable medicine trail glides from tablet along the lumen 1",
+      "foreground_hit": true
+    },
+    {
+      "beat": 24.35,
+      "frame": 309,
+      "sample": 494400,
+      "id": "identifiable medicine trail glides from tablet along the lumen 2",
+      "foreground_hit": false
+    },
+    {
+      "beat": 25.41,
+      "frame": 322,
+      "sample": 515200,
+      "id": "identifiable medicine trail glides from tablet along the lumen 3",
+      "foreground_hit": true
+    },
+    {
+      "beat": 26.37,
+      "frame": 334,
+      "sample": 534400,
+      "id": "identifiable medicine trail glides from tablet along the lumen 4",
+      "foreground_hit": false
+    },
+    {
+      "beat": 27.57,
+      "frame": 349,
+      "sample": 558400,
+      "id": "mint bead touches existing patch; attached bud recoils 1",
+      "foreground_hit": true
+    },
+    {
+      "beat": 29.08,
+      "frame": 369,
+      "sample": 590400,
+      "id": "mint bead touches existing patch; attached bud recoils 2",
+      "foreground_hit": true
+    },
+    {
+      "beat": 30.55,
+      "frame": 387,
+      "sample": 619200,
+      "id": "mint bead touches existing patch; attached bud recoils 3",
+      "foreground_hit": true
+    },
+    {
+      "beat": 32.52,
+      "frame": 412,
+      "sample": 659200,
+      "id": "small buds stop visibly separating",
+      "foreground_hit": false
+    },
+    {
+      "beat": 36.08,
+      "frame": 457,
+      "sample": 731200,
+      "id": "fast-forward HUD appears",
+      "foreground_hit": false
+    },
+    {
+      "beat": 37.25,
+      "frame": 472,
+      "sample": 755200,
+      "id": "old patch contracts inside one smooth camera pull-back 1",
+      "foreground_hit": true
+    },
+    {
+      "beat": 38.18,
+      "frame": 484,
+      "sample": 774400,
+      "id": "old patch contracts inside one smooth camera pull-back 2",
+      "foreground_hit": true
+    },
+    {
+      "beat": 38.5,
+      "frame": 488,
+      "sample": 780800,
+      "id": "old patch contracts inside one smooth camera pull-back 3",
+      "foreground_hit": true
+    },
+    {
+      "beat": 38.82,
+      "frame": 492,
+      "sample": 787200,
+      "id": "old patch contracts inside one smooth camera pull-back 4",
+      "foreground_hit": true
+    },
+    {
+      "beat": 39.14,
+      "frame": 496,
+      "sample": 793600,
+      "id": "old patch contracts inside one smooth camera pull-back 5",
+      "foreground_hit": true
+    },
+    {
+      "beat": 42.03,
+      "frame": 533,
+      "sample": 852800,
+      "id": "ascending 8-bit coin punctuation",
+      "foreground_hit": true
+    }
+  ],
+  "music": {
+    "seed": 325784,
+    "key": "C major",
+    "bpm": 142,
+    "mood": "Adventure",
+    "trim_samples": 2400,
+    "source_sample_rate": 48000,
+    "stems": {
+      "pulse1_lead": [
+        0.29,
+        1420
+      ],
+      "pulse2_harmony": [
+        0.49,
+        2170
+      ],
+      "triangle_bass": [
+        0.85,
+        2600
+      ],
+      "noise_drums": [
+        0.63,
+        4900
+      ]
+    },
+    "music_db": -12.3,
+    "duck_db": -3.8,
+    "source": "Vi\u00ean \u0111\u1eb7t \u00e2m \u0111\u1ea1o V13 \u00b7 exact earlier dry backing",
+    "sfx_source": "V14 unchanged sound cues with same SFX gain",
+    "sfx_local_boost_db": 0.83,
+    "verified_pcm_sha256": {
+      "pulse1_lead": "5282a3bb2ee3496ce194b43a71d0d8b3ac0882d74e36403ae14cd1c9dce9f4c3",
+      "pulse2_harmony": "7e612818de2f9d0ee9d835d19ec9412c8101e490a9a98bb1914ed4db5f769ed6",
+      "triangle_bass": "cfaf0d034c9854df3824b2a5128157a4f2c4285e8b1c41d7524a37aeaab88ff2",
+      "noise_drums": "20263cf3f1bae84835ea1056a87f247ebaa8428cbdd75d1f4d3ee21e4c76518c"
+    }
+  },
+  "sources": [
+    "https://www.nhs.uk/medicines/clotrimazole/",
+    "https://www.medicines.org.uk/emc/product/11464/smpc",
+    "https://www.canesten.com.ph/products/canesten-vaginal-tablet",
+    "https://medsinfoportal.sahpra.org.za/pil/840f0732584babef296b82faee668584.pdf#page=6"
+  ]
+}

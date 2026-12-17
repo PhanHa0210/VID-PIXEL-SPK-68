@@ -1,0 +1,9 @@
+{
+  "sha256": "f2770ef3ef23f5dbd6e96bdd75bbb7e74fa8686265d792840cfc58748b90e9a1",
+  "faststart": true,
+  "complete_decode_success": true,
+  "only_source_text_delta": "M\u1ea3ng n\u1ea5m label ends at beat 23.45 instead of 20.15",
+  "existing_aac_stream": "SHA256=20740200bdf0fb31276ef0e03a1be27c5efdeea299d7c2bf4bf4bb70580a14b3",
+  "head_and_tail_video_packets_bit_identical": 396,
+  "all_pts_identical": true
+}
