@@ -39,3 +39,6 @@ dich_nhan = ve.chieu_neo("co_tu_cung", **cam)
 ~~~
 
 Neo và mặt nạ chỉ dùng để dựng hình. Với viên đặt, tampon và phần đầu dò trong mặt cắt này, giữ hình nằm trong **âm đạo, dưới cổ tử cung**. Mặt nạ là vùng lõi đã chừa lề cho các hiệu ứng trong lòng ống; không dùng để cắt các lớp bám đúng trên thành hoặc phần thiết bị đang ở ngoài. Ghép nền tĩnh → giải phẫu → lớp riêng → chữ; chỉ chiếu camera lên các lớp foreground. Xuất 3× nearest-neighbor sau khi ghép.
+
+Bản mặc định cho cảnh mới (`tu-cung-am-dao-nghi`) không vẽ bóng trang trí xanh ngọc. Giữ nguyên phom, đường thông, các neo và mặt nạ; `tu-cung-am-dao-v15` vẫn giữ nguyên để dựng lại bài gốc.
+Mép ngoài phải ở chỗ nối cổ tử cung–âm đạo đã được làm liền và cân lại; không đổi lòng ống, neo hoặc mặt nạ.

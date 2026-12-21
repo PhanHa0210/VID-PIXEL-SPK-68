@@ -16,8 +16,8 @@ Tạo một video giải thích bằng hành động nhìn thấy được. Mặ
 1. **Nội dung và kịch bản.** Từ tình huống quen thuộc với khán giả, chốt câu hỏi và kiểm cơ chế bằng nguồn y khoa. Dựa vào mẫu mặc định để viết mạch hình, chữ, điểm bám và cơ hội bắt nhịp. Với yêu cầu chỉ viết kịch bản hoặc đọc trước, bàn giao ở bước này. [Luồng nội dung](references/luong-noi-dung.md)
 2. **Phân cảnh.** Với yêu cầu làm video, dùng [Camera & Shot Direction](../camera-shot-direction-pixel-art/SKILL.md) để chọn góc, cấp zoom, điểm neo và phần mỗi cú máy cần cho thấy. Dùng tên hành động để đánh dấu các khoảnh khắc trước khi gán số khung.
 3. **Khóa timeline dựng.** Dùng BGM người dùng đã chọn hoặc tạo bằng `chipgen` theo [hướng dẫn âm thanh](references/am-thanh-tham-chieu.md). Dùng [Rhythmic SFX](../rhythmic-sfx-pixel-art/SKILL.md) để lấy lưới nhịp từ bản nhạc sẽ dùng. Camera & Shot Direction biên dịch timeline với mốc hình, chữ, camera và tiếng chung. Chốt thời lượng ở bước này.
-4. **Vẽ, thử chuyển động và phối.** Tra [thư viện tài sản dùng lại](references/thu-vien-tai-san.md) theo cấu trúc và hành động cần minh họa. Dựng thử đoạn khó theo timeline trước, rồi vẽ toàn bộ cảnh, ghép chữ pixel và phối BGM/SFX. Dùng [quy trình vẽ từng khung](references/ve-chuyen-dong-tung-khung.md) khi cần đổi tư thế hoặc hình thể. Nếu sửa một mốc, cập nhật timeline để hình, camera và tiếng tiếp tục khớp.
-5. **Xuất và kiểm.** Chạy [skill kiểm thử](../kiem-thu-video-pixel-art/SKILL.md) trên chính MP4. Sửa và xuất lại khi phát hiện lỗi về mạch hình, âm, camera, dấu hoặc vùng che social. Bàn giao MP4 cùng những gì người dùng yêu cầu.
+4. **Vẽ, thử chuyển động và phối.** Tra [thư viện tài sản dùng lại](references/thu-vien-tai-san.md) theo cấu trúc và hành động cần minh họa. Ghi tên component/phiên bản, đường dẫn và checksum của tài sản chính. Nếu người dùng chỉ định mẫu đã chốt, không tự vẽ bản khác; nếu thiếu nguồn, trình bày mẫu thay thế để duyệt trước khi dựng toàn bài. Dựng thử đoạn khó theo timeline trước, rồi vẽ toàn bộ cảnh, ghép chữ pixel và phối BGM/SFX. Dùng [quy trình vẽ từng khung](references/ve-chuyen-dong-tung-khung.md) khi cần đổi tư thế hoặc hình thể. Nếu sửa một mốc, cập nhật timeline để hình, camera và tiếng tiếp tục khớp.
+5. **Xuất và kiểm PIX (bắt buộc).** Chạy [skill kiểm thử](../kiem-thu-video-pixel-art/SKILL.md) trên chính MP4. Sửa và xuất lại khi phát hiện lỗi về mạch hình, âm, camera, dấu hoặc vùng che social. PIX là bước QA của chính VID-PX, không tách subagent. Chỉ bàn giao đúng bản MP4 đã kiểm, có báo cáo hash và trạng thái từng nhóm; nếu phần nghe/xem phát liên tục không có công cụ, nêu rõ chưa kiểm thay vì đánh dấu đạt.
 
 ## Nguyên tắc cốt lõi — Macro-to-Micro Scientific Visualization
 
@@ -61,6 +61,7 @@ Ngay ở storyboard, tìm hành động đáng nhấn và khoảng cần giữ �
 
 ## Chữ, âm và kiểm bản xuất
 
+- Áp dụng [chuẩn chữ VID-PX](references/chuan-chu-vid-px.md) trước render và trên MP4 cuối: khóa Nunito, kiểm glyph tiếng Việt và khoảng hở.
 - Bìa mở với tựa chính vàng trên thẻ đen bo nhẹ, căn giữa như mẫu vòng tránh thai. Câu hỏi hoặc dòng định loại vào ở nhấn sau nếu cần. Đặt nhãn cạnh từng cấu trúc khi nó tham gia hành động. Chừa 15% mỗi lề ngang cho cả dấu, viền và thẻ, tức x = 162–918 ở master. So bìa, khung zoom và vùng che khi đăng.
 - **Vùng an toàn social áp dụng cho cả chữ và hành động chính.** Giữ chủ thể, điểm chạm/đích và phần hiệu ứng giúp hiểu cơ chế ngoài lớp UI che. Lia, bám hoặc đổi điểm neo camera đúng nhịp để thấy trọn hành động; nền và phần giải phẫu phụ được tràn mép, không thu nhỏ cả cảnh. Rà trên MP4 đã xuất với vùng che Reels/TikTok ở [quy chuẩn hình và nhịp](references/quy-chuan-hinh-va-nhip.md#chữ-và-nhịp-nghe).
 - Chú thích thường dùng đen viền trắng. Nhãn phụ nhỏ hơn có thể dùng vàng viền đen. Chỉ dùng thẻ nền khi tiêu đề hoặc thông tin rất quan trọng cần thêm tương phản. Đặt chú thích ở khoảng trống và dùng đường chỉ trắng viền đen bám vào đúng điểm. [Bảng màu và công cụ chữ](references/quy-chuan-hinh-va-nhip.md#chữ-và-nhịp-nghe)
@@ -97,3 +98,9 @@ Dùng [mẫu V15 đã duyệt](references/mau-nam-am-dao-v15.md) khi cần tách
 **Thai ngoài tử cung V20:** đọc [mẫu cùng mặt cắt](references/mau-thai-ngoai-tu-cung-v20.md) khi cần khóa cùng điểm chạm qua nhiều nhịp zoom, phân biệt mô lành/mô tổn thương hoặc dựng khe rách rồi dòng rỉ. Bổ sung cho V05, không đổi mặc định.
 
 **Nếu chỉ sửa tiếng:** làm qua [luồng âm thanh tách khỏi hình](references/luong-am-thanh-vid-px.md). Tra [thư viện nhạc nền](assets/thu-vien/nhac-nen/README.md) và [thư viện sound effect đã dùng](assets/thu-vien/sound-effect/README.md) riêng; giữ hình, mốc hành động và phần phối không được yêu cầu đổi.
+
+## Mẫu đã bổ sung 18–21/12
+
+- [Năm bài học 18/12 đã duyệt](assets/thu-vien/mau-da-duyet-18-12/VID-PX-5-mau-18-12.md): nhịp bóc vỉ, camera và lớp dịch, nối tua tới tim, giọt rỉ và chữ. Không áp số nhịp của một bài sang mọi bài.
+- [Mặt cắt nghỉ đã sửa](references/mau-mat-cat-tu-cung-am-dao-nghi.md): không bóng xanh, cân mép phải, khóa mặc định `tu-cung-am-dao-nghi`. Giữ nguyên V15 lịch sử.
+- [Rà soát 21/12](references/ra-soat-21-12.md): kinh nghiệm chọn mẫu và kiểm trước/sau render; chỉ đưa tài sản đã chốt vào mặc định.

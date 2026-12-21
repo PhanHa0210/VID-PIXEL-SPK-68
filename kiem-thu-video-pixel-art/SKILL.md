@@ -3,7 +3,9 @@ name: kiem-thu-video-pixel-art
 description: Kiểm thử MP4 9:16 của bộ video pixel art sản phụ khoa trước khi bàn giao. Dùng khi cần kiểm hình và giải phẫu, SFX và BGM, hiệu ứng và camera theo nhạc, chữ tiếng Việt và vùng che Reels/TikTok. Ghi đạt, cần sửa hoặc chưa kiểm theo từng mục.
 ---
 
-# Kiểm thử video Pixel Art trước khi bàn giao
+# PIX · Kiểm thử video Pixel Art trước khi bàn giao
+
+PIX là cổng kiểm duyệt nội bộ của VID-PX, bắt buộc cho mọi phiên bản. Đọc [quy trình và báo cáo PIX](references/pix-quy-trinh.md) và [chuẩn chữ](../tao-video-pixel-art-y-khoa/references/chuan-chu-vid-px.md). Kiểm đúng tài sản và nguồn trước render, sau đó kiểm chính MP4; không giao là bản đạt nếu còn lỗi chặn. Dùng script cổng để xác minh hash MP4, định dạng, full decode và đủ báo cáo; không xem script như đánh giá thị giác tự động.
 
 Dùng **MP4 vừa xuất**, kịch bản đã chốt, timeline và các stem/báo cáo phối nếu có. Dùng [mẫu vòng tránh thai](../tao-video-pixel-art-y-khoa/references/mau-vong-tranh-thai.md) để so khung mở, khả năng theo dõi mặt cắt khi tắt tiếng và độ rõ của cụm kết. Lấy khung trực tiếp từ MP4 để thấy lỗi nén. Khi sửa hẹp, so đoạn sửa, hai cảnh liền kề và những phần phải giữ với bản trước. Nếu chỉ đổi âm, chép nguyên luồng hình rồi so frame/stream; nếu chỉ đổi chữ, kiểm cả AAC giữ nguyên khi brief yêu cầu.
 
@@ -57,3 +59,7 @@ Hai mốc đối chiếu thêm cho cảnh có điểm bám và cue dồn là [C�
 ## Kiểm chốt trên điện thoại
 
 So sub trắng viền đen với chuẩn Ngày rụng trứng V13; không để thẻ xanh lọt vào phụ đề. Kiểm các khung tiếp xúc, đường bao ở trước/trong/sau khi mở lớp, và dáng thay đổi khi khóa cam. Xem [bổ sung VID-PX](../tao-video-pixel-art-y-khoa/references/bo-sung-vid-px-tu-cac-ban-da-duyet.md).
+
+## Cổng cuối PIX
+
+Sau mọi sửa đổi, chạy [pix_gate.py](scripts/pix_gate.py) trên MP4 cuối với report mới (cách dùng ở [quy trình PIX](references/pix-quy-trinh.md)). Ghi trạng thái và bằng chứng thật từng nhóm. Không coi ảnh preview, thông số đo âm hay một vài frame là đã xem/nghe trọn video.

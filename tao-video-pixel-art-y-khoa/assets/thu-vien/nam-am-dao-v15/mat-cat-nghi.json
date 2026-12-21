@@ -5,8 +5,8 @@
   "base_rgba_sha256": "f6b0dfc448b34280bb2e9977ca62827ebe79e352cfaf93d5d514893fad7bf2fc",
   "anatomy_png": "mat-cat-tu-cung-am-dao-nghi-360x640.png",
   "lumen_mask_png": "mat-na-long-am-dao-v15-360x640.png",
-  "png_sha256": "e5f52f05158195b8e9461a3b223e0767e54a30145c52b6cdce1d63849e31bd26",
-  "rgba_sha256": "86f3903f5cb87c29a45b056cf60a14bbd5b752e52f91c56a2103e9a717652325",
+  "png_sha256": "24533b6ef8330c3ae1ead6780b4e8364153ace4792de96882544b040691c1a12",
+  "rgba_sha256": "6dea26a4629fd2bb8d1db0c960c15887e39b797aff1155cd455af012a0d07008",
   "edit_bbox": [
     173,
     354,
@@ -19,6 +19,8 @@
     334,
     528
   ],
+  "decorative_green_shadow": false,
+  "smoothed_outer_right_junction": true,
   "anchors": {
     "day_tu_cung": [
       180,

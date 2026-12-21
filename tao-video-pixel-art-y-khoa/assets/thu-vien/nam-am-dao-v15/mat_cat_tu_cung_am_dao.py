@@ -52,9 +52,9 @@ def _ve_goc():
     return module
 
 
-def dung_goc():
+def dung_goc(*, shadow=True):
     """Tái dựng đúng biến AN của V15; không gọi bộ dựng video hoặc cần dự án scratch."""
-    im = _ve_goc().uterus_base()
+    im = _ve_goc().uterus_base(shadow=shadow)
     # Nấm âm đạo V15: phần nối cổ tử cung được căn một lần ngay trên lớp nền giải phẫu.
     ImageDraw.Draw(im).line(
         [(179, 389), (179, 402), (180, 416)],

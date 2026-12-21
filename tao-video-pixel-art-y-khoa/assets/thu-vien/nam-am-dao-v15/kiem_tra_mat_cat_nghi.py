@@ -24,10 +24,27 @@ def test_components():
     assert a.size == b.size == (360, 640)
     assert sha256(goc.PNG.read_bytes()).hexdigest() == "116a8f62cbed1d82cf5ef74bef115a1e040efa0d5cf620bf4593339ca910ae0b"
     assert sha256(a.tobytes()).hexdigest() == moi.SOURCE_RGBA_SHA256
-    assert a.getchannel("A").tobytes() == b.getchannel("A").tobytes()
+    old = moi.dung_goc(shadow=True)
+    assert sha256(old.tobytes()).hexdigest() == "86f3903f5cb87c29a45b056cf60a14bbd5b752e52f91c56a2103e9a717652325"
+    no_shadow = moi.dung_goc(smooth_edge=False)
+    old_px, new_px = old.load(), no_shadow.load()
+    changed = [(x,y) for y in range(b.height) for x in range(b.width) if old_px[x,y] != new_px[x,y]]
+    assert len(changed) == 1062 and all(old_px[x,y] == (174,200,189,255) for x,y in changed)
+    xs, ys = zip(*changed)
+    assert (min(xs),min(ys),max(xs)+1,max(ys)+1) == (151,218,281,416)
+    assert old.getchannel("A").getbbox() == b.getchannel("A").getbbox()
+    untrimmed, trimmed = no_shadow.load(), b.load()
+    seam = [(x,y) for y in range(b.height) for x in range(b.width) if untrimmed[x,y] != trimmed[x,y]]
+    assert len(seam) == 77 and sum(bool(untrimmed[x,y][3] and not trimmed[x,y][3]) for x,y in seam) == 66
+    sx, sy = zip(*seam)
+    assert (min(sx),min(sy),max(sx)+1,max(sy)+1) == (222,361,227,391)
+    for y in range(359,393):
+        right = [x for x in range(210,230) if trimmed[x,y][3]]
+        assert right == list(range(210, max(right)+1)) and len(right)>1
+    assert all(trimmed[x,y] != (174,200,189,255) for x,y in changed)
     assert meta["alpha_bbox"] == gmeta["alpha_bbox"]
     assert moi.dung_goc().tobytes() == b.tobytes()
-    diff = ImageChops.difference(a.convert("RGB"), b.convert("RGB"))
+    diff = ImageChops.difference(goc.dung_goc(shadow=False).convert("RGB"), no_shadow.convert("RGB"))
     x1, y1, x2, y2 = diff.getbbox()
     edit = moi.EDIT_BBOX
     assert edit[0] <= x1 < x2 <= edit[2] and edit[1] <= y1 < y2 <= edit[3]
@@ -75,12 +92,12 @@ def proof(a, b, meta, path):
 
     tx(56, 47, "THƯ VIỆN GIẢI PHẪU  •  VID-PX", 23, pink, True)
     tx(56, 91, "Mặt cắt cổ tử cung", 53, ink, True)
-    tx(57, 165, "Cùng góc chính diện. Chỉ sửa đoạn cổ tử cung.", 26, muted)
+    tx(57, 165, "Cùng góc chính diện. Mẫu mới bỏ bóng xanh.", 26, muted)
     for i, im in enumerate((a, b)):
         x = 56 + i*496
         d.rounded_rectangle((x, 223, x+471, 929), radius=28, fill="white", outline="#eadbdc", width=2)
-        tx(x+25, 251, ("V15 gốc", "Bản chuẩn mới")[i], 32, ink, True)
-        tx(x+25, 299, ("Giữ nguyên để dựng lại", "Dùng ngoài chuyển dạ")[i], 22, muted)
+        tx(x+25, 251, ("Mẫu trước", "Mẫu bỏ bóng xanh")[i], 32, ink, True)
+        tx(x+25, 299, ("Còn bóng trang trí", "Mẫu mặc định mới")[i], 22, muted)
         full = im.crop((26, 182, 334, 528))
         dst.paste(full, (x+82, 340), full)
         tx(x+29, 706, "CẬN CỔ TỬ CUNG", 17, pink, True)
@@ -104,8 +121,7 @@ def proof(a, b, meta, path):
                 d.ellipse((ax-4, ay-4, ax+4, ay+4), outline="white", width=2)
                 tx(bx+8, ay, label, 21, ink, True, anchor="lm")
         else:
-            tx(x+204, 806, "Đoạn nối", 23, muted, True)
-            tx(x+204, 837, "mở rộng", 23, muted, True)
+            tx(x+204, 806, "Có bóng xanh", 23, muted, True)
     tx(57, 967, "Khe hẹp vẫn thông; hình dạng lỗ ngoài thay đổi tùy người.", 26, ink, True)
     tx(57, 1013, "Hình dựng minh họa, không theo tỉ lệ lâm sàng.", 21, muted)
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -118,4 +134,4 @@ if __name__ == "__main__":
     args = p.parse_args()
     a, b, meta = test_components()
     if args.proof:
-        proof(a, b, meta, args.proof)
+        proof(nhom(RESTING).dung_goc(shadow=True), b, meta, args.proof)

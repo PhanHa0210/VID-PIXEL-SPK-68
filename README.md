@@ -24,7 +24,7 @@ Mở chính thư mục này làm workspace trong Codex rồi gửi chủ đề, 
 | Khán giả và nhân vật | [Audience Direction](audience-character-direction/SKILL.md) · [Character Design](character-design-pixel-art-y-khoa/SKILL.md) |
 | Lát cắt, sprite, font và hiệu ứng dùng lại | [Thư viện tài sản](tao-video-pixel-art-y-khoa/references/thu-vien-tai-san.md) |
 | Góc máy và âm thanh theo beat | [Camera](camera-shot-direction-pixel-art/SKILL.md) · [Rhythmic SFX](rhythmic-sfx-pixel-art/SKILL.md) |
-| Chữ, giải phẫu, tiếng và vùng che Reels/TikTok | [Kiểm thử](kiem-thu-video-pixel-art/SKILL.md) |
+| Chữ, giải phẫu, tiếng và vùng che Reels/TikTok | [PIX – kiểm thử bắt buộc](kiem-thu-video-pixel-art/SKILL.md) · [Chuẩn chữ](tao-video-pixel-art-y-khoa/references/chuan-chu-vid-px.md) |
 
 Các video ví dụ dự án nằm trong `tao-video-pixel-art-y-khoa/assets/`. Mẫu chính là bài vòng tránh thai, kèm ví dụ siêu âm, que thử thai, phôi làm tổ, thai ngoài tử cung, nhau thai và [Thai lớn lên khi vòng hết hạn V7](tao-video-pixel-art-y-khoa/references/mau-vong-het-han-v7.md). Giấy phép font đi cùng tệp font. Các công cụ bên ngoài được tải từ kho nguồn riêng.
 

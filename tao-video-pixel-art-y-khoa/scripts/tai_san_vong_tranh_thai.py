@@ -62,7 +62,7 @@ def background():
     return image
 
 
-def uterus_base():
+def uterus_base(*, shadow=True):
     """Draw the reference anatomy at native scale on transparent RGBA."""
     image = Image.new("RGBA", SIZE)
     draw = ImageDraw.Draw(image)
@@ -106,8 +106,9 @@ def uterus_base():
                    (289, 266, 258, 308, 232, 332), (217, 346, 222, 372, 218, 388),
                    (213, 406, 197, 414, 180, 407), (165, 414, 146, 409, 141, 392),
                    (134, 373, 142, 350, 126, 333), (102, 310, 80, 277, 86, 239))
-    shadow = [(x+4, y+5) for x, y in uterus]
-    draw.polygon(shadow, fill="#aec8bd")
+    if shadow:
+        shade = [(x+4, y+5) for x, y in uterus]
+        draw.polygon(shade, fill="#aec8bd")
     inner_shade = curve((145, 198), (210, 187, 259, 203, 264, 229),
                         (276, 279, 242, 316, 221, 336), (204, 353, 214, 379, 204, 397),
                         (191, 405, 181, 400, 179, 385), (156, 348, 166, 303, 145, 198))

@@ -58,11 +58,24 @@ def _bounds(y):
     raise ValueError("Hàng nằm ngoài vùng vẽ cổ tử cung.")
 
 
-def dung_goc():
+def _noi_mep_phai(im):
+    """Nối mượt mép ngoài phải ở đoạn tiếp giáp cổ tử cung–âm đạo."""
+    for y in range(361, 391):
+        limit = 221 if y <= 366 else 222 if y <= 371 else 223 if y <= 377 else 224
+        edge = max(x for x in range(210, 230) if im.getpixel((x,y))[3])
+        if edge > limit:
+            if im.getpixel((limit,y))[3]:
+                im.putpixel((limit,y),(87,53,80,255))
+            for x in range(limit+1,edge+1):
+                im.putpixel((x,y),(0,0,0,0))
+
+
+def dung_goc(*, shadow=False, smooth_edge=True):
     """Dựng biến thể từ đúng PNG gốc đã khóa checksum, không sửa nguồn."""
     source, _ = goc.mat_cat()
     if sha256(source.tobytes()).hexdigest() != SOURCE_RGBA_SHA256:
         raise RuntimeError("PNG giải phẫu V15 đã đổi; cần kiểm lại vùng chỉnh CTC.")
+    source = goc.dung_goc(shadow=shadow)
     im = source.copy()
     sx, sy, ex, ey = EDIT_BBOX
     for y in range(sy, ey):
@@ -84,6 +97,8 @@ def dung_goc():
                 # Một vài chấm 1px từ palette gốc; không thêm lưới/nhiễu dày.
                 tissue = (229, 153, 155, 255) if 388 <= y else tissue
             im.putpixel((x, y), tissue)
+    if not shadow and smooth_edge:
+        _noi_mep_phai(im)
     return im
 
 
@@ -125,7 +140,8 @@ def _main():
         "lumen_mask_png": "mat-na-long-am-dao-v15-360x640.png",
         "png_sha256": sha256(p.read_bytes()).hexdigest(),
         "rgba_sha256": sha256(im.tobytes()).hexdigest(),
-        "edit_bbox": EDIT_BBOX, "alpha_bbox": im.getbbox(), "anchors": dict(NEO),
+        "edit_bbox": EDIT_BBOX, "alpha_bbox": im.getbbox(),
+        "decorative_green_shadow": False, "smoothed_outer_right_junction": True, "anchors": dict(NEO),
         "size": SIZE, "scale": 1,
         "annotations_are_illustration_anchors_not_clinical_measurements": True,
     }

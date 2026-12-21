@@ -137,3 +137,9 @@ Xem thêm [mã dựng và âm thanh đã tối ưu](ma-dung-va-am-thanh-da-toi-u
 
 ### Thư viện âm tách lớp
 [Nhạc nền](../assets/thu-vien/nhac-nen/README.md) · [Sound effect đã dùng](../assets/thu-vien/sound-effect/README.md) · [Luồng chỉnh/mux mà không dựng hình](luong-am-thanh-vid-px.md).
+
+## Cập nhật đã duyệt 18–21/12
+
+- [Năm mẫu 18/12](../assets/thu-vien/mau-da-duyet-18-12/VID-PX-5-mau-18-12.md) kèm SVG và WAV rời.
+- [Mặt cắt nghỉ](mau-mat-cat-tu-cung-am-dao-nghi.md) mặc định: bỏ bóng xanh, sửa mép phải; bản V15 nguyên gốc giữ nguyên.
+- [Mosaic V12 bo tròn](../assets/thu-vien/mosaic-v12/README.md), lớp che trừu tượng đã chốt 21/12, không phải mẫu giải phẫu.

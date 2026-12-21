@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 64" shape-rendering="crispEdges">
+<g fill="none" stroke-linecap="square" stroke-linejoin="miter">
+<path id="mach-chinh" stroke="#AD4260" stroke-width="3" d="M16 10H28V16H38V22H46V31H55V39H62V49H68"/>
+<path id="mach-nhanh" stroke="#D1667A" stroke-width="2" d="M30 16V10H42V6H53 M39 23H26V28H16 M48 33H55V24H64V19H75 M59 39H50V42H43 M63 45H72V40H82"/>
+</g><circle id="neo-giot" cx="68" cy="49" r="2" fill="#CC475B"/>
+</svg>

@@ -3,12 +3,14 @@
 import argparse
 from functools import lru_cache, partial
 import json
+from hashlib import sha256
 import math
 from pathlib import Path
 import sys
 import unicodedata
 
 import numpy as np
+from fontTools.ttLib import TTFont
 from PIL import Image, ImageColor, ImageDraw, ImageFilter, ImageFont, ImageOps
 
 
@@ -230,6 +232,35 @@ def _plain_line(spans, line, font, grid, compose):
     return compose(combined, pieces, grid, (left, top))
 
 
+@lru_cache(maxsize=16)
+def _font_cmap(path, mtime_ns):
+    with TTFont(path, lazy=True) as font:
+        return frozenset(k for k,v in font.getBestCmap().items() if v not in (".notdef", None))
+
+
+def validate_glyphs(text, font_path=DEFAULT_FONT):
+    """Khóa glyph thật trước khi Pillow vẽ, không in ô vuông thay dấu."""
+    p=Path(font_path).resolve()
+    text=unicodedata.normalize("NFC",text)
+    cmap=_font_cmap(p,p.stat().st_mtime_ns)
+    missing=sorted({f"U+{ord(c):04X} {c}" for c in text if not c.isspace() and ord(c) not in cmap})
+    if missing:
+        raise ValueError(f"Font thiếu glyph: {', '.join(missing)}")
+    return text
+
+
+@lru_cache(maxsize=16)
+def _font_digest(path, mtime_ns):
+    return sha256(Path(path).read_bytes()).digest()
+
+
+def _require_nunito(font_path):
+    p=Path(font_path).resolve()
+    ref=DEFAULT_FONT.resolve()
+    if _font_digest(p,p.stat().st_mtime_ns)!=_font_digest(ref,ref.stat().st_mtime_ns):
+        raise ValueError("Preset VID-PX yêu cầu đúng tệp Nunito.ttf của repo.")
+
+
 def render_stamp(spans, *, size=88, grid=4, max_width=None, font_path=DEFAULT_FONT, weight=830,
                  outline=None, outline_pixels=None):
     """Return a transparent RGBA image and its (left, top) baseline offset.
@@ -250,6 +281,7 @@ def render_stamp(spans, *, size=88, grid=4, max_width=None, font_path=DEFAULT_FO
     if not line.strip() or "\n" in line or "\r" in line:
         raise ValueError("Mỗi lần gọi chỉ nhận một dòng chữ.")
     path = Path(font_path).resolve()
+    validate_glyphs(line, path)
     pixels = size // grid
     while True:
         fitted_weight = weight(pixels * grid) if callable(weight) else weight
@@ -371,6 +403,7 @@ def load_vong_tranh_thai_style():
 def render_vong_tranh_thai_label(text, *, role="label", size=None, max_width=None,
                                   style=None, plate=None, font_path=DEFAULT_FONT):
     """Return a tightly cropped PNG stamp on the 1080-wide master pixel grid."""
+    _require_nunito(font_path)
     typography = load_vong_tranh_thai_style()["typography"]
     settings = typography["roles"][role]
     size = settings["size"] if size is None else size

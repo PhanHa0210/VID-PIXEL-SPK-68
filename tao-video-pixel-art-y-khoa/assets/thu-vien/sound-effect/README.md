@@ -9,3 +9,7 @@
 - **Áp lực/rách/chảy:** [căng 1](thai-ngoai-tu-cung-v20/cang-thanh-1.wav), [căng 3](thai-ngoai-tu-cung-v20/cang-thanh-3.wav), [căng tới nhịp ngắt](thai-ngoai-tu-cung-v20/cang-gioi-han.wav), [POP rách](thai-ngoai-tu-cung-v20/pop-rach.wav), [tia bắn](thai-ngoai-tu-cung-v20/tia-ban.wav), [dòng rỉ](thai-ngoai-tu-cung-v20/dong-ri.wav), [giọt chạm vũng](thai-ngoai-tu-cung-v20/giot-cham-vung-mau.wav).
 
 Các biến thể còn lại nằm trong [mã phối đúng V20](../../../examples/ma-dung-da-luu/thai-ngoai-tu-cung-v20/audio.py), chỉnh được từng ID; chưa đóng mỗi biến thể thành một WAV. Các tiếng tổng hợp trong gói này không có nhạc hoặc âm thu của bên thứ ba. Xem [luồng âm tách lớp](../../../references/luong-am-thanh-vid-px.md).
+
+## Mẫu 18/12 đã duyệt
+
+[Pop xốp](../mau-da-duyet-18-12/audio/pop-xop.wav) · [Giấy quẫy](../mau-da-duyet-18-12/audio/giay-quay.wav) · [Giọt rơi](../mau-da-duyet-18-12/audio/giot-roi.wav). Foley tổng hợp, tách khỏi nhạc nền. Xem [mốc và cách dùng](../mau-da-duyet-18-12/VID-PX-5-mau-18-12.md).
