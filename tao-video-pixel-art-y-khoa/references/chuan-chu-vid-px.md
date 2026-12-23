@@ -22,6 +22,25 @@ Phạm vi: video pixel y khoa dọc. Dùng cùng preset Vòng tránh thai và đ
 - Đo hộp **từ ảnh chữ thực** gồm dấu, viền và nền thẻ. Lề ngang mặc định 15%: x=162–918 ở master, x=54–306 ở 360. Đây là giới hạn đầu tiên, chưa thay được lớp che Reels/TikTok. Chừa khoảng giữa hai cụm, ưu tiên dời hoặc rút câu thay vì thu nhỏ; không làm hình chính đổi đường chuyển động để nhường chỗ cho nhãn.
 - Tắt một lớp chữ nếu nó chỉ lặp điều hình vừa cho thấy. Cho nhãn hiện lúc người xem cần định danh vật, không hiện trước hoặc biến mất trước khi camera tới đích. Giữ nhãn đứng yên khi tua/zoom, trừ khi vị trí mới là chủ ý và đã soi chuyển cảnh.
 
+### Chú thích bám chuyển động
+- Khi cần gọi tên một vật đang đi (ví dụ hạt GDF15 trong dòng minh họa máu mẹ), chọn **đúng ID/vật dẫn đầu**; sau mỗi frame tính đầu dây từ tọa độ vật sau camera, không lấy tâm cả cụm, không chuyển sang hạt khác hoặc để dây đứng lại. Giữ chữ cố định ở khoảng trống, đường nối mảnh và không dính glyph. Nếu vật qua ranh giới an toàn, đổi neo camera hợp lý hoặc dời nhãn có chủ đích, không đặt thêm dây cho cùng một vật.
+- Kiểm đầu/giữa/cuối đường đi và tại lần zoom cao nhất, cả đoạn chờ ra kết quả. Nhãn giữ đủ lâu để định danh, tắt đúng lúc vật tới đích hoặc đổi vai trò.
+
+### Mẫu tham chiếu: Bao cao su mắc lại V8–V10
+
+Dùng khi cần title dày, dễ thấy trên điện thoại. Đây là **mẫu tựa của một bài**, không ép mọi video dùng đúng cỡ/vị trí này. [Preset dựng được](../scripts/chu_pixel_bcs_v10.py) dùng tệp Nunito và lưới chữ 2 px sau camera, không thay mặc định của các mẫu khác.
+
+| Vai trò | Thông số master 1080×1920 (cỡ khởi điểm trước khi fit ngang) |
+| --- | --- |
+| **BAO CAO SU** | Nunito Black **900**, cỡ **88 px**, vàng #FFDC70, thẻ đặc #141319, viền chữ đen **4 px**; thẻ padding 21×9 px, bo 12 px. |
+| **MẮC LẠI THÌ LÀM SAO?** | Nunito ExtraBold **850**, cỡ **69 px**, trắng viền đen **4 px**, không thẻ. |
+| Sub giải thích | Nunito **790**, cỡ thường **63–73 px**, trắng viền đen **3 px**; ghi chú phụ **53–58 px** theo độ dài. |
+| Chú thích | Nunito **750**, cỡ **58–60 px** ở bài này, chữ đen viền trắng **3 px**. Dây mảnh tới đúng mô, chữ đứng yên sau camera. |
+
+- Tiêu đề có thể đặt câu hỏi. **Sub giải thích trả lời bằng thông tin trực tiếp, không đặt câu hỏi tu từ.** Ngắt theo nghĩa và theo nhịp, giữ đủ đọc. Ví dụ: “Không lấy được bao / Cần đi khám sớm”. Tách nội dung chính và dòng ghi chú theo đúng vai trò, không nhét một câu dài.
+- Chỉ chú thích khi người xem cần tên hoặc vị trí. Trong bài này gọi đúng **“Thành âm đạo”** và để điểm chỉ bám thành; không ghi **“Nếp gấp”** khi đang nói toàn bộ thành, không thêm nhãn **“Tinh trùng”** khi chuyển động đã đủ nhận ra. Đây là ví dụ lựa chọn nội dung nhãn, không cấm hai từ trong ngữ cảnh khác.
+- Bài này ghép title ở y **429 / 540 px**, tâm x **495 px**; khung chữ sau khi tính viền/thẻ nằm trong x **162–825**, y **425–1150** để chừa cột nút. Đây là khung an toàn riêng của bài, không thay quy tắc phải kiểm overlay nơi đăng. Giữ bìa **2,2 s**; hai phần cuối **2,4 s / 3,8 s**. So chính MP4 ở 360 px, đọc dấu và hết câu rồi mới chuyển cảnh.
+
 ## 3. Hai lượt duyệt, có lỗi thì không xuất/gửi
 
 **Trước full render:** đọc lại chữ với kịch bản và nguồn; kiểm cmap của đúng font; xem khung bìa, các mốc, khung đông chữ nhất và cận nhất ở 360×640. So thứ bậc: nhìn ra cụm khóa đầu tiên, đọc được mốc trong một lượt, đường chỉ không che hành động, không bị cột nút hoặc caption chồng. Duyệt dáng và tỷ lệ khi tắt chữ để không dùng nhãn cứu hình.

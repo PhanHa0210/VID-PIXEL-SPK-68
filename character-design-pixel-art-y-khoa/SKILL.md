@@ -22,6 +22,8 @@ Dùng [Audience & Character Direction](../audience-character-direction/SKILL.md)
 
 ## Kiểm bắt buộc
 
+Trước motion, áp dụng [cổng chuẩn hình](../tao-video-pixel-art-y-khoa/references/chuan-hinh-truoc-dien-hoat.md). Chốt silhouette, giải phẫu, khớp, tỷ lệ và điểm tì ở mỗi dáng chính trên ảnh tĩnh, cả ở khung toàn và zoom cận. Không kéo giãn một cel để giả cử động. Nếu phần phụ không cần kể chuyện và hình khó chuẩn, crop theo mục tiêu diễn biến; không thêm chi thể chỉ để lấp khung. Kiểm cả chủ thể và điểm tiếp xúc trong vùng social-safe sau crop. Với biểu cảm có nguyên nhân rõ (ngửi mùi, đau, buồn nôn), vẽ các pose phân biệt được nguyên nhân–phản ứng–hậu quả, kiểm không nhầm với phản xạ khác khi tắt tiếng.
+
 - [ ] Bản 1× có viền pixel sắc, nhóm bóng đọc được, khuôn mặt tự nhiên và tỷ lệ trưởng thành.
 - [ ] Hai góc nghiêng và góc 3/4 khớp đường mắt, tai, cằm, cổ và vai. Các khung chính giữ nhất quán mặt, kiểu tóc và vóc dáng.
 - [ ] Tay, khớp và điểm tiếp xúc đúng ở tư thế khó nhất. Lớp che của ngón, đồ vật và cơ thể đọc được ở 360 × 640.

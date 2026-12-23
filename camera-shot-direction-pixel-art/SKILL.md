@@ -11,6 +11,8 @@ Dùng [Vòng tránh thai hoạt động thế nào?](../tao-video-pixel-art-y-kh
 
 ## Từ nội dung tới shot list
 
+Trước khi khóa cỡ cảnh, đặt overlay vùng che social tại khung đầu, đỉnh và cuối mỗi zoom/lắc: kiểm biên mặt/chủ thể, đạo cụ, hành động, điểm tiếp xúc hoặc vật được theo dõi. Nếu dáng dưới không phục vụ câu chuyện, crop ở cỡ cảnh hợp lý, giữ điểm tựa và phối cảnh tự nhiên. Không thu nhỏ toàn cảnh vào một ô để né UI; ưu tiên đổi neo, lia hoặc bố trí các lớp. Với bối cảnh mới, đối chiếu vị trí camera và phối cảnh tại [cổng chuẩn hình](../tao-video-pixel-art-y-khoa/references/chuan-hinh-truoc-dien-hoat.md).
+
 1. Viết câu hỏi và chuỗi hành động người xem phải theo được. Chọn mốc giải phẫu, vật nối, khoảng nhìn và chiều trên màn hình trước khi chuyển cỡ cảnh. Ghi định hướng ở khung đầu và sau mỗi lần nhìn gần hơn.
 2. Tự chọn góc và cỡ theo thông tin cần lộ. Dùng trung cảnh nghiêng để thấy người, dụng cụ và điểm tì cùng lúc. Dùng cận ngang hoặc lát cắt khi cần phân biệt hai lớp mô. Dùng macro khi cùng một chi tiết còn quá nhỏ. Khóa máy khi hình có đủ chuyển động hoặc cần so sánh đồng thời. [Cách chọn góc, góc nhìn và chuyển cảnh](references/cach-chon-goc.md)
 3. Trước khi render, lập các cảnh liên tiếp với mục đích, đối tượng, cỡ cảnh, góc nhìn, điểm neo, điều cần giữ, khung vào, khung ra, mốc hành động và preset. Một chuyển động máy chính trong mỗi cảnh. Một điểm dừng được xác định theo hành động giúp người xem theo kịp. [Bảng phân cảnh siêu âm](examples/sieu-am-v08/phan-canh.md)

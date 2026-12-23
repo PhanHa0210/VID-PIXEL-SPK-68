@@ -21,3 +21,10 @@ python -B audio.py /tmp/mix-v20 --settings /tmp/chinh-am.json --buses \
 ```
 
 1,26 là mức vào Foley xấp xỉ +2 dB trước làm mềm/giới hạn đỉnh, không hứa +2 dB tuyệt đối ở toàn đoạn. Kiểm clip ở đoạn có tiếng chỉnh và so hash H264; không đặt preset của bài này làm mặc định chung. Mã tương thích timeline V20, các bài khác có thể tái dùng stem/tiếng hoặc áp cấu trúc tách hai bus với mốc riêng.
+
+
+## Đổi seed/tempo theo yêu cầu — ví dụ Nghén 22/12/2026
+- Khi chỉ đổi seed, key hay stem gain ở cùng tempo, tái tạo đúng manifest cho seed yêu cầu, giữ stem SFX độc lập, cue & nguyên bitstream hình. Đối chiếu hash luồng H.264 trước/sau remux. Không gắn nhãn seed mới lên nhạc khác hay chỉ đổi cao độ/mức âm.
+- Khi người dùng đổi BPM, quy đổi mốc hình và tiếng theo cùng tỷ số tempo (142→150 là 150/142; 30fps: frame đích = round(frame nguồn × 142/150)). Giữ pitch nếu đổi nhịp không phải đổi key; tốt nhất sinh BGM trực tiếp tại BPM và key yêu cầu, retime riêng SFX nếu cần. Kiểm số khung, duration, cue sample và AAC thực tế; không speed riêng nhạc làm lệch hình.
+- Mỗi lớp SFX mới phải có hành động hoặc thay đổi hình phù hợp. Kiểm tiếng đáp trên phách lẻ theo chuyển động, ưu tiên rõ nhịp và loại âm hợp vật liệu. Kiểm true peak / loudness sau AAC; nêu rõ nếu chưa nghe phát liên tục.
+- [Adventure G seed 537474 / 150 BPM](../assets/thu-vien/nhac-nen/README.md#adventure-g--537474--150-bpm-tham-khảo-nghén): preset tham khảo, không thay mặc định 142 BPM hay mọi bài khác. Tỷ lệ stem lead 43%, harmony 35%, bass 40%, drums 35%, không duck; chỉ là mức phối của bài đã thử, giữ khả năng chỉnh độc lập.

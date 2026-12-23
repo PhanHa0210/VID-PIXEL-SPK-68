@@ -11,6 +11,8 @@ Dùng **MP4 vừa xuất**, kịch bản đã chốt, timeline và các stem/bá
 
 ## Hình ảnh
 
+- [ ] Đối chiếu bảng kiểm hình tĩnh ở [cổng chuẩn hình](../tao-video-pixel-art-y-khoa/references/chuan-hinh-truoc-dien-hoat.md), đặc biệt asset mới và tư thế khó. Nếu chưa có bằng chứng hoặc hình không đạt, chặn xuất; technical decode không thay cho duyệt hình. Với bối cảnh mới, kiểm phối cảnh tại vị trí camera và vật che, không chỉ chất liệu hoặc màu; đánh dấu riêng nếu hình tham chiếu chưa đạt góc nhìn. Phủ overlay social lên cả hoạt ảnh chủ đạo, không chỉ chữ.
+
 - [ ] Đối chiếu với [Audience & Character Direction](../audience-character-direction/SKILL.md). Kiểm tình huống mở và câu chữ phù hợp khán giả. Nếu có nhân vật, so bìa, tư thế khó nhất và khung cận ở 360 × 640 để kiểm nét người Việt, tỷ lệ trưởng thành, tóc và quần áo nhất quán, biểu cảm tự nhiên và bối cảnh đúng công năng.
 - [ ] Với cảnh có người, kiểm riêng các khung trước, tại và sau điểm tiếp xúc. So dáng, mắt, các cụm bóng và lớp che giữa tay với đạo cụ theo [Character Design cho Pixel Art y khoa](../character-design-pixel-art-y-khoa/SKILL.md).
 - [ ] Xem trọn một lượt tắt tiếng ở 360 × 640. Nhận ra hiện tượng ở đầu, hiểu nguyên nhân–kết quả qua hình và thấy kết quả ở cuối. Ở các cảnh so sánh, kiểm điểm xuất phát, góc, tỷ lệ và thứ tự chuyển động giữa hai bên. Xem kết quả đủ lâu để phân biệt, ví dụ nhìn thấy vật bơi ra khỏi cửa ống, trong khi nhóm đối chiếu còn nằm trong ống.

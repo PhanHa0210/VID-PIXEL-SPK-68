@@ -1,0 +1,25 @@
+{
+  "seed": 537474,
+  "mood": "adventure",
+  "key": "G",
+  "scale": "major",
+  "bpm": 150,
+  "bars": 16,
+  "sample_rate_hz": 48000,
+  "stem_gains": {
+    "pulse1_lead": 0.43,
+    "pulse2_harmony": 0.35,
+    "triangle_bass": 0.4,
+    "noise_drums": 0.35
+  },
+  "duck_db": 0,
+  "bgm_rms_db": -22.8,
+  "scope": "Tham khảo bài Nghén 22/12/2026. Không phải mặc định cho video khác.",
+  "sha256": {
+    "chip_adventure_G_537474.mid": "deca24e9a54ba0352882224c6715f054b10083e67112334cae8c19d04acf98c1",
+    "chip_adventure_G_537474_noise_drums.flac": "1950125b024f52dca1b5a0b95505ff8b00411979a5b01074a56f4379c7083317",
+    "chip_adventure_G_537474_pulse1_lead.flac": "e6e499d17f2bd97b13fec343bddfe10aed252a7b6d5e583e5c9ccea0f3ead54d",
+    "chip_adventure_G_537474_pulse2_harmony.flac": "4bb93806e83b91533d76b4efcba53c707b829c1d3840b0432e4b78e8d9151772",
+    "chip_adventure_G_537474_triangle_bass.flac": "70cabad0daba5ee5129c9da2eed31b0cb3c1d01bb90cba00f2754e3148524402"
+  }
+}

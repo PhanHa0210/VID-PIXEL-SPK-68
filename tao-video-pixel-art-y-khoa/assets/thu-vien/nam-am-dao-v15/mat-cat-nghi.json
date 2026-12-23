@@ -4,23 +4,16 @@
   "base_png": "mat-cat-tu-cung-am-dao-v15-360x640.png",
   "base_rgba_sha256": "f6b0dfc448b34280bb2e9977ca62827ebe79e352cfaf93d5d514893fad7bf2fc",
   "anatomy_png": "mat-cat-tu-cung-am-dao-nghi-360x640.png",
-  "lumen_mask_png": "mat-na-long-am-dao-v15-360x640.png",
-  "png_sha256": "24533b6ef8330c3ae1ead6780b4e8364153ace4792de96882544b040691c1a12",
-  "rgba_sha256": "6dea26a4629fd2bb8d1db0c960c15887e39b797aff1155cd455af012a0d07008",
-  "edit_bbox": [
-    173,
-    354,
-    190,
-    415
-  ],
+  "lumen_mask_png": "mat-cat-nghi-v6/mask-am-dao-v6.png",
+  "png_sha256": "88988ab8323f246083e264db10268e07a2b632c2a1fc7980a04dcb2f61c4b3f9",
+  "rgba_sha256": "11cac453c0a52b6d614e733c6a42f3235d0307166b112d9ad02ab9e004862f1c",
   "alpha_bbox": [
     27,
     182,
     334,
-    528
+    532
   ],
   "decorative_green_shadow": false,
-  "smoothed_outer_right_junction": true,
   "anchors": {
     "day_tu_cung": [
       180,
@@ -31,24 +24,24 @@
       270
     ],
     "co_tu_cung": [
-      180,
-      392
+      166,
+      397
     ],
     "lo_ngoai_co_tu_cung": [
       180,
-      413
+      408
     ],
     "am_dao_dau_ong": [
       180,
-      423
+      426
     ],
     "am_dao_giua_ong": [
       180,
-      467
+      463
     ],
     "cua_am_dao": [
       180,
-      521
+      525
     ],
     "ben_ngoai_am_dao": [
       180,
@@ -79,12 +72,40 @@
       261
     ],
     "lo_trong_co_tu_cung": [
-      179,
-      380
+      180,
+      378
     ],
     "ong_co_tu_cung": [
-      179,
-      393
+      180,
+      392
+    ],
+    "kenh_ctc": [
+      180,
+      392
+    ],
+    "lo_ngoai_ctc": [
+      180,
+      408
+    ],
+    "vom_trai": [
+      153,
+      397
+    ],
+    "vom_phai": [
+      206,
+      399
+    ],
+    "nep_am_dao_trai": [
+      157,
+      461
+    ],
+    "nep_am_dao_phai": [
+      209,
+      467
+    ],
+    "long_am_dao": [
+      180,
+      463
     ]
   },
   "size": [
@@ -92,5 +113,53 @@
     640
   ],
   "scale": 1,
-  "annotations_are_illustration_anchors_not_clinical_measurements": true
+  "annotations_are_illustration_anchors_not_clinical_measurements": true,
+  "revision": "v6-da-duyet-20261223",
+  "based_on": "V3 Bao cao su mắc lại, 907 pixel sửa hai vùng",
+  "source_approval": {
+    "approved_asset": "mat-cat-tu-cung-am-dao-nghi-360x640.png",
+    "approved_source_bundle": "mat-cat-nghi-v6/nguon-editable-v6.zip"
+  },
+  "edit_bbox_v6": [
+    145,
+    404,
+    219,
+    512
+  ],
+  "backed_up_resting_v19": {
+    "archive": "luu-tru/mat-cat-nghi-20261219",
+    "png_sha256": "24533b6ef8330c3ae1ead6780b4e8364153ace4792de96882544b040691c1a12"
+  },
+  "external_os_width_sample": {
+    "reference_row": 408,
+    "before": 7,
+    "after": 5
+  },
+  "reference_urls": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
+    "https://training.seer.cancer.gov/cervical-uterine/anatomy/"
+  ],
+  "layer_order": [
+    "mat-cat-nghi-v6/lop-mo-v6.png",
+    "mat-cat-nghi-v6/lop-long-v6.png",
+    "mat-cat-nghi-v6/lop-nep-thanh-am-dao-v6.png"
+  ],
+  "masks": {
+    "am_dao": "mat-cat-nghi-v6/mask-am-dao-v6.png",
+    "kenh_ctc": "mat-cat-nghi-v6/mask-kenh-ctc-v6.png",
+    "buong_tu_cung": "mat-cat-nghi-v6/mask-buong-tu-cung-v6.png",
+    "thong_ctc_ad": "mat-cat-nghi-v6/mask-thong-ctc-ad-v6.png",
+    "tong": "mat-cat-nghi-v6/mask-tong-v6.png"
+  },
+  "asset_sha256": {
+    "mat-cat-nghi-v6/mask-kenh-ctc-v6.png": "51d0c95b6cf8229b1cf35643b9ead8e49ff206b7331a00c2ab80a6dfe097c04d",
+    "mat-cat-nghi-v6/mask-tong-v6.png": "2d57e40c9811f50796ae53767fe70099a04619e3e0782fdb5e31ee459d5c4e28",
+    "mat-cat-nghi-v6/mask-thong-ctc-ad-v6.png": "edd5c33b2f40aed44d316ae017575745073f352f313c1aee5827592c336c8be6",
+    "mat-cat-nghi-v6/mask-am-dao-v6.png": "6d0765b3b312891120854aef7c956e90a529e385407557fe5ad66b24ccd10c3a",
+    "mat-cat-nghi-v6/lop-long-v6.png": "91230b17831e3db288eb041f150a5f18660dbc31cf02e2311b82201d882abc3e",
+    "mat-cat-nghi-v6/lop-nep-thanh-am-dao-v6.png": "6238e5307edd2e6f7d780f1cb7b6dc61cf7e8144c19bd47ed0fd9b377ad45f90",
+    "mat-cat-nghi-v6/doi-chieu-v3-v6.png": "32b3423d582d6cb7c01d2034b2af680f11bda5a55db2e26758b818a4d1fc1797",
+    "mat-cat-nghi-v6/mask-buong-tu-cung-v6.png": "cb1d58fa7530d0df12bd5799c253bb37a18cee7429408e2988f8d8d6c5eb21f4",
+    "mat-cat-nghi-v6/lop-mo-v6.png": "0349e52b92abeaeed94deda284c7e78a4d988fbd2eda1114ff50fff38b81b0d2"
+  }
 }
