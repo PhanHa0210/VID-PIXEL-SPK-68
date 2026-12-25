@@ -46,6 +46,8 @@ Dùng [Cách tinh trùng gặp trứng V11](references/mau-tinh-trung-gap-trung-
 - So bản đầy đủ có tiếng, rồi xem từng khung quanh cú chạm, mở mặt cắt, tua hoặc đổi trạng thái bằng [soi-khung-hinh.py](scripts/soi-khung-hinh.py). Ghi chuyển động, lớp che và điểm âm thanh rơi. Đối chiếu bìa, cỡ chữ và vùng đăng với [mẫu vòng tránh thai](references/mau-vong-tranh-thai.md#hình-bìa-và-chữ).
 - Xác minh thông tin và quan hệ giải phẫu bằng nguồn y khoa phù hợp trước khi vẽ. Nếu dùng tuần thai hoặc dòng thời gian giả định, ghi rõ đây là minh họa. Chọn một cơ chế, một dấu mốc nhìn thấy được ở đầu và một thay đổi đủ rõ để làm câu chốt.
 
+Với nhân vật chủ đạo, tạo hình/giải phẫu mới hoặc lỗi hình lặp, khóa [mẫu nhìn thấy và hồ sơ bằng chứng](references/cong-tham-chieu-va-bang-chung.md) trước full render: nguồn thực đóng băng, so cạnh frame hero từ renderer, wide/cận/360 UI và bảng pose khi có người. Không lấy sprite kỹ thuật hoặc file chưa chốt làm mẫu thay thế. Kiểm thực tế lại trên MP4 ở bước PIX.
+
 Áp dụng [quy chuẩn hình, hiệu ứng và âm thanh](references/quy-chuan-hinh-va-nhip.md) để chọn kiểu zoom, giữ bố cục chữ và đặt tiếng động cùng số khung với hình.
 
 Khi cần chọn góc, thiết kế một cú bám theo đường dẫn hoặc khớp hai cảnh, dùng skill bổ trợ [Camera & Shot Direction](../camera-shot-direction-pixel-art/SKILL.md) nếu đã cài. Lập shot list và xuất timeline dùng chung trước khi dựng. Giữ quy trình vẽ và phối âm của bộ này khi áp dụng camera.

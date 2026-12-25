@@ -1,0 +1,162 @@
+{
+  "technical": {
+    "sha256": "5a0224cc6faabb7073a9630ac976a83f417f2ac8669a60909fdfa97761a54a70",
+    "format": "1080x1920 H264 AAC 30fps faststart",
+    "decode": "pass",
+    "duration": 19.2,
+    "frames": "576"
+  },
+  "audio": {
+    "existing_material_only": true,
+    "cue_layers": 73,
+    "corr": 0.9993677934928497,
+    "lufs": -17.7,
+    "dBTP": -5.4,
+    "gains": [
+      0.25,
+      0.3,
+      0.35,
+      0.3
+    ],
+    "no_duck": true,
+    "V3_reference_normalization_exact_other_stem_gains_unchanged": true,
+    "sfx_trim": 1.0,
+    "V6_BGM_exact_and_SFX_f65_onward_exact": true,
+    "V7_AAC_bit_exact": true
+  },
+  "visual": {
+    "source_V6_exact": true,
+    "V13_canonical_sperm_code_exact": true,
+    "all_5184_centers_in_actual_lumen_masks": true,
+    "early_exit_frames": [
+      108,
+      120,
+      132,
+      144
+    ],
+    "same_ids_tracked": true,
+    "four_vaginal_tail_phases_and_body_positions_frozen_264_to_288": true,
+    "one_vaginal_weak_tail_continues": true,
+    "four_upper_individual_stop_frames": [
+      468,
+      492,
+      504,
+      516
+    ],
+    "monotonic_upper_camera_f408_to_end": true,
+    "all_text_layouts_pass": true,
+    "opener_cells_preexisting_and_AD_mask": true,
+    "two_upward_launch_groups": [
+      12,
+      24
+    ],
+    "leader_points_ctc_tissue_and_uterine_cavity_verified": true,
+    "day_HUD_separate_from_conclusion": true,
+    "BG_id": "BG07",
+    "BG_git_blob": "ca0c3f30f1e4171c21dba7ee2a4fb5fc9d07f794",
+    "BG_sha256": "dd36e5a633057aeb4c3d151b5863f7ec263d37405f8eab0e32080f7ba8160c57",
+    "title": "TINH TRÙNG / SỐNG ĐƯỢC BAO LÂU?",
+    "title_stable_frames": 60,
+    "single_anchored_zoom_frames": [
+      66,
+      96
+    ],
+    "decoded_phone_frames_manually_inspected": true,
+    "opener_two_upward_group_motility_accents": [
+      12,
+      24
+    ],
+    "lower_result": "SAU VÀI GIỜ / Nhiều tinh trùng ngừng di động",
+    "upper_label": [
+      372,
+      395
+    ],
+    "upper_breath": [
+      396,
+      407
+    ],
+    "day_HUD": [
+      408,
+      527
+    ],
+    "upper_result": [
+      528,
+      575
+    ],
+    "end_camera_scale": [
+      2.45,
+      3.35
+    ]
+  },
+  "clinical_scope": "After a few hours in vaginal illustration as reduced/stopped motility for many, not a guarantee of death or contraception. 3–5 days may be possible in cervix/uterus/tubes under favorable conditions, not in vagina. Four designated sperm took the connected route early; illustrative individual gradual fading and distinct cessation days 3–5, no universal death deadline or viability test. Sizes illustrative.",
+  "clinical_sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7401356/",
+    "https://pubmed.ncbi.nlm.nih.gov/397707/",
+    "https://pubmed.ncbi.nlm.nih.gov/47815/",
+    "https://crh.ucsf.edu/about-fertility/conception/",
+    "https://www.mayoclinic.org/healthy-lifestyle/getting-pregnant/expert-answers/pregnancy/faq-20058504"
+  ],
+  "checked_frames": [
+    0,
+    12,
+    24,
+    36,
+    48,
+    59,
+    60,
+    66,
+    72,
+    78,
+    90,
+    96,
+    108,
+    114,
+    118,
+    120,
+    126,
+    132,
+    138,
+    144,
+    155,
+    156,
+    168,
+    180,
+    192,
+    204,
+    216,
+    228,
+    240,
+    252,
+    264,
+    275,
+    288,
+    300,
+    306,
+    312,
+    324,
+    332,
+    336,
+    348,
+    360,
+    372,
+    384,
+    396,
+    408,
+    420,
+    432,
+    444,
+    456,
+    468,
+    480,
+    492,
+    504,
+    516,
+    528,
+    540,
+    552,
+    564,
+    575
+  ],
+  "full_decode": true,
+  "status": "Actual decoded phone-size sample frames and source geometry/audio checks. No real-time continuous playback or listening tool, do not mark subjective playback checks complete."
+}

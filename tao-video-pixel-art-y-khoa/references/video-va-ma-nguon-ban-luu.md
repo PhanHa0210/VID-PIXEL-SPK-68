@@ -1,10 +1,20 @@
-# Video và mã nguồn đã lưu · 17–23/12/2026
+# Video và mã nguồn đã lưu · từ 17/12/2026
 
 Tra theo **đúng phiên bản**. MP4 bản giao lưu ở Library, cùng mã dựng tổng (ZIP riêng, hoặc bản lưu độc lập trong Git) nếu kiểm được. Không cần tách từng chi tiết; chỉ đưa vào kho mẫu mặc định khi người dùng duyệt riêng. Không thay vai trò của [mã dựng và âm thanh đã tối ưu](ma-dung-va-am-thanh-da-toi-uu.md) cho các bài cũ.
 
 **Phân loại:** có cặp nếu tìm và đối chiếu được MP4 với mã đúng bản. “Chưa xác minh mã tổng” không khẳng định bản nguồn chưa từng tồn tại. Ngày theo giờ Việt Nam. Chỉ giữ bản cuối/mới nhất liên quan; bản Nghén V21 là tạm. Các đề đã tạm gác hoặc chưa qua duyệt (ví dụ bản ngón tay, khí hư riêng cho thai kỳ, que thử một vạch đang tạm dừng) không thêm làm mẫu tại đây.
 
 ## Có cả video và mã nguồn
+
+### Tinh trùng sống được bao lâu? · 24–25/12
+V8 đã được anh duyệt. Bản dựng cuối và mã tổng đã đối chiếu SHA; chỉ dùng bài này làm tham chiếu nhịp/đường đi đúng ngữ cảnh, không ghi đè asset mặc định hoặc lưu V1–V7 làm mẫu. Tách tên vị trí, HUD thời gian và kết quả để hình thở; giữ thuần cơ chế mô phỏng.
+
+- MP4: `VID-PX-Tinh-Trung-Song-Bao-Nhieu-Ngay-Trong-Am-Dao-V8-1080p.mp4` (19,2 s; 576f; H264/AAC 1080×1920 @ 30). SHA-256 `5a0224cc6faabb7073a9630ac976a83f417f2ac8669a60909fdfa97761a54a70`.
+- Mã tổng: [README và renderer V8](../examples/ma-dung-da-luu/tinh-trung-song-v8/README.md) trong repo; bản lưu độc lập `VID-PX-Tinh-Trung-Song-V8-Checkpoint.zip`. SHA-256 `6cb8c2bceed22f1e4c24c45d5c75a0a2a51efdeeef3a8d0a638c72e21babad28`. Có README/lệnh dựng, render.py, mix_existing.py, timeline, lớp TC–CTC–ÂĐ, mã động TT V13, BG07, Nunito, component tua, stem/SFX đã có, proof và PIX QA. Repo lưu code, timeline và bằng chứng tĩnh; materialize dependency kiểm SHA từ tài sản canonical có sẵn. Không đính lại MP4/ZIP, stem hoặc WAV trùng vào Git.
+- Proof: `VID-PX-Tinh-Trung-Song-V8-Decoded-360.png` (ảnh từ MP4 giao).
+- Tối ưu rút ra: cho nhóm chủ thể đã ở đúng vùng giải phẫu có **hai nhịp vận động** ngắn, giữ title rồi khóa và **một** push-in mượt. Nhãn “Trong âm đạo” trước; “Một số đã vượt qua”/CTC khi chuyển bám nhóm đã đi qua rồi “Trong tử cung”. Cất nhãn vị trí trước HUD ngày, tắt HUD trước kết quả lớn; không đè chữ lên mục đang theo dõi. Từng cá thể ngừng/quẫy yếu lệch nhịp; camera cuối tăng cận và giữ, không kéo lùi nếu làm mất đích/nhịp. Đây là lựa chọn có chủ đích, không bắt buộc hai cụm/bốn cá thể cho bài khác.
+- Giới hạn khoa học: “Sau vài giờ” nhiều TT giảm/ngừng di động trong âm đạo, không phải mọi TT chết hay tránh thai an toàn; “Có thể sống 3–5 ngày” ở đường sinh dục sâu hơn khi thuận lợi, không phải đúng hạn mọi TT chết. Motion stop là minh họa giảm di động, không xác định khả năng sống. Không biến số nhóm/mốc nhịp thành thống kê sinh học.
+- Bản phối riêng của bài: Adventure G 537474, 150 BPM, 25/30/35/30 (lead/harmony/bass/drums), no duck; 73 lớp cue từ file WAV có sẵn. Không quy thành preset bắt buộc. Rebuild theo README bằng audio hiện có; bản giao giữ nguyên AAC V7. PIX kiểm 5.184 vị trí tâm trong mask, nhiều khung đã đọc ở cỡ 360, HUD/sub, camera tăng dần, decode đầy đủ; không xác nhận đã nghe/phát liên tục thời gian thực.
 
 ### Bao cao su mắc lại · 23/12
 Bản cuối hiện hành; chưa biến cả clip thành mẫu mặc định. Cùng một góc cận từ kích ứng sang giả định tinh dịch tràn; không lùi rồi zoom lại. Sub trực tiếp. Có renderer, lớp vẽ, timeline, nhạc/SFX và QA.

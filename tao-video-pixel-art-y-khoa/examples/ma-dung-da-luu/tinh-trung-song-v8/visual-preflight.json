@@ -1,0 +1,146 @@
+{
+  "reference": {
+    "approval": "user-approved",
+    "title": "BCS V11 + original V13 sperm drawing and V6 uterine template",
+    "version": "BCS V11 exact source and reference proof",
+    "locator": "BCS V11 preflight f315; exact sperm renderer source and exact masks",
+    "file": {
+      "path": "source/ref-bcs-v11.png",
+      "sha256": "c9644ce8ea5e88da4f735cd86653bdcf18874c000de96758362087100e0d4e24"
+    }
+  },
+  "has_character": false,
+  "assets": [
+    {
+      "role": "background",
+      "version": "BG07 exact canonical Git blob ca0c3f30f1e4171c21dba7ee2a4fb5fc9d07f794",
+      "mode": "exact",
+      "actual": {
+        "path": "source/BG07.png",
+        "sha256": "dd36e5a633057aeb4c3d151b5863f7ec263d37405f8eab0e32080f7ba8160c57"
+      },
+      "base": {
+        "path": "source/BG07.png",
+        "sha256": "dd36e5a633057aeb4c3d151b5863f7ec263d37405f8eab0e32080f7ba8160c57"
+      }
+    },
+    {
+      "role": "anatomy-v6",
+      "version": "actual previous approved component (source unchanged)",
+      "mode": "exact",
+      "actual": {
+        "path": "source/anatomy/mat-cat-tc-ctc-ad-v6.png",
+        "sha256": "88988ab8323f246083e264db10268e07a2b632c2a1fc7980a04dcb2f61c4b3f9"
+      },
+      "base": {
+        "path": "source/anatomy/mat-cat-tc-ctc-ad-v6.png",
+        "sha256": "88988ab8323f246083e264db10268e07a2b632c2a1fc7980a04dcb2f61c4b3f9"
+      }
+    },
+    {
+      "role": "vaginal-mask",
+      "version": "actual previous approved component (source unchanged)",
+      "mode": "exact",
+      "actual": {
+        "path": "source/anatomy/mask-am-dao-v6.png",
+        "sha256": "6d0765b3b312891120854aef7c956e90a529e385407557fe5ad66b24ccd10c3a"
+      },
+      "base": {
+        "path": "source/anatomy/mask-am-dao-v6.png",
+        "sha256": "6d0765b3b312891120854aef7c956e90a529e385407557fe5ad66b24ccd10c3a"
+      }
+    },
+    {
+      "role": "cervical-mask",
+      "version": "actual previous approved component (source unchanged)",
+      "mode": "exact",
+      "actual": {
+        "path": "source/anatomy/mask-kenh-ctc-v6.png",
+        "sha256": "51d0c95b6cf8229b1cf35643b9ead8e49ff206b7331a00c2ab80a6dfe097c04d"
+      },
+      "base": {
+        "path": "source/anatomy/mask-kenh-ctc-v6.png",
+        "sha256": "51d0c95b6cf8229b1cf35643b9ead8e49ff206b7331a00c2ab80a6dfe097c04d"
+      }
+    },
+    {
+      "role": "connected-mask",
+      "version": "actual previous approved component (source unchanged)",
+      "mode": "exact",
+      "actual": {
+        "path": "source/anatomy/mask-thong-ctc-ad-v6.png",
+        "sha256": "edd5c33b2f40aed44d316ae017575745073f352f313c1aee5827592c336c8be6"
+      },
+      "base": {
+        "path": "source/anatomy/mask-thong-ctc-ad-v6.png",
+        "sha256": "edd5c33b2f40aed44d316ae017575745073f352f313c1aee5827592c336c8be6"
+      }
+    },
+    {
+      "role": "uterine-lumen",
+      "version": "actual previous approved component (source unchanged)",
+      "mode": "exact",
+      "actual": {
+        "path": "source/anatomy/mask-buong-tu-cung-v6.png",
+        "sha256": "cb1d58fa7530d0df12bd5799c253bb37a18cee7429408e2988f8d8d6c5eb21f4"
+      },
+      "base": {
+        "path": "source/anatomy/mask-buong-tu-cung-v6.png",
+        "sha256": "cb1d58fa7530d0df12bd5799c253bb37a18cee7429408e2988f8d8d6c5eb21f4"
+      }
+    },
+    {
+      "role": "sperm-renderer",
+      "version": "actual previous approved component (source unchanged)",
+      "mode": "exact",
+      "actual": {
+        "path": "canonical/tao-video-pixel-art-y-khoa/scripts/tai_san_vong_tranh_thai_v13.py",
+        "sha256": "feef6d38036439c4c935ee85d526f34590d84f882c4a818bca221c0896983c50"
+      },
+      "base": {
+        "path": "canonical/tao-video-pixel-art-y-khoa/scripts/tai_san_vong_tranh_thai_v13.py",
+        "sha256": "feef6d38036439c4c935ee85d526f34590d84f882c4a818bca221c0896983c50"
+      }
+    }
+  ],
+  "proofs": {
+    "comparison": {
+      "path": "proof/comparison.png",
+      "sha256": "03fd6bf191e574835e0ff83cef80c4d2d49af8900a600b6b81ca24f6e1832b0b"
+    },
+    "wide": {
+      "path": "proof/wide.png",
+      "sha256": "8bdea72e2a9d5e7c5ccf8b3b0bcac063f3632702862e5c139035cb7476b90aba"
+    },
+    "close": {
+      "path": "proof/close.png",
+      "sha256": "d2e51a9757ee242e4132df749c2504a8fd8787e411d1f83eb96e9c52e665cf73"
+    },
+    "phone": {
+      "path": "proof/phone.png",
+      "sha256": "5e934f6c308c83074ef06b767816a8834597bf230f20fe300ea37ee81fc53de9"
+    }
+  },
+  "review": {
+    "reviewer": "VID-PX",
+    "decision": "pass",
+    "criteria": {
+      "reference_match": {
+        "status": "pass",
+        "evidence": "Exact canonical V6 TC–CTC–AD / V13 sperm renderer / BG07. V7 opener retained."
+      },
+      "shape_and_crop": {
+        "status": "pass",
+        "evidence": "Stable title and same 2 bursts; one track/ease; same four upper IDs and terminal push monotone. Native projection centers checked. Stronger 4 end accents."
+      },
+      "visual_causality": {
+        "status": "pass",
+        "evidence": "Time wording after a few hours, many lose motility not proof death. Upper localization label first, 0.4s clean beat then separate day HUD/qualifier then final result. Four individual fades/cessations remain."
+      },
+      "social_safe": {
+        "status": "pass",
+        "evidence": "Viewed native 360 board. HUD separate from small condition by >30px, zero overlapping result with HUD. Final key bigger and given its own 48f; text vs all head positions separated."
+      }
+    }
+  }
+}

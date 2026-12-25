@@ -143,3 +143,7 @@ Xem thêm [mã dựng và âm thanh đã tối ưu](ma-dung-va-am-thanh-da-toi-u
 - [Năm mẫu 18/12](../assets/thu-vien/mau-da-duyet-18-12/VID-PX-5-mau-18-12.md) kèm SVG và WAV rời.
 - [Mặt cắt nghỉ](mau-mat-cat-tu-cung-am-dao-nghi.md) mặc định: bỏ bóng xanh, sửa mép phải; bản V15 nguyên gốc giữ nguyên.
 - [Mosaic V12 bo tròn](../assets/thu-vien/mosaic-v12/README.md), lớp che trừu tượng đã chốt 21/12, không phải mẫu giải phẫu.
+
+### Mã bài đã duyệt: Tinh trùng sống được bao lâu? V8
+
+[Mở archive dựng V8](../examples/ma-dung-da-luu/tinh-trung-song-v8/README.md) · [Mã vẽ](../examples/ma-dung-da-luu/tinh-trung-song-v8/render.py) · [Timeline và cue](../examples/ma-dung-da-luu/tinh-trung-song-v8/timeline.json) · [Dependency SHA](../examples/ma-dung-da-luu/tinh-trung-song-v8/dependencies.json). Tái dùng **phom nghỉ V6 và sprite động V13** của bài, không ghi đè phom/TT mặc định; bản lưu giữ renderer V13 chính xác. Tham khảo hai nhịp nhóm TT đã trong lòng âm đạo, một cú khóa–zoom liên tục, theo từng ID qua CTC. Tách nhãn vị trí, HUD ngày và kết quả; giảm di động lệch nhịp, camera cuối tiến thêm nấc không trả. Dùng nhịp theo hành động riêng; không biến số nhóm, số ngày hay phần trăm phối âm của bài thành quy tắc sinh học/mặc định mọi clip. V8 chỉ minh họa nhiều TT giảm di động sau vài giờ trong âm đạo, có thể sống 3–5 ngày tại đường sinh dục sâu hơn khi điều kiện thuận lợi; không xác định mốc tránh thai.

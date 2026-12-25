@@ -13,6 +13,10 @@ description: Định hướng ý tưởng, kịch bản, nhân vật và bối c
 - Viết tiếng Việt tự nhiên, câu ngắn, dùng cách gọi người xem có thể hiểu ngay. Khi tên y khoa giúp đọc sơ đồ, giải nghĩa một lần bằng vật đang thấy hoặc bằng hành động trên hình. Với trải nghiệm riêng tư, dùng giọng trung tính, tôn trọng và biểu hiện phù hợp với mức độ của tình huống.
 - Với clip dùng sơ đồ hoặc dụng cụ, có thể mở trực tiếp bằng chủ thể và tên gọi như bìa vòng tránh thai. Thêm người khi thao tác, nét mặt hoặc tình huống đời thường giúp hiểu cơ chế. [Luồng kịch bản](../tao-video-pixel-art-y-khoa/references/luong-noi-dung.md)
 
+## Chọn chủ đề theo dữ liệu
+
+Khi chọn ý tưởng, đọc số view FB/TikTok, brainstorm hoặc remake từ hiệu suất bài trước, đọc [Chọn đề tài VID-PX theo dữ liệu và tính trực quan](references/chon-de-tai-theo-du-lieu.md). Nếu anh gửi 4–5 bài gần đây, nối snapshot theo thời điểm, không yêu cầu thêm số ngoài view; tách nền tảng/tuổi bài và dữ liệu với giả thuyết. Ưu tiên nhu cầu lo có thai / mới có thai (vẫn hỗ trợ muốn có thai); **qua cổng Macro → Micro và thử hai khung trước–sau trước khi xét view**: một câu hỏi, một cơ chế và một biến đổi nhìn thấy được, an toàn y khoa. Khi brainstorm, kết hợp các phương pháp Agency đã chọn với Luồng nội dung, Macro-to-Micro, thư viện tài sản, lịch sử bài và nguồn y khoa: không chỉ sinh headline. Đọc hướng dẫn liên quan trước khi đề xuất, kiểm khả thi của hai khung và loại trùng cơ chế hoặc không có chuyển động trả lời. Chi tiết trong tài liệu chọn đề ở trên. Nếu anh đã chọn đề bài, chỉ tối ưu cách kể bằng hình; không tự đổi đề hoặc ép dự báo viral.
+
 ## Đạo diễn nhân vật
 
 Khi có người trong cảnh, áp dụng [Character Design cho Pixel Art y khoa](../character-design-pixel-art-y-khoa/SKILL.md). Đối chiếu ảnh uống nước ở góc nghiêng và nhân vật siêu âm V22 ở góc ba phần tư trước khi chốt tạo hình.

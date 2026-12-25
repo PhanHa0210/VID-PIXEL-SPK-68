@@ -1,0 +1,95 @@
+{
+  "based_on": "Exact previously delivered V3, decoded raw master asset",
+  "native_grid": [
+    360,
+    640
+  ],
+  "correction": "External os narrowed only; vaginal rugae drawn as one independently editable relief layer attached to lining only",
+  "layer_order": [
+    "lop-mo-v6.png",
+    "lop-long-v6.png",
+    "lop-nep-thanh-am-dao-v6.png",
+    "motion with same-space mask"
+  ],
+  "external_os_width_native": {
+    "reference_row": 408,
+    "before": 7,
+    "after": 5
+  },
+  "changed_visible_count": 907,
+  "changed_box": [
+    145,
+    404,
+    219,
+    512
+  ],
+  "silhouette": "identical RGBA alpha to V3; no background",
+  "build": "python anatomy_v6.py",
+  "anchors": {
+    "day_tu_cung": [
+      180,
+      194
+    ],
+    "buong_tu_cung": [
+      180,
+      270
+    ],
+    "co_tu_cung": [
+      166,
+      397
+    ],
+    "kenh_ctc": [
+      180,
+      392
+    ],
+    "lo_ngoai_ctc": [
+      180,
+      408
+    ],
+    "vom_trai": [
+      153,
+      397
+    ],
+    "vom_phai": [
+      206,
+      399
+    ],
+    "nep_am_dao_trai": [
+      157,
+      461
+    ],
+    "nep_am_dao_phai": [
+      209,
+      467
+    ],
+    "long_am_dao": [
+      180,
+      463
+    ],
+    "cua_am_dao": [
+      180,
+      525
+    ]
+  },
+  "refs": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
+    "https://training.seer.cancer.gov/cervical-uterine/anatomy/"
+  ],
+  "hashes": {
+    "lop-long-v6.png": "91230b17831e3db288eb041f150a5f18660dbc31cf02e2311b82201d882abc3e",
+    "lop-mo-v6.png": "0349e52b92abeaeed94deda284c7e78a4d988fbd2eda1114ff50fff38b81b0d2",
+    "lop-nep-thanh-am-dao-v6.png": "6238e5307edd2e6f7d780f1cb7b6dc61cf7e8144c19bd47ed0fd9b377ad45f90",
+    "mask-am-dao-v6.png": "6d0765b3b312891120854aef7c956e90a529e385407557fe5ad66b24ccd10c3a",
+    "mask-buong-tu-cung-v6.png": "cb1d58fa7530d0df12bd5799c253bb37a18cee7429408e2988f8d8d6c5eb21f4",
+    "mask-kenh-ctc-v6.png": "51d0c95b6cf8229b1cf35643b9ead8e49ff206b7331a00c2ab80a6dfe097c04d",
+    "mask-thong-ctc-ad-v6.png": "edd5c33b2f40aed44d316ae017575745073f352f313c1aee5827592c336c8be6",
+    "mask-tong-v6.png": "2d57e40c9811f50796ae53767fe70099a04619e3e0782fdb5e31ee459d5c4e28",
+    "mat-cat-tc-ctc-ad-v6.png": "88988ab8323f246083e264db10268e07a2b632c2a1fc7980a04dcb2f61c4b3f9"
+  },
+  "inputs": {
+    "long-am-dao-v3.png": "d083849e3db5485db5ad3ca01cef7a1a04d4cfda0a857911986af4b675fe78b2",
+    "long-am-dao-va-kenh-ctc-v3.png": "50443ed5875d598b536b87533913bd3cb2259f99de36bef275c5da346581b49b",
+    "mat-cat-tc-ad-v3.png": "ac38b727da8aea0f7a5f6b0020b0fa2c5bc1117c971a70ecb2cfa4a9f58ecd04",
+    "mau-nghi-nga-v15.png": "24533b6ef8330c3ae1ead6780b4e8364153ace4792de96882544b040691c1a12"
+  }
+}

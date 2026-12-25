@@ -22,6 +22,8 @@ Dùng [Audience & Character Direction](../audience-character-direction/SKILL.md)
 
 ## Kiểm bắt buộc
 
+Chọn **khung đã được chốt hoặc được người dùng chỉ đích danh** làm chuẩn nhìn; ảnh kỹ thuật của thư viện chỉ là điểm xuất phát và đúng checksum không thay được so mặt/tóc/tỷ lệ/crop. Khi thay pose tay, ngắt lớp tay cũ và kiểm vai–khuỷu–cổ tay–ngón, bóng và điểm tì ở đủ ba khung; không vẽ đè cẳng tay lên sprite đã có tay. Dùng [bảng so cạnh và hồ sơ loader](../tao-video-pixel-art-y-khoa/references/cong-tham-chieu-va-bang-chung.md) để chặn lỗi lặp.
+
 Trước motion, áp dụng [cổng chuẩn hình](../tao-video-pixel-art-y-khoa/references/chuan-hinh-truoc-dien-hoat.md). Chốt silhouette, giải phẫu, khớp, tỷ lệ và điểm tì ở mỗi dáng chính trên ảnh tĩnh, cả ở khung toàn và zoom cận. Không kéo giãn một cel để giả cử động. Nếu phần phụ không cần kể chuyện và hình khó chuẩn, crop theo mục tiêu diễn biến; không thêm chi thể chỉ để lấp khung. Kiểm cả chủ thể và điểm tiếp xúc trong vùng social-safe sau crop. Với biểu cảm có nguyên nhân rõ (ngửi mùi, đau, buồn nôn), vẽ các pose phân biệt được nguyên nhân–phản ứng–hậu quả, kiểm không nhầm với phản xạ khác khi tắt tiếng.
 
 - [ ] Bản 1× có viền pixel sắc, nhóm bóng đọc được, khuôn mặt tự nhiên và tỷ lệ trưởng thành.

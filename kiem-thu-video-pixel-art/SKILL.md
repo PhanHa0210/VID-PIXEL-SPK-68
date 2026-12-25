@@ -11,6 +11,8 @@ Dùng **MP4 vừa xuất**, kịch bản đã chốt, timeline và các stem/bá
 
 ## Hình ảnh
 
+- [ ] Với hình chủ đạo mới/đổi đáng kể/lỗi tái phát, đọc [hồ sơ mẫu và bằng chứng trước render](../tao-video-pixel-art-y-khoa/references/cong-tham-chieu-va-bang-chung.md), rồi so cả frame MP4 thật: đầu, điểm đổi pose và cận nhất ở 360, đối chiếu ảnh chốt ở cùng tỷ lệ. Cần sửa/chưa kiểm nếu còn chi thừa, nguồn bị thay hoặc hash hình/manifest không khớp. Proof tĩnh và kỹ thuật PASS không xác nhận thấy chuyển động/nghe đã đạt.
+
 - [ ] Đối chiếu bảng kiểm hình tĩnh ở [cổng chuẩn hình](../tao-video-pixel-art-y-khoa/references/chuan-hinh-truoc-dien-hoat.md), đặc biệt asset mới và tư thế khó. Nếu chưa có bằng chứng hoặc hình không đạt, chặn xuất; technical decode không thay cho duyệt hình. Với bối cảnh mới, kiểm phối cảnh tại vị trí camera và vật che, không chỉ chất liệu hoặc màu; đánh dấu riêng nếu hình tham chiếu chưa đạt góc nhìn. Phủ overlay social lên cả hoạt ảnh chủ đạo, không chỉ chữ.
 
 - [ ] Đối chiếu với [Audience & Character Direction](../audience-character-direction/SKILL.md). Kiểm tình huống mở và câu chữ phù hợp khán giả. Nếu có nhân vật, so bìa, tư thế khó nhất và khung cận ở 360 × 640 để kiểm nét người Việt, tỷ lệ trưởng thành, tóc và quần áo nhất quán, biểu cảm tự nhiên và bối cảnh đúng công năng.

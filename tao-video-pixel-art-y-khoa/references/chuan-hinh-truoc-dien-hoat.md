@@ -12,6 +12,8 @@
 - Bài Nghén 22/12/2026 là ví dụ *chưa chốt cảnh*: dù ảnh nhà phố phù hợp Hà Nội hơn, người dùng vẫn thấy góc nhìn qua cửa sổ chưa thật. Không lưu ảnh cửa sổ V21 thành asset chuẩn, không coi việc tìm ảnh thật là bằng chứng tự động đạt phối cảnh.
 
 ## 3. Duyệt hình trước khi dựng chuyển động
+
+Với tài sản chủ đạo hoặc lỗi đã lặp, đi qua [cổng tham chiếu và bằng chứng](cong-tham-chieu-va-bang-chung.md): đọc khung đích thật, khóa chính tệp loader dùng; so cạnh cùng tỷ lệ cả trước và sau thay pose/crop/zoom. PNG trong thư viện chỉ chứng minh đã lưu, không chứng minh đúng mẫu hoặc đẹp.
 | Kiểm | Điều kiện đạt |
 |---|---|
 | Giải phẫu | đúng vị trí, tỷ lệ, đường nối, lớp trước/sau, đặc điểm theo tuổi thai; phần giản lược không đổi ý nghĩa |
