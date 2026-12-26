@@ -1,0 +1,49 @@
+{
+  "repository": "PhanHa0210/VID-PIXEL-SPK-68",
+  "commit": "9869070d6b855bdacc1806b8118fdcbded74d6f7",
+  "reference": "V6 exact cross-section, reconstructed V9 menstruation asset library",
+  "assets": {
+    "source/period-v9/v9-niem-mac-day.png": {
+      "git_blob_sha1": "09fa98c0e62e410b6b01e11a576b8af6a204e1d8",
+      "sha256": "ec738e3b4c93b13010f593ab6b3fea1a0156d8acc70abdefc298665f8383fa9f"
+    },
+    "source/period-v9/v9-niem-mac-dang-bong.png": {
+      "git_blob_sha1": "145f7ba0fea7b343548d65279fd29bf52d0c7c7d",
+      "sha256": "01f3c32933cd9eb3a7072d89dfa2fe0bbe2b4541d680f9cd311a6a6ac613535c"
+    },
+    "source/period-v9/v9-niem-mac-mong.png": {
+      "git_blob_sha1": "27022bac4c3e34e5071394d47094016c211f73dc",
+      "sha256": "162e8063725c398e7937f48d2fa702b48915f7b773c73da6c417e0f0ec281482"
+    },
+    "source/period-v9/v9-manh-bong.png": {
+      "git_blob_sha1": "e3cfd985e718eb3579fe862bcc7b073ea64043aa",
+      "sha256": "1d084bd108f8afaa128a5b7971962983051eb91f838dfaadc8bc63a4fef06957"
+    },
+    "source/period-v9/v9-giot-mau-dang-roi.png": {
+      "git_blob_sha1": "3afbcbc3af7f914893a13e5eecadb76627c7ea2b",
+      "sha256": "828b69e17329b4efa607c97ebabef6c59c31ada85dc9c53b0aa8b24f75c557a7"
+    },
+    "source/period-v9/v9-giot-mau-khi-cham.png": {
+      "git_blob_sha1": "5e4bff67ff33ef9fc3572df5f3fb668693c6a986",
+      "sha256": "7de08c81a4da93a41abdff994d0aeb5151f667a21e36a973dd1b5c3548dd7f75"
+    },
+    "source/period-v9/v9-dong-chay.png": {
+      "git_blob_sha1": "9c7b59dd538afca61add5e0b72312ce91589aa22",
+      "sha256": "68108775c08242e7af71ec92a79439468fd91b000772657164a711442bcf3826"
+    },
+    "source/period-v9/than-tu-cung-va-ong-am-dao.png": {
+      "git_blob_sha1": "578d5f1b88412c1646173561b51c7d7c47f1aff8",
+      "sha256": "fd109b3ed77228a10b125559bb437ff4a20e7e820348e7f0f816210543aa42fa",
+      "use": "body mask only; preserve tubes and ovaries"
+    },
+    "source/anatomy/mat-cat-tc-ctc-ad-v6.png": {
+      "sha256": "88988ab8323f246083e264db10268e07a2b632c2a1fc7980a04dcb2f61c4b3f9",
+      "source": "V6 approved actual asset preserved in V8 source archive"
+    },
+    "source/BG03.png": {
+      "git_blob_sha1": "61438571af612f72d7792636ecab4df199bc3e62",
+      "sha256": "31d7e470b4d2ed8badb8bc2e659780f8ab28d22e0068dccc6ccf92b36c9caee0",
+      "use": "exact canonical Hồng sữa BG03, compared 5 alternatives"
+    }
+  }
+}

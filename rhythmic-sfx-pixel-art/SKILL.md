@@ -34,3 +34,10 @@ Dùng tiếng riêng cho khóa, đà lướt và điểm đến; so âm nhau tr�
 ### Cụm mở–dồn–chốt và nhịp phân nhánh
 
 [Mẫu Căng tức ngực V21](../tao-video-pixel-art-y-khoa/references/mau-nguc-cang-tuc-khi-co-thai-v21.md) tách cụm pop mô tuyến **2–4–1** khỏi tiếng mạch: tiếng trầm lúc vào mạch chính, đáp cao và mềm hơn khi tới nhánh nhỏ. Mỗi âm mở lớp, tiếng pip lấy nét và swoosh có một chức năng; giữ khoảng nghỉ để cú chốt nghe rõ.
+
+## Chọn Foley theo hành động, không theo số cue
+
+Trước khi đặt tiếng, chọn động từ vật lý cần nhìn thấy và phân vai **đà → nhấn đúng khung → dư âm/phản ứng** nếu hành động cần. Dùng lại kho 384 WAV và mã V4 trước; nhóm Foley mới chuyên theo chất liệu cho các trường hợp còn thiếu. [Bảng chọn họ âm, cường độ, nhịp và kiểm thực tế](references/hanh-dong-va-sfx.md). Giữ BGM/seed/stem/bus đã chốt; công thức riêng của V4 không phải mặc định. Dồn âm phụ không được che hit chính hoặc tạo cảm giác máy móc.
+
+## Cổng chất lượng nhịp đã chốt V11
+Đọc [bài học V11](../tao-video-pixel-art-y-khoa/references/bai-hoc-v11-hanh-dong-am-camera.md) và chính timeline đã duyệt. Chọn âm theo trạng thái thật trên màn hình, ít lớp có tác dụng hơn nhiều cue phủ kín; 101 cue từng bị bác, 60 cue của bài cụ thể được chốt. Kiểm hit/độ nổi trên bed, anticipation/follow-through nếu có ý nghĩa; không áp số lượng, seed hay mức bus như mặc định.

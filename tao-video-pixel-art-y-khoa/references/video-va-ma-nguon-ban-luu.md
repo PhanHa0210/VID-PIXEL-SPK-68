@@ -2,7 +2,7 @@
 
 Tra theo **đúng phiên bản**. MP4 bản giao lưu ở Library, cùng mã dựng tổng (ZIP riêng, hoặc bản lưu độc lập trong Git) nếu kiểm được. Không cần tách từng chi tiết; chỉ đưa vào kho mẫu mặc định khi người dùng duyệt riêng. Không thay vai trò của [mã dựng và âm thanh đã tối ưu](ma-dung-va-am-thanh-da-toi-uu.md) cho các bài cũ.
 
-**Phân loại:** có cặp nếu tìm và đối chiếu được MP4 với mã đúng bản. “Chưa xác minh mã tổng” không khẳng định bản nguồn chưa từng tồn tại. Ngày theo giờ Việt Nam. Chỉ giữ bản cuối/mới nhất liên quan; bản Nghén V21 là tạm. Các đề đã tạm gác hoặc chưa qua duyệt (ví dụ bản ngón tay, khí hư riêng cho thai kỳ, que thử một vạch đang tạm dừng) không thêm làm mẫu tại đây.
+**Phân loại:** có cặp nếu tìm và đối chiếu được MP4 với mã đúng bản. “Chưa xác minh mã tổng” không khẳng định bản nguồn chưa từng tồn tại. Ngày theo giờ Việt Nam. Chỉ giữ bản cuối/mới nhất liên quan; bản Nghén V21 là tạm. Các đề đã tạm gác hoặc chưa qua duyệt (ví dụ khí hư riêng cho thai kỳ, que thử một vạch đang tạm dừng) không thêm làm mẫu tại đây.
 
 ## Có cả video và mã nguồn
 
@@ -78,3 +78,16 @@ V12 đã gửi; dùng làm đối chiếu góc máy. Cùng góc máy theo tiến
 - Nghén V21: gói tổng đã ghép trên V17: V18 là âm, V19 camera, V20 cửa sổ/nhãn GDF15, V21 cửa sổ Hà Nội. Không xóa năm nguồn gốc; ZIP tổng có README, danh sách nguồn, renderer, tài sản, stem, SFX và bản AAC.
 - BCS V11: chạy lệnh dựng/phối trong README của ZIP. Mặt cắt nghỉ V6 và chuẩn chữ là mẫu chung riêng; đoạn vẽ BCS và hiệu ứng của video vẫn là mã của bài, không thay mặc định.
 - Thai ngoài tử cung V20: dùng `replay.py --materialize` để ghép MP4 gốc từ Git, không mã hóa lại. Học kỹ thuật trên bản sao; không sửa snapshot.
+
+## Bổ sung 25/12 · Đau bụng kinh V4 (đã chốt)
+
+- MP4: `VID-PX-Tai-Sao-Den-Ngay-Lai-Dau-Bung-V4-1080p.mp4` (21,6s/648f, H264/AAC 1080×1920@30). SHA256 `75f20ba1ffbc820a7bd3a118ed1efa224323107813cabb218b53a1e76b880482`.
+- Mã tổng: [V4 archive, prepare.py và dependencies](../examples/ma-dung-da-luu/dau-bung-kinh-v4/README.md); gói private `VID-PX-Dau-Bung-Kinh-V4-Source-Original-Audio.zip`, SHA256 `52bdaaf7c11a12387baccb1ad3481da612c7290f2dd75a786b608eeeed5a8886`. Code, timeline, các lớp V6/V9 khôi phục theo hash, BG03, proof, PIX.
+- 3 nhịp co–dòng kinh; prostaglandin, mạch nuôi cơ hẹp tạm rồi giãn, nhịp đau dịu dần; tách riêng dòng kinh với máu trong mạch. 3 seed gốc/93 Foley duy nhất (103 cue, wet-tail gọi lại source) có generator. Mix riêng V4 BGM −5dB/SFX +2dB. Không thay chuẩn giải phẫu nghỉ hoặc preset mặc định; không nâng V1–V3 làm mẫu.
+
+## Bổ sung 26/12 · Ngón tay bé hình thành thế nào? V11 (đã chốt)
+- MP4: `VID-PX-Ngon-Tay-Be-Hinh-Thanh-V11-1080p.mp4` (16,8s/504f, H264/AAC 1080×1920@30). SHA-256 `aa3e62f9b4728f021679229185d38f949eb41b53375cac246dc129df90f5d62d`.
+- Mã tổng: [V11 archive/prepare/verify](../examples/ma-dung-da-luu/ngon-tay-be-v11/README.md); ZIP lưu riêng `VID-PX-Ngon-Tay-Be-V11-Source.zip` SHA-256 `a182ec959c6674c19bea87d28dbba00a0c94ddda265858941e84628044cfebef`. Mã, timeline, dependency hash, scene renderer, mô kẽ, chuyển động ngón và QA. Phục hồi stock, không nhân MP4/stem/WAV trùng.
+- Proof actual decoded `VID-PX-Ngon-Tay-V11-Social-Proof.png` SHA-256 `76844f187b10f1674b0036df22de96f42faa9ad574475f00ef510d0b499d8563`.
+- Những kinh nghiệm: [hành động–SFX–camera](bai-hoc-v11-hanh-dong-am-camera.md), [asset-first](asset-first-preflight.md); 2 nhịp mở rồi macro, hình đổi thật, 4 khe đúng mô mất, 5 ngón co nhỏ, UI stock, kiểm cả active bbox. 60 cue được duyệt, không chạy theo số lượng, 101 cue/seed thử bị bác; thông số riêng trong timeline.
+- V11 là đúng bản cuối đã chốt, không coi phôi/hand/HUD adapter là mẫu mặc định. 504f decode đủ; subjective nghe và playback liên tục chưa kiểm công cụ.

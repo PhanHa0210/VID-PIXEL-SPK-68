@@ -99,3 +99,5 @@ Tài liệu ứng dụng này tự viết riêng cho VID-PX theo lựa chọn c�
 - [Snapshot 24/12/2026: 62 tile FB/TikTok](data/snapshot-2026-12-24.md) — dùng làm ví dụ quan sát; chưa có tuổi bài, không coi là chuẩn hiệu suất. [CSV gốc đọc từ ảnh](data/snapshot-2026-12-24.csv).
 
 - [Snapshot 25/12/2026: 11 tile gần nhất và chênh lệch từ ảnh trước](data/snapshot-2026-12-25.md) · [CSV bổ sung](data/snapshot-2026-12-25.csv). Không thay lịch sử ngày 24.
+
+- [Snapshot 26/12/2026: 5 bài gần nhất mỗi nền tảng](data/snapshot-2026-12-26.md) · [CSV](data/snapshot-2026-12-26.csv).

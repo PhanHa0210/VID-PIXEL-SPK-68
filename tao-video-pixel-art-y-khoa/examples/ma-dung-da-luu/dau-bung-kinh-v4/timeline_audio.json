@@ -1,0 +1,849 @@
+{
+  "sample_rate": 48000,
+  "fps": 30,
+  "frames": 648,
+  "samples": 1036800,
+  "key": "C",
+  "seed": 684271,
+  "gains": {
+    "lead": 0.25,
+    "harmony": 0.3,
+    "bass": 0.35,
+    "drums": 0.3
+  },
+  "no_duck": true,
+  "common_master_gain": 0.9279330388060176,
+  "bgm_bus_gain": 0.5623413251903491,
+  "sfx_bus_gain": 1.2589254117941673,
+  "bgm_bus_dB": -5,
+  "sfx_bus_dB": 2,
+  "postmix_boost_dB": 2.5,
+  "postmix_soft_knee": 0.62,
+  "postmix_ceiling": 0.85,
+  "cues": [
+    {
+      "frame": 0,
+      "sample": 0,
+      "source": "source/new-audio/shed-0.wav",
+      "kind": "shed",
+      "gain": 0.23,
+      "duration_samples": 7680
+    },
+    {
+      "frame": 12,
+      "sample": 19200,
+      "source": "source/new-audio/shed-1.wav",
+      "kind": "shed",
+      "gain": 0.23,
+      "duration_samples": 7680
+    },
+    {
+      "frame": 12,
+      "sample": 19200,
+      "source": "source/new-audio/contract-0.wav",
+      "kind": "contract",
+      "gain": 0.35279999999999995,
+      "duration_samples": 12960
+    },
+    {
+      "frame": 15,
+      "sample": 24000,
+      "source": "source/new-audio/menflow-0.wav",
+      "kind": "menflow",
+      "gain": 0.3315,
+      "duration_samples": 8160
+    },
+    {
+      "frame": 20,
+      "sample": 32000,
+      "source": "source/new-audio/menflow-0.wav",
+      "kind": "menflow_tail",
+      "gain": 0.16,
+      "duration_samples": 8160
+    },
+    {
+      "frame": 36,
+      "sample": 57600,
+      "source": "source/new-audio/shed-2.wav",
+      "kind": "shed",
+      "gain": 0.23,
+      "duration_samples": 7680
+    },
+    {
+      "frame": 36,
+      "sample": 57600,
+      "source": "source/new-audio/contract-1.wav",
+      "kind": "contract",
+      "gain": 0.42,
+      "duration_samples": 12960
+    },
+    {
+      "frame": 39,
+      "sample": 62400,
+      "source": "source/new-audio/menflow-1.wav",
+      "kind": "menflow",
+      "gain": 0.39,
+      "duration_samples": 8160
+    },
+    {
+      "frame": 44,
+      "sample": 70400,
+      "source": "source/new-audio/menflow-1.wav",
+      "kind": "menflow_tail",
+      "gain": 0.16,
+      "duration_samples": 8160
+    },
+    {
+      "frame": 54,
+      "sample": 86400,
+      "source": "source/new-audio/shed-3.wav",
+      "kind": "shed",
+      "gain": 0.23,
+      "duration_samples": 7680
+    },
+    {
+      "frame": 54,
+      "sample": 86400,
+      "source": "source/new-audio/lock-0.wav",
+      "kind": "lock",
+      "gain": 0.3,
+      "duration_samples": 4800
+    },
+    {
+      "frame": 54,
+      "sample": 86400,
+      "source": "source/new-audio/contract-2.wav",
+      "kind": "contract",
+      "gain": 0.4745999999999999,
+      "duration_samples": 12960
+    },
+    {
+      "frame": 57,
+      "sample": 91200,
+      "source": "source/new-audio/menflow-2.wav",
+      "kind": "menflow",
+      "gain": 0.4563,
+      "duration_samples": 8160
+    },
+    {
+      "frame": 60,
+      "sample": 96000,
+      "source": "source/new-audio/zoom-0.wav",
+      "kind": "zoom",
+      "gain": 0.35,
+      "duration_samples": 14400
+    },
+    {
+      "frame": 62,
+      "sample": 99200,
+      "source": "source/new-audio/menflow-2.wav",
+      "kind": "menflow_tail",
+      "gain": 0.21000000000000002,
+      "duration_samples": 8160
+    },
+    {
+      "frame": 84,
+      "sample": 134400,
+      "source": "source/new-audio/shed-4.wav",
+      "kind": "shed",
+      "gain": 0.23,
+      "duration_samples": 7680
+    },
+    {
+      "frame": 84,
+      "sample": 134400,
+      "source": "source/new-audio/pg-0.wav",
+      "kind": "pg",
+      "gain": 0.35,
+      "duration_samples": 7680
+    },
+    {
+      "frame": 90,
+      "sample": 144000,
+      "source": "source/new-audio/pg-1.wav",
+      "kind": "pg",
+      "gain": 0.35,
+      "duration_samples": 7680
+    },
+    {
+      "frame": 96,
+      "sample": 153600,
+      "source": "source/new-audio/pg-2.wav",
+      "kind": "pg",
+      "gain": 0.35,
+      "duration_samples": 7680
+    },
+    {
+      "frame": 102,
+      "sample": 163200,
+      "source": "source/new-audio/pg-3.wav",
+      "kind": "pg",
+      "gain": 0.35,
+      "duration_samples": 7680
+    },
+    {
+      "frame": 108,
+      "sample": 172800,
+      "source": "source/new-audio/shed-5.wav",
+      "kind": "shed",
+      "gain": 0.23,
+      "duration_samples": 7680
+    },
+    {
+      "frame": 108,
+      "sample": 172800,
+      "source": "source/new-audio/pg-4.wav",
+      "kind": "pg",
+      "gain": 0.35,
+      "duration_samples": 7680
+    },
+    {
+      "frame": 114,
+      "sample": 182400,
+      "source": "source/new-audio/pg-5.wav",
+      "kind": "pg",
+      "gain": 0.35,
+      "duration_samples": 7680
+    },
+    {
+      "frame": 120,
+      "sample": 192000,
+      "source": "source/new-audio/pg-6.wav",
+      "kind": "pg",
+      "gain": 0.35,
+      "duration_samples": 7680
+    },
+    {
+      "frame": 126,
+      "sample": 201600,
+      "source": "source/new-audio/pg-7.wav",
+      "kind": "pg",
+      "gain": 0.35,
+      "duration_samples": 7680
+    },
+    {
+      "frame": 132,
+      "sample": 211200,
+      "source": "source/new-audio/shed-6.wav",
+      "kind": "shed",
+      "gain": 0.23,
+      "duration_samples": 7680
+    },
+    {
+      "frame": 132,
+      "sample": 211200,
+      "source": "source/new-audio/pg-8.wav",
+      "kind": "pg",
+      "gain": 0.35,
+      "duration_samples": 7680
+    },
+    {
+      "frame": 138,
+      "sample": 220800,
+      "source": "source/new-audio/pg-9.wav",
+      "kind": "pg",
+      "gain": 0.35,
+      "duration_samples": 7680
+    },
+    {
+      "frame": 144,
+      "sample": 230400,
+      "source": "source/new-audio/pg-10.wav",
+      "kind": "pg",
+      "gain": 0.35,
+      "duration_samples": 7680
+    },
+    {
+      "frame": 150,
+      "sample": 240000,
+      "source": "source/new-audio/pg-11.wav",
+      "kind": "pg",
+      "gain": 0.35,
+      "duration_samples": 7680
+    },
+    {
+      "frame": 156,
+      "sample": 249600,
+      "source": "source/new-audio/shed-7.wav",
+      "kind": "shed",
+      "gain": 0.23,
+      "duration_samples": 7680
+    },
+    {
+      "frame": 156,
+      "sample": 249600,
+      "source": "source/new-audio/contract-3.wav",
+      "kind": "contract",
+      "gain": 0.4536,
+      "duration_samples": 12960
+    },
+    {
+      "frame": 156,
+      "sample": 249600,
+      "source": "source/new-audio/pain-0.wav",
+      "kind": "pain",
+      "gain": 0.387,
+      "duration_samples": 12960
+    },
+    {
+      "frame": 159,
+      "sample": 254400,
+      "source": "source/new-audio/menflow-3.wav",
+      "kind": "menflow",
+      "gain": 0.39,
+      "duration_samples": 8160
+    },
+    {
+      "frame": 162,
+      "sample": 259200,
+      "source": "source/new-audio/pg-12.wav",
+      "kind": "pg",
+      "gain": 0.35,
+      "duration_samples": 7680
+    },
+    {
+      "frame": 164,
+      "sample": 262400,
+      "source": "source/new-audio/menflow-3.wav",
+      "kind": "menflow_tail",
+      "gain": 0.16,
+      "duration_samples": 8160
+    },
+    {
+      "frame": 174,
+      "sample": 278400,
+      "source": "source/new-audio/pg-13.wav",
+      "kind": "pg",
+      "gain": 0.35,
+      "duration_samples": 7680
+    },
+    {
+      "frame": 180,
+      "sample": 288000,
+      "source": "source/new-audio/contract-4.wav",
+      "kind": "contract",
+      "gain": 0.4536,
+      "duration_samples": 12960
+    },
+    {
+      "frame": 180,
+      "sample": 288000,
+      "source": "source/new-audio/pain-1.wav",
+      "kind": "pain",
+      "gain": 0.387,
+      "duration_samples": 12960
+    },
+    {
+      "frame": 183,
+      "sample": 292800,
+      "source": "source/new-audio/menflow-4.wav",
+      "kind": "menflow",
+      "gain": 0.39,
+      "duration_samples": 8160
+    },
+    {
+      "frame": 186,
+      "sample": 297600,
+      "source": "source/new-audio/pg-14.wav",
+      "kind": "pg",
+      "gain": 0.35,
+      "duration_samples": 7680
+    },
+    {
+      "frame": 188,
+      "sample": 300800,
+      "source": "source/new-audio/menflow-4.wav",
+      "kind": "menflow_tail",
+      "gain": 0.16,
+      "duration_samples": 8160
+    },
+    {
+      "frame": 198,
+      "sample": 316800,
+      "source": "source/new-audio/pg-15.wav",
+      "kind": "pg",
+      "gain": 0.35,
+      "duration_samples": 7680
+    },
+    {
+      "frame": 204,
+      "sample": 326400,
+      "source": "source/new-audio/shed-8.wav",
+      "kind": "shed",
+      "gain": 0.23,
+      "duration_samples": 7680
+    },
+    {
+      "frame": 204,
+      "sample": 326400,
+      "source": "source/new-audio/contract-5.wav",
+      "kind": "contract",
+      "gain": 0.4536,
+      "duration_samples": 12960
+    },
+    {
+      "frame": 204,
+      "sample": 326400,
+      "source": "source/new-audio/pain-2.wav",
+      "kind": "pain",
+      "gain": 0.387,
+      "duration_samples": 12960
+    },
+    {
+      "frame": 207,
+      "sample": 331200,
+      "source": "source/new-audio/menflow-5.wav",
+      "kind": "menflow",
+      "gain": 0.39,
+      "duration_samples": 8160
+    },
+    {
+      "frame": 210,
+      "sample": 336000,
+      "source": "source/new-audio/pg-16.wav",
+      "kind": "pg",
+      "gain": 0.35,
+      "duration_samples": 7680
+    },
+    {
+      "frame": 212,
+      "sample": 339200,
+      "source": "source/new-audio/menflow-5.wav",
+      "kind": "menflow_tail",
+      "gain": 0.16,
+      "duration_samples": 8160
+    },
+    {
+      "frame": 222,
+      "sample": 355200,
+      "source": "source/new-audio/pg-17.wav",
+      "kind": "pg",
+      "gain": 0.35,
+      "duration_samples": 7680
+    },
+    {
+      "frame": 228,
+      "sample": 364800,
+      "source": "source/new-audio/shed-9.wav",
+      "kind": "shed",
+      "gain": 0.23,
+      "duration_samples": 7680
+    },
+    {
+      "frame": 228,
+      "sample": 364800,
+      "source": "source/new-audio/contract-6.wav",
+      "kind": "contract",
+      "gain": 0.4536,
+      "duration_samples": 12960
+    },
+    {
+      "frame": 231,
+      "sample": 369600,
+      "source": "source/new-audio/menflow-6.wav",
+      "kind": "menflow",
+      "gain": 0.39,
+      "duration_samples": 8160
+    },
+    {
+      "frame": 234,
+      "sample": 374400,
+      "source": "source/new-audio/pg-18.wav",
+      "kind": "pg",
+      "gain": 0.35,
+      "duration_samples": 7680
+    },
+    {
+      "frame": 236,
+      "sample": 377600,
+      "source": "source/new-audio/menflow-6.wav",
+      "kind": "menflow_tail",
+      "gain": 0.16,
+      "duration_samples": 8160
+    },
+    {
+      "frame": 240,
+      "sample": 384000,
+      "source": "source/new-audio/contract-7.wav",
+      "kind": "contract",
+      "gain": 0.4536,
+      "duration_samples": 12960
+    },
+    {
+      "frame": 243,
+      "sample": 388800,
+      "source": "source/new-audio/menflow-7.wav",
+      "kind": "menflow",
+      "gain": 0.39,
+      "duration_samples": 8160
+    },
+    {
+      "frame": 248,
+      "sample": 396800,
+      "source": "source/new-audio/menflow-7.wav",
+      "kind": "menflow_tail",
+      "gain": 0.16,
+      "duration_samples": 8160
+    },
+    {
+      "frame": 252,
+      "sample": 403200,
+      "source": "source/new-audio/shed-10.wav",
+      "kind": "shed",
+      "gain": 0.23,
+      "duration_samples": 7680
+    },
+    {
+      "frame": 252,
+      "sample": 403200,
+      "source": "source/new-audio/contract-8.wav",
+      "kind": "contract",
+      "gain": 0.4536,
+      "duration_samples": 12960
+    },
+    {
+      "frame": 252,
+      "sample": 403200,
+      "source": "source/new-audio/pain-3.wav",
+      "kind": "pain",
+      "gain": 0.387,
+      "duration_samples": 12960
+    },
+    {
+      "frame": 255,
+      "sample": 408000,
+      "source": "source/new-audio/menflow-8.wav",
+      "kind": "menflow",
+      "gain": 0.39,
+      "duration_samples": 8160
+    },
+    {
+      "frame": 260,
+      "sample": 416000,
+      "source": "source/new-audio/menflow-8.wav",
+      "kind": "menflow_tail",
+      "gain": 0.16,
+      "duration_samples": 8160
+    },
+    {
+      "frame": 264,
+      "sample": 422400,
+      "source": "source/new-audio/reveal-0.wav",
+      "kind": "reveal",
+      "gain": 0.3,
+      "duration_samples": 9120
+    },
+    {
+      "frame": 276,
+      "sample": 441600,
+      "source": "source/new-audio/contract-9.wav",
+      "kind": "contract",
+      "gain": 0.4536,
+      "duration_samples": 12960
+    },
+    {
+      "frame": 279,
+      "sample": 446400,
+      "source": "source/new-audio/menflow-9.wav",
+      "kind": "menflow",
+      "gain": 0.39,
+      "duration_samples": 8160
+    },
+    {
+      "frame": 282,
+      "sample": 451200,
+      "source": "source/new-audio/lock-1.wav",
+      "kind": "lock",
+      "gain": 0.3,
+      "duration_samples": 4800
+    },
+    {
+      "frame": 284,
+      "sample": 454400,
+      "source": "source/new-audio/menflow-9.wav",
+      "kind": "menflow_tail",
+      "gain": 0.16,
+      "duration_samples": 8160
+    },
+    {
+      "frame": 288,
+      "sample": 460800,
+      "source": "source/new-audio/zoom-1.wav",
+      "kind": "zoom",
+      "gain": 0.35,
+      "duration_samples": 14400
+    },
+    {
+      "frame": 312,
+      "sample": 499200,
+      "source": "source/new-audio/reveal-1.wav",
+      "kind": "reveal",
+      "gain": 0.3,
+      "duration_samples": 9120
+    },
+    {
+      "frame": 318,
+      "sample": 508800,
+      "source": "source/new-audio/flow-0.wav",
+      "kind": "flow",
+      "gain": 0.23,
+      "duration_samples": 5760
+    },
+    {
+      "frame": 336,
+      "sample": 537600,
+      "source": "source/new-audio/contract-10.wav",
+      "kind": "contract",
+      "gain": 0.4536,
+      "duration_samples": 12960
+    },
+    {
+      "frame": 336,
+      "sample": 537600,
+      "source": "source/new-audio/compress-0.wav",
+      "kind": "compress",
+      "gain": 0.46,
+      "duration_samples": 12960
+    },
+    {
+      "frame": 336,
+      "sample": 537600,
+      "source": "source/new-audio/pain-4.wav",
+      "kind": "pain",
+      "gain": 0.4386,
+      "duration_samples": 12960
+    },
+    {
+      "frame": 348,
+      "sample": 556800,
+      "source": "source/new-audio/flow-1.wav",
+      "kind": "flow",
+      "gain": 0.23,
+      "duration_samples": 5760
+    },
+    {
+      "frame": 348,
+      "sample": 556800,
+      "source": "source/new-audio/release-0.wav",
+      "kind": "release",
+      "gain": 0.34,
+      "duration_samples": 9600
+    },
+    {
+      "frame": 372,
+      "sample": 595200,
+      "source": "source/new-audio/contract-11.wav",
+      "kind": "contract",
+      "gain": 0.4536,
+      "duration_samples": 12960
+    },
+    {
+      "frame": 372,
+      "sample": 595200,
+      "source": "source/new-audio/compress-1.wav",
+      "kind": "compress",
+      "gain": 0.46,
+      "duration_samples": 12960
+    },
+    {
+      "frame": 372,
+      "sample": 595200,
+      "source": "source/new-audio/pain-5.wav",
+      "kind": "pain",
+      "gain": 0.4386,
+      "duration_samples": 12960
+    },
+    {
+      "frame": 384,
+      "sample": 614400,
+      "source": "source/new-audio/flow-2.wav",
+      "kind": "flow",
+      "gain": 0.23,
+      "duration_samples": 5760
+    },
+    {
+      "frame": 384,
+      "sample": 614400,
+      "source": "source/new-audio/release-1.wav",
+      "kind": "release",
+      "gain": 0.34,
+      "duration_samples": 9600
+    },
+    {
+      "frame": 408,
+      "sample": 652800,
+      "source": "source/new-audio/contract-12.wav",
+      "kind": "contract",
+      "gain": 0.4536,
+      "duration_samples": 12960
+    },
+    {
+      "frame": 408,
+      "sample": 652800,
+      "source": "source/new-audio/compress-2.wav",
+      "kind": "compress",
+      "gain": 0.46,
+      "duration_samples": 12960
+    },
+    {
+      "frame": 408,
+      "sample": 652800,
+      "source": "source/new-audio/pain-6.wav",
+      "kind": "pain",
+      "gain": 0.4386,
+      "duration_samples": 12960
+    },
+    {
+      "frame": 420,
+      "sample": 672000,
+      "source": "source/new-audio/flow-3.wav",
+      "kind": "flow",
+      "gain": 0.23,
+      "duration_samples": 5760
+    },
+    {
+      "frame": 420,
+      "sample": 672000,
+      "source": "source/new-audio/release-2.wav",
+      "kind": "release",
+      "gain": 0.34,
+      "duration_samples": 9600
+    },
+    {
+      "frame": 432,
+      "sample": 691200,
+      "source": "source/new-audio/zoom-2.wav",
+      "kind": "zoom",
+      "gain": 0.35,
+      "duration_samples": 14400
+    },
+    {
+      "frame": 456,
+      "sample": 729600,
+      "source": "source/new-audio/contract-13.wav",
+      "kind": "contract",
+      "gain": 0.21,
+      "duration_samples": 12960
+    },
+    {
+      "frame": 456,
+      "sample": 729600,
+      "source": "source/new-audio/day-0.wav",
+      "kind": "day",
+      "gain": 0.33,
+      "duration_samples": 10560
+    },
+    {
+      "frame": 456,
+      "sample": 729600,
+      "source": "source/new-audio/tape-0.wav",
+      "kind": "tape",
+      "gain": 0.22,
+      "duration_samples": 16320
+    },
+    {
+      "frame": 480,
+      "sample": 768000,
+      "source": "source/new-audio/contract-14.wav",
+      "kind": "contract",
+      "gain": 0.17976,
+      "duration_samples": 12960
+    },
+    {
+      "frame": 480,
+      "sample": 768000,
+      "source": "source/new-audio/tape-1.wav",
+      "kind": "tape",
+      "gain": 0.22,
+      "duration_samples": 16320
+    },
+    {
+      "frame": 492,
+      "sample": 787200,
+      "source": "source/new-audio/day-1.wav",
+      "kind": "day",
+      "gain": 0.33,
+      "duration_samples": 10560
+    },
+    {
+      "frame": 504,
+      "sample": 806400,
+      "source": "source/new-audio/tape-2.wav",
+      "kind": "tape",
+      "gain": 0.22,
+      "duration_samples": 16320
+    },
+    {
+      "frame": 516,
+      "sample": 825600,
+      "source": "source/new-audio/contract-15.wav",
+      "kind": "contract",
+      "gain": 0.1344,
+      "duration_samples": 12960
+    },
+    {
+      "frame": 528,
+      "sample": 844800,
+      "source": "source/new-audio/day-2.wav",
+      "kind": "day",
+      "gain": 0.33,
+      "duration_samples": 10560
+    },
+    {
+      "frame": 528,
+      "sample": 844800,
+      "source": "source/new-audio/tape-3.wav",
+      "kind": "tape",
+      "gain": 0.22,
+      "duration_samples": 16320
+    },
+    {
+      "frame": 552,
+      "sample": 883200,
+      "source": "source/new-audio/contract-16.wav",
+      "kind": "contract",
+      "gain": 0.08903999999999998,
+      "duration_samples": 12960
+    },
+    {
+      "frame": 552,
+      "sample": 883200,
+      "source": "source/new-audio/tape-4.wav",
+      "kind": "tape",
+      "gain": 0.22,
+      "duration_samples": 16320
+    },
+    {
+      "frame": 564,
+      "sample": 902400,
+      "source": "source/new-audio/release-3.wav",
+      "kind": "release",
+      "gain": 0.34,
+      "duration_samples": 9600
+    },
+    {
+      "frame": 588,
+      "sample": 940800,
+      "source": "source/new-audio/flow-4.wav",
+      "kind": "flow",
+      "gain": 0.23,
+      "duration_samples": 5760
+    },
+    {
+      "frame": 600,
+      "sample": 960000,
+      "source": "source/new-audio/contract-17.wav",
+      "kind": "contract",
+      "gain": 0.063,
+      "duration_samples": 12960
+    },
+    {
+      "frame": 612,
+      "sample": 979200,
+      "source": "source/new-audio/flow-5.wav",
+      "kind": "flow",
+      "gain": 0.23,
+      "duration_samples": 5760
+    }
+  ]
+}

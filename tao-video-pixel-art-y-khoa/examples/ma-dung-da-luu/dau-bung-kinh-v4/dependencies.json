@@ -1,0 +1,248 @@
+{
+  "pinned_base_commit": "9869070d6b855bdacc1806b8118fdcbded74d6f7",
+  "repository": "PhanHa0210/VID-PIXEL-SPK-68",
+  "approval": "final V4 user approved 2026-12-25 17:22 ICT",
+  "source_checkpoint_sha256": "52bdaaf7c11a12387baccb1ad3481da612c7290f2dd75a786b608eeeed5a8886",
+  "approved_mp4_sha256": "75f20ba1ffbc820a7bd3a118ed1efa224323107813cabb218b53a1e76b880482",
+  "approved_proof_sha256": "4a3b7c725447d143015fd0b03663868bac908c897cbc10ea95e0ac7ca9c7228f",
+  "audio_original_bank": "code regenerates used WAVs and three 4-stem seed sets; bank manifest tracks exact full source and unused older care sample; no raw audio duplicated",
+  "dependencies": [
+    {
+      "path": "render.py",
+      "archive_path": "render.py",
+      "sha256": "8d8f98be7b710ac1ad0457c694fc1a380fd810eb2c650d1c9bed98be730422fc"
+    },
+    {
+      "path": "audio_new.py",
+      "archive_path": "audio_new.py",
+      "sha256": "86e6ff9fe90c6c0210bb1f846f6c4e8695dcb47439797c5061a6452bb7366df4"
+    },
+    {
+      "path": "qa.py",
+      "archive_path": "qa.py",
+      "sha256": "15bce37a4856155b3cac69980cdf3cc0f1d0c600daf154f7400e61b7c32f07de"
+    },
+    {
+      "path": "visual-preflight.json",
+      "archive_path": "visual-preflight.json",
+      "sha256": "fbac7022805a1ebf3396be008b7737d7ede8498c4ca83ecbbc246abab267ca3b"
+    },
+    {
+      "path": "timeline_audio.json",
+      "archive_path": "timeline_audio.json",
+      "sha256": "4c6752aed1064f246dd693570e41ed59945de500d7b05450eb94f42b0c7f7fd0"
+    },
+    {
+      "path": "concat.txt",
+      "archive_path": "concat.txt",
+      "sha256": "64b97a8b2ae9f44aabdd98bd961905117f0c921328fd4dc4a2a304987012095d"
+    },
+    {
+      "path": "PIX-Dau-Bung-Kinh-V4.json",
+      "archive_path": "PIX-Dau-Bung-Kinh-V4.json",
+      "sha256": "0cc89d39244e29e8238dd991985d8df894b774f9fbb2614eb53e1b1cc144d435"
+    },
+    {
+      "path": "proof/comparison.png",
+      "archive_path": "proof/comparison.png",
+      "sha256": "5e5701f04a77341728451018502930ec1058dcdf8fa96d5fd50d564c158bed45"
+    },
+    {
+      "path": "proof/wide.png",
+      "archive_path": "proof/wide.png",
+      "sha256": "68e85b34751badedbc727d1aaeff5b6e25b61552ac929ce3dd625ba4c9308972"
+    },
+    {
+      "path": "proof/close.png",
+      "archive_path": "proof/close.png",
+      "sha256": "dd03e68011169efc9d48c3bf717285d42684f17ee8e7d06267cd5a8e6bc740ec"
+    },
+    {
+      "path": "proof/phone.png",
+      "archive_path": "proof/phone.png",
+      "sha256": "e4f6b9a17fa44c5c66ffbc80f44b22b39519fa6d779ec14247b15833e0930b79"
+    },
+    {
+      "path": "source/ASSET-MANIFEST.json",
+      "archive_path": "source/ASSET-MANIFEST.json",
+      "sha256": "316df67edbef374200c140d4b9d91cd3e9f42abd48fe218632a2ff7d1407044a"
+    },
+    {
+      "path": "source/new-audio/MANIFEST.json",
+      "archive_path": "source/new-audio/MANIFEST.json",
+      "sha256": "59f7476af6b6381e3e38b862748728134ff0ce64a43b9511670a4ca1660429b1"
+    },
+    {
+      "path": "check_visual_preflight.py",
+      "repo_path": "tao-video-pixel-art-y-khoa/scripts/check_visual_preflight.py",
+      "git_blob_sha1": "bb27094cd90a09155e00077994e195427a5b8fd2",
+      "sha256": "860235d81483e5c93a925b07e80a48284398e45a71b784f2b73709a741dd820d"
+    },
+    {
+      "path": "canonical/camera-shot-direction-pixel-art/scripts/camera_motion.py",
+      "repo_path": "camera-shot-direction-pixel-art/scripts/camera_motion.py",
+      "git_blob_sha1": "caf0efe7be172bc0e0b3c92d76066ad528a28b0e",
+      "sha256": "a39cc4f892ec2fb3e36b6ed976a06ced7f6fdd4b15bbdfefd2dd29b369476abd"
+    },
+    {
+      "path": "canonical/tao-video-pixel-art-y-khoa/assets/Nunito-OFL.txt",
+      "repo_path": "tao-video-pixel-art-y-khoa/assets/Nunito-OFL.txt",
+      "git_blob_sha1": "b6150b746fa233d62485eaccb2451483e2768f83",
+      "sha256": "eb66088ba8c33d878d85184f42ff4bbc179edc04a7b1052f9cbc1f8913b16ba3"
+    },
+    {
+      "path": "canonical/tao-video-pixel-art-y-khoa/assets/Nunito.ttf",
+      "repo_path": "tao-video-pixel-art-y-khoa/assets/Nunito.ttf",
+      "git_blob_sha1": "2ec1f4b0676c83ef33049db87b311171699e9192",
+      "sha256": "bb55a5ca5c2042335b3991af27c4d0705d0ef41cac6164ac737fd8f2a1e85207"
+    },
+    {
+      "path": "canonical/tao-video-pixel-art-y-khoa/assets/vong-tranh-thai-style.json",
+      "repo_path": "tao-video-pixel-art-y-khoa/assets/vong-tranh-thai-style.json",
+      "git_blob_sha1": "baeec6d47add29175410d3be38df0435a452db50",
+      "sha256": "a2c3539eb04e3049080e3e1a68d3b72f89665ec698cccf61d2478aaa7d5509cd"
+    },
+    {
+      "path": "canonical/tao-video-pixel-art-y-khoa/assets/thu-vien/tua-nhanh-pixel/ve_thanh_phan.py",
+      "repo_path": "tao-video-pixel-art-y-khoa/assets/thu-vien/tua-nhanh-pixel/ve_thanh_phan.py",
+      "git_blob_sha1": "c40d0d580bb91dfe139f94fcb45783d1d38a2bb1",
+      "sha256": "553b3c4a9c126cf35e876e6865eda7382639c269b21d794ceed6114402d8a87c"
+    },
+    {
+      "path": "canonical/tao-video-pixel-art-y-khoa/scripts/chu_pixel.py",
+      "repo_path": "tao-video-pixel-art-y-khoa/scripts/chu_pixel.py",
+      "git_blob_sha1": "2d962742674a2d3f5cecf6283dd54e0d06619765",
+      "sha256": "eaa5b22485dc73af09fd8a0879e784ef69dc7748f0263fa91b644a0609fe197f"
+    },
+    {
+      "path": "canonical/tao-video-pixel-art-y-khoa/scripts/chu_pixel_bcs_v10.py",
+      "repo_path": "tao-video-pixel-art-y-khoa/scripts/chu_pixel_bcs_v10.py",
+      "git_blob_sha1": "7d4d73933bd9154e0dd69ab30756587e0cbac6bc",
+      "sha256": "37e26811c70402274fc7ff32362ea7e8915d2ae47e64e741a61240a4dd8ea833"
+    },
+    {
+      "path": "source/anatomy/mask-kenh-ctc-v6.png",
+      "repo_path": "tao-video-pixel-art-y-khoa/assets/thu-vien/nam-am-dao-v15/mat-cat-nghi-v6/mask-kenh-ctc-v6.png",
+      "git_blob_sha1": "14f19d3249f98cc1319ad2f2c0b7371278ac925f",
+      "sha256": "51d0c95b6cf8229b1cf35643b9ead8e49ff206b7331a00c2ab80a6dfe097c04d"
+    },
+    {
+      "path": "source/anatomy/mask-tong-v6.png",
+      "repo_path": "tao-video-pixel-art-y-khoa/assets/thu-vien/nam-am-dao-v15/mat-cat-nghi-v6/mask-tong-v6.png",
+      "git_blob_sha1": "25f719f4d22239cd22f1d083384b098bf3548b37",
+      "sha256": "2d57e40c9811f50796ae53767fe70099a04619e3e0782fdb5e31ee459d5c4e28"
+    },
+    {
+      "path": "source/anatomy/mask-thong-ctc-ad-v6.png",
+      "repo_path": "tao-video-pixel-art-y-khoa/assets/thu-vien/nam-am-dao-v15/mat-cat-nghi-v6/mask-thong-ctc-ad-v6.png",
+      "git_blob_sha1": "ad887d3a9a099e103902f29d4af088e622225c01",
+      "sha256": "edd5c33b2f40aed44d316ae017575745073f352f313c1aee5827592c336c8be6"
+    },
+    {
+      "path": "source/anatomy/mask-am-dao-v6.png",
+      "repo_path": "tao-video-pixel-art-y-khoa/assets/thu-vien/nam-am-dao-v15/mat-cat-nghi-v6/mask-am-dao-v6.png",
+      "git_blob_sha1": "2e8bdcdf73a7d8c276a9deaf7e898b8b3a2a5d74",
+      "sha256": "6d0765b3b312891120854aef7c956e90a529e385407557fe5ad66b24ccd10c3a"
+    },
+    {
+      "path": "source/anatomy/mat-cat-tc-ctc-ad-v6.png",
+      "repo_path": "tao-video-pixel-art-y-khoa/assets/thu-vien/nam-am-dao-v15/mat-cat-tu-cung-am-dao-nghi-360x640.png",
+      "git_blob_sha1": "b50b8a368a193f46836dda057a60d5994f052cc0",
+      "sha256": "88988ab8323f246083e264db10268e07a2b632c2a1fc7980a04dcb2f61c4b3f9"
+    },
+    {
+      "path": "source/anatomy/lop-long-v6.png",
+      "repo_path": "tao-video-pixel-art-y-khoa/assets/thu-vien/nam-am-dao-v15/mat-cat-nghi-v6/lop-long-v6.png",
+      "git_blob_sha1": "8ce3cfb043b434c5f0c5c8a88d19f317a76f3946",
+      "sha256": "91230b17831e3db288eb041f150a5f18660dbc31cf02e2311b82201d882abc3e"
+    },
+    {
+      "path": "source/anatomy/lop-nep-thanh-am-dao-v6.png",
+      "repo_path": "tao-video-pixel-art-y-khoa/assets/thu-vien/nam-am-dao-v15/mat-cat-nghi-v6/lop-nep-thanh-am-dao-v6.png",
+      "git_blob_sha1": "0bedf15c28499b08e3c4723d9abe7d127808ac40",
+      "sha256": "6238e5307edd2e6f7d780f1cb7b6dc61cf7e8144c19bd47ed0fd9b377ad45f90"
+    },
+    {
+      "path": "source/anatomy/mask-buong-tu-cung-v6.png",
+      "repo_path": "tao-video-pixel-art-y-khoa/assets/thu-vien/nam-am-dao-v15/mat-cat-nghi-v6/mask-buong-tu-cung-v6.png",
+      "git_blob_sha1": "66894146d28dbd1765f1b7a593a38630f80ad108",
+      "sha256": "cb1d58fa7530d0df12bd5799c253bb37a18cee7429408e2988f8d8d6c5eb21f4"
+    },
+    {
+      "path": "source/anatomy/lop-mo-v6.png",
+      "repo_path": "tao-video-pixel-art-y-khoa/assets/thu-vien/nam-am-dao-v15/mat-cat-nghi-v6/lop-mo-v6.png",
+      "git_blob_sha1": "c286d2f6712f941a40d2197d433801673e9dd3fc",
+      "sha256": "0349e52b92abeaeed94deda284c7e78a4d988fbd2eda1114ff50fff38b81b0d2"
+    },
+    {
+      "path": "source/anatomy/anchors-v6.json",
+      "repo_path": "tao-video-pixel-art-y-khoa/examples/ma-dung-da-luu/tinh-trung-song-v8/source/anatomy/anchors-v6.json",
+      "git_blob_sha1": "c8da4cd9653af51a214d02c857fdb6d410eae56d",
+      "sha256": "218c7003b5eef79d0a648c1a26c14c044ce89eac88b363827dcf2908e7018fde"
+    },
+    {
+      "path": "source/period-v9/v9-niem-mac-day.png",
+      "repo_path": "tao-video-pixel-art-y-khoa/assets/thu-vien/tinh-trung-gap-trung-va-ngay-kinh/v9-niem-mac-day.png",
+      "git_blob_sha1": "09fa98c0e62e410b6b01e11a576b8af6a204e1d8",
+      "sha256": "ec738e3b4c93b13010f593ab6b3fea1a0156d8acc70abdefc298665f8383fa9f"
+    },
+    {
+      "path": "source/period-v9/v9-niem-mac-dang-bong.png",
+      "repo_path": "tao-video-pixel-art-y-khoa/assets/thu-vien/tinh-trung-gap-trung-va-ngay-kinh/v9-niem-mac-dang-bong.png",
+      "git_blob_sha1": "145f7ba0fea7b343548d65279fd29bf52d0c7c7d",
+      "sha256": "01f3c32933cd9eb3a7072d89dfa2fe0bbe2b4541d680f9cd311a6a6ac613535c"
+    },
+    {
+      "path": "source/period-v9/v9-niem-mac-mong.png",
+      "repo_path": "tao-video-pixel-art-y-khoa/assets/thu-vien/tinh-trung-gap-trung-va-ngay-kinh/v9-niem-mac-mong.png",
+      "git_blob_sha1": "27022bac4c3e34e5071394d47094016c211f73dc",
+      "sha256": "162e8063725c398e7937f48d2fa702b48915f7b773c73da6c417e0f0ec281482"
+    },
+    {
+      "path": "source/period-v9/v9-manh-bong.png",
+      "repo_path": "tao-video-pixel-art-y-khoa/assets/thu-vien/tinh-trung-gap-trung-va-ngay-kinh/v9-manh-bong.png",
+      "git_blob_sha1": "e3cfd985e718eb3579fe862bcc7b073ea64043aa",
+      "sha256": "1d084bd108f8afaa128a5b7971962983051eb91f838dfaadc8bc63a4fef06957"
+    },
+    {
+      "path": "source/period-v9/v9-giot-mau-dang-roi.png",
+      "repo_path": "tao-video-pixel-art-y-khoa/assets/thu-vien/tinh-trung-gap-trung-va-ngay-kinh/v9-giot-mau-dang-roi.png",
+      "git_blob_sha1": "3afbcbc3af7f914893a13e5eecadb76627c7ea2b",
+      "sha256": "828b69e17329b4efa607c97ebabef6c59c31ada85dc9c53b0aa8b24f75c557a7"
+    },
+    {
+      "path": "source/period-v9/v9-giot-mau-khi-cham.png",
+      "repo_path": "tao-video-pixel-art-y-khoa/assets/thu-vien/tinh-trung-gap-trung-va-ngay-kinh/v9-giot-mau-khi-cham.png",
+      "git_blob_sha1": "5e4bff67ff33ef9fc3572df5f3fb668693c6a986",
+      "sha256": "7de08c81a4da93a41abdff994d0aeb5151f667a21e36a973dd1b5c3548dd7f75"
+    },
+    {
+      "path": "source/period-v9/v9-dong-chay.png",
+      "repo_path": "tao-video-pixel-art-y-khoa/assets/thu-vien/tinh-trung-gap-trung-va-ngay-kinh/v9-dong-chay.png",
+      "git_blob_sha1": "9c7b59dd538afca61add5e0b72312ce91589aa22",
+      "sha256": "68108775c08242e7af71ec92a79439468fd91b000772657164a711442bcf3826"
+    },
+    {
+      "path": "source/period-v9/than-tu-cung-va-ong-am-dao.png",
+      "repo_path": "tao-video-pixel-art-y-khoa/assets/thu-vien/tinh-trung-gap-trung-va-ngay-kinh/than-tu-cung-va-ong-am-dao.png",
+      "git_blob_sha1": "578d5f1b88412c1646173561b51c7d7c47f1aff8",
+      "sha256": "fd109b3ed77228a10b125559bb437ff4a20e7e820348e7f0f816210543aa42fa"
+    },
+    {
+      "path": "source/BG03.png",
+      "repo_path": "tao-video-pixel-art-y-khoa/assets/thu-vien/nen-template-03/Nen-Template-03-360x640.png",
+      "git_blob_sha1": "61438571af612f72d7792636ecab4df199bc3e62",
+      "sha256": "31d7e470b4d2ed8badb8bc2e659780f8ab28d22e0068dccc6ccf92b36c9caee0"
+    },
+    {
+      "path": "README.md",
+      "archive_path": "README.md",
+      "sha256": "af27a30cc56a6c3efc18015ff5fda3b3929e981d999fe1f0b2ae8a8e9917ee3d"
+    },
+    {
+      "path": "generate_bank.py",
+      "archive_path": "generate_bank.py",
+      "sha256": "168ed23e54157ec61d6a2e83eb3a167db792673e6f6f27289b86f492dc705db0"
+    }
+  ]
+}

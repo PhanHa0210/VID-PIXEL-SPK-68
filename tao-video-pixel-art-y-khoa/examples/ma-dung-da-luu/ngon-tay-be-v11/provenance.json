@@ -1,0 +1,66 @@
+{
+  "canonical_assets": {
+    "assets/Nen-Template-03-360x640.png": "tao-video-pixel-art-y-khoa/assets/thu-vien/nen-template-03/Nen-Template-03-360x640.png",
+    "assets/Nunito.ttf": "tao-video-pixel-art-y-khoa/assets/Nunito.ttf",
+    "assets/Nunito-OFL.txt": "tao-video-pixel-art-y-khoa/assets/Nunito-OFL.txt",
+    "assets/thu-vien/tua-nhanh-pixel/ve_thanh_phan.py": "tao-video-pixel-art-y-khoa/assets/thu-vien/tua-nhanh-pixel/ve_thanh_phan.py",
+    "refs/uterus-v6.png": "tao-video-pixel-art-y-khoa/assets/thu-vien/nam-am-dao-v15/mat-cat-tu-cung-am-dao-nghi-360x640.png",
+    "refs/mask-v6.png": "tao-video-pixel-art-y-khoa/assets/thu-vien/nam-am-dao-v15/mat-cat-nghi-v6/mask-buong-tu-cung-v6.png",
+    "scripts/chu_pixel.py": "tao-video-pixel-art-y-khoa/scripts/chu_pixel.py",
+    "scripts/chu_pixel_bcs_v10.py": "tao-video-pixel-art-y-khoa/scripts/chu_pixel_bcs_v10.py",
+    "audio/assets/action-bank/manifest.json": "rhythmic-sfx-pixel-art/assets/action-bank/manifest.json",
+    "audio/assets/action-bank/wav/bio__pulse__firm.wav": "rhythmic-sfx-pixel-art/assets/action-bank/wav/bio__pulse__firm.wav",
+    "audio/assets/action-bank/wav/bio__pulse__soft.wav": "rhythmic-sfx-pixel-art/assets/action-bank/wav/bio__pulse__soft.wav",
+    "audio/assets/action-bank/wav/contact__slip__soft.wav": "rhythmic-sfx-pixel-art/assets/action-bank/wav/contact__slip__soft.wav",
+    "audio/assets/action-bank/wav/contact__soft-touch__firm.wav": "rhythmic-sfx-pixel-art/assets/action-bank/wav/contact__soft-touch__firm.wav",
+    "audio/assets/action-bank/wav/contact__soft-touch__soft.wav": "rhythmic-sfx-pixel-art/assets/action-bank/wav/contact__soft-touch__soft.wav",
+    "audio/assets/action-bank/wav/liquid__absorb__firm.wav": "rhythmic-sfx-pixel-art/assets/action-bank/wav/liquid__absorb__firm.wav",
+    "audio/assets/action-bank/wav/liquid__absorb__soft.wav": "rhythmic-sfx-pixel-art/assets/action-bank/wav/liquid__absorb__soft.wav",
+    "audio/assets/action-bank/wav/navigation__accel__soft.wav": "rhythmic-sfx-pixel-art/assets/action-bank/wav/navigation__accel__soft.wav",
+    "audio/assets/action-bank/wav/navigation__lock__firm.wav": "rhythmic-sfx-pixel-art/assets/action-bank/wav/navigation__lock__firm.wav",
+    "audio/assets/action-bank/wav/navigation__reveal__firm.wav": "rhythmic-sfx-pixel-art/assets/action-bank/wav/navigation__reveal__firm.wav",
+    "audio/assets/action-bank/wav/navigation__tick__firm.wav": "rhythmic-sfx-pixel-art/assets/action-bank/wav/navigation__tick__firm.wav",
+    "audio/assets/action-bank/wav/navigation__tick__soft.wav": "rhythmic-sfx-pixel-art/assets/action-bank/wav/navigation__tick__soft.wav",
+    "audio/assets/action-bank/wav/strain__release__firm.wav": "rhythmic-sfx-pixel-art/assets/action-bank/wav/strain__release__firm.wav",
+    "audio/assets/action-bank/wav/strain__release__soft.wav": "rhythmic-sfx-pixel-art/assets/action-bank/wav/strain__release__soft.wav",
+    "audio/assets/action-bank/wav/strain__stretch__soft.wav": "rhythmic-sfx-pixel-art/assets/action-bank/wav/strain__stretch__soft.wav"
+  },
+  "stock_hud_unchanged": true,
+  "scoped_config_note": "vong-tranh-thai-style.json and local registry/crop/gate scripts are exact project inputs, not global updates.",
+  "clinical_references": [
+    "https://virtualhumanembryo.lsuhsc.edu/heirloom/stage_descriptions/Stage_15.html",
+    "https://virtualhumanembryo.lsuhsc.edu/heirloom/stage_descriptions/Stage_17.html",
+    "https://virtualhumanembryo.lsuhsc.edu/heirloom/stage_descriptions/Stage_20.html",
+    "https://virtualhumanembryo.lsuhsc.edu/heirloom/stage_descriptions/Stage_22.html",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6234077/ figure1 whole-mount Carnegie actual images",
+    "https://clinicalpub.com/development-of-the-limbs/ figure19.1 SEM A-F (visual orientation only, not reproduced)",
+    "https://www.ncbi.nlm.nih.gov/books/NBK538240/",
+    "https://pubmed.ncbi.nlm.nih.gov/21901820/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7644521/",
+    "https://virtualhumanembryo.lsuhsc.edu/heirloom/stage_descriptions/Stage_20.html",
+    "https://virtualhumanembryo.lsuhsc.edu/HEIRLOOM/Stage_Descriptions/Stage_22.html"
+  ],
+  "approved_components": [
+    "local gestational sac in approved resting V6 cavity; embryo morphology and connected hand plate",
+    "five digital ray contours; four gap-specific recession fronts; tissue-cell glyphs confined to actual lost mask",
+    "gentle flex, independent distal axes, proximal pinned",
+    "canonical HUD compact top-left; optional density via two original scrub calls, hand alpha protected"
+  ],
+  "art_not_default": "Only exact final project is an approved example; new embryo/hand drawings and scratch adapter are not replacing stock anatomy/HUD.",
+  "shape_metrics": {
+    "plate_pixels": 10115,
+    "ray_stage_pixels": 10471,
+    "tip_outgrowth_new_pixels": 827,
+    "web_regression_pixels": 937,
+    "late_digits_new_pixels": 503,
+    "root_mask_intersects_torso_pixels": 5229,
+    "final_tip_count": 5,
+    "gap_count": 4
+  },
+  "actual_true_web_recession_px": [
+    43,
+    52,
+    68,
+    34
+  ]
+}

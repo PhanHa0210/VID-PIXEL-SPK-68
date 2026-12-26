@@ -26,3 +26,12 @@ Nhấn tại điểm tiếp xúc, một cú khóa–zoom vào vệt dịch, bả
 
 ## Tại sao thai ngoài tử cung? · V20 đã duyệt
 [Bản lưu độc lập và MP4](../examples/ma-dung-da-luu/thai-ngoai-tu-cung-v20/README.md) · [Bài học](mau-thai-ngoai-tu-cung-v20.md) · [Component](../assets/thu-vien/voi-trung-v20/README.md). 4 stem lossless Adventure G, 727209/142 BPM, 50/35/40/35, không duck của riêng clip; có mã phối, marker 3 soạt/zoom, timeline và proof phồng–rách–rỉ.
+
+## Tại sao đến ngày lại đau bụng? · V4 đã duyệt (25-12-2026)
+
+[Bản lưu độc lập và phục hồi](../examples/ma-dung-da-luu/dau-bung-kinh-v4/README.md) · [Mã dựng](../examples/ma-dung-da-luu/dau-bung-kinh-v4/render.py) · [Mã âm riêng](../examples/ma-dung-da-luu/dau-bung-kinh-v4/audio_new.py) · [103 cue](../examples/ma-dung-da-luu/dau-bung-kinh-v4/timeline_audio.json) · [PIX](../examples/ma-dung-da-luu/dau-bung-kinh-v4/PIX-Dau-Bung-Kinh-V4.json).
+
+Cảnh co cơ cục bộ, từng xung dòng kinh **trong lòng** qua CTC/âm đạo, mạch nuôi cơ **trong thành** bị hẹp tạm khi co và giãn lại; ba nhịp mở, cam tăng nấc, reticle rồi leader bám theo mạch cả lúc zoom. HUD 1→2→3 ngày, đau thường dịu sau 2–3 ngày. Minh họa cơ chế hay gặp, không áp mức co/giãn hoặc mốc ngày cho mọi người. BG03, 21,6 s, 648f. Công thức phối đã duyệt riêng bài này: Adventure C 684271/150 BPM, stem 25/30/35/30, BGM bus −5 dB; SFX +2 dB, không duck. Không đổi mặc định toàn thư viện.
+
+## Ngón tay bé hình thành thế nào? · V11 đã duyệt (26-12-2026)
+[Mã tổng và khôi phục](../examples/ma-dung-da-luu/ngon-tay-be-v11/README.md) · [Timeline](../examples/ma-dung-da-luu/ngon-tay-be-v11/audio/timeline_audio.json) · [Bài học](bai-hoc-v11-hanh-dong-am-camera.md). 5 dải ngưng tụ, 4 vùng mô kẽ mất đúng mask, 4 khe sâu dần, 5 ngón co/nhả nhẹ cuối. 2 nhịp mở, label theo điểm neo, HUD stock và scratch adapter tùy cảnh, all-frame social vùng hoạt động. 16,8s, 60 cue; không ép số cue/seed/mix. Chỉ lưu V11, không thay anatomy chung.

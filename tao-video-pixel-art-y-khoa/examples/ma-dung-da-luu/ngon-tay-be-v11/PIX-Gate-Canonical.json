@@ -1,0 +1,35 @@
+{
+  "technical": {
+    "sha256": "aa3e62f9b4728f021679229185d38f949eb41b53375cac246dc129df90f5d62d",
+    "format": "1080x1920 H264 AAC 30fps faststart",
+    "decode": "pass",
+    "duration": 16.8,
+    "frames": "504"
+  },
+  "checks": {
+    "source_and_anatomy": {
+      "status": "pass",
+      "evidence": "Approved V10 exact source/asset SHA preserved. Final-only independent distal flex 31 frames f427–457, original shape resumes; one connected mask and four gaps all open, proximal rows exact per pose. 21 source RGB milestone frames exactly match V10 before/after movement."
+    },
+    "silent_story": {
+      "status": "pass",
+      "evidence": "Actual four same-time V10/V11 frames decoded and reviewed; light distal finger flex/relax with existing glint, exact original educational story and five-digit settled result."
+    },
+    "text_and_social_safe": {
+      "status": "pass",
+      "evidence": "772 text boxes over 504 frames, all zero overlap/out-of-safe; 402 macro whole palm and adjacent checks, 84 final palm bounds including all flex poses pass. Actual canonical TikTok/Reels proof reviewed."
+    },
+    "camera_and_time": {
+      "status": "pass",
+      "evidence": "Exact V10 timings, camera and 16.8s/504 frames; only final local finger pose changed f427–457. Max angle 3.8°, measured max local 3.23px / native screen 4.47px."
+    },
+    "sound_and_rhythm": {
+      "status": "pending",
+      "evidence": "Exact V10 ADTS AAC SHA 31f38cb1…, same 60 cues, −17.47 LUFS/−1.52 dBTP, no new effects. Subjective continuous listening unavailable."
+    },
+    "continuous_playback": {
+      "status": "pending",
+      "evidence": "Actual 504 frame video and full AAC decode all streams, exact source RGB milestone tests and actual decoded before/after; continuous subjective playback pending."
+    }
+  }
+}

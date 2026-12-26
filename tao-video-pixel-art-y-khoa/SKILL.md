@@ -13,6 +13,8 @@ Tạo một video giải thích bằng hành động nhìn thấy được. Mặ
 
 ## Thứ tự xử lý theo yêu cầu
 
+**PRE-FLIGHT kho mẫu (bắt buộc trước khi vẽ hoặc sửa component).** Tra [thư viện tài sản](references/thu-vien-tai-san.md), registry và mã các bản đã chốt; mở hình/khung thực của mẫu đúng loại, xác minh canonical/variant. Lập bảng component → tên nhóm → đường dẫn/code/phiên bản/hash → cách dùng → proof. Nếu đã có mẫu phù hợp, dùng **đúng mã hoặc asset gốc và preset đã duyệt**, không tự vẽ lại hay đổi biến thể mặc định. Chỉ vẽ mới khi tìm thật sự không có mẫu phù hợp; ghi lý do và duyệt hình trước diễn hoạt. Mỗi lần feedback đổi component, chạy lại cổng này. [Cách kiểm kho và mẫu ghi bằng chứng](references/asset-first-preflight.md).
+
 1. **Nội dung và kịch bản.** Từ tình huống quen thuộc với khán giả, chốt câu hỏi và kiểm cơ chế bằng nguồn y khoa. Dựa vào mẫu mặc định để viết mạch hình, chữ, điểm bám và cơ hội bắt nhịp. Với yêu cầu chỉ viết kịch bản hoặc đọc trước, bàn giao ở bước này. [Luồng nội dung](references/luong-noi-dung.md)
 2. **Phân cảnh.** Với yêu cầu làm video, dùng [Camera & Shot Direction](../camera-shot-direction-pixel-art/SKILL.md) để chọn góc, cấp zoom, điểm neo và phần mỗi cú máy cần cho thấy. Dùng tên hành động để đánh dấu các khoảnh khắc trước khi gán số khung.
 3. **Cổng duyệt hình tĩnh (bắt buộc trước khi khóa timeline).** Đọc [chuẩn hình trước diễn hoạt](references/chuan-hinh-truoc-dien-hoat.md). Tra mẫu đã chốt trước; hình mới phải có ảnh nguồn đối chiếu, hình tĩnh ở góc thường và khung cận nhất; với bối cảnh mới, kiểm phối cảnh từ đúng vị trí camera, không chỉ kiểu kiến trúc, ít nhất các tư thế chính ở đầu–tiếp xúc–kết quả. Không khóa timeline hoặc dựng clip khi hình sai tỷ lệ, méo, thiếu chi tiết hoặc không cùng phong cách Pixel. Sửa phần ảnh trước, kiểm lại ở cỡ điện thoại; hình đã chốt giữ nguyên. Đối với asset chủ đạo mới, chưa từng duyệt và khó tái sử dụng, ưu tiên gửi bảng duyệt hình trước khi sản xuất toàn clip.
@@ -108,3 +110,10 @@ Dùng [mẫu V15 đã duyệt](references/mau-nam-am-dao-v15.md) khi cần tách
 - [Mặt cắt nghỉ V6](references/mau-mat-cat-tu-cung-am-dao-nghi.md): giữ dáng V3, lỗ ngoài CTC hẹp, nếp ngang thành âm đạo; lớp, mask và neo đồng bộ theo khóa `tu-cung-am-dao-nghi`. Giữ nguyên V15 lịch sử.
 - [Rà soát 21/12](references/ra-soat-21-12.md): kinh nghiệm chọn mẫu và kiểm trước/sau render; chỉ đưa tài sản đã chốt vào mặc định.
 - [Video và mã nguồn đã lưu](references/video-va-ma-nguon-ban-luu.md): tra MP4 và mã dựng tổng đúng phiên bản trước khi tái dùng cả bài; phân biệt bản duyệt, bản tạm và mã chưa xác minh.
+
+### Câu hành động trước khi chốt hiệu ứng
+
+Chọn một biến đổi vật lý giải thích câu hỏi; cho thấy trạng thái trước, tác động và phản ứng trên chính mô/đạo cụ, rồi hậu quả. Dùng [định tuyến hành động–Foley–camera](../rhythmic-sfx-pixel-art/references/hanh-dong-va-sfx.md) khi thiết kế đoạn thử, không yêu cầu mỗi clip phải có mọi loại hiệu ứng. Học cách dàn nhịp từ tham chiếu, không sao chép nhạc/SFX; giữ mẫu hình và âm đã duyệt. Sửa hình sai giải phẫu/tỷ lệ trước khi thêm âm hoặc rung.
+
+### Cổng hành động–âm–camera và khung an toàn (26/12)
+Áp dụng [bài học V11 đã chốt](references/bai-hoc-v11-hanh-dong-am-camera.md): cơ chế và motion/contour đúng trước FX; nhịp theo hành động, selective hit/tail, camera có neo, bbox cả vùng hoạt động + chi liền kề trong safe; kiểm actual decoded proof. Tra asset thật trước khi vẽ. Không mặc định số lượng cue/seed của một video.

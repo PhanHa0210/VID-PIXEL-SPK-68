@@ -40,3 +40,10 @@ Khi người xem cần đường bao để định hướng, giữ nó qua cả 
 ### Zoom của góc nhìn, không phải lắc chủ thể
 
 Khi feedback chỉ rõ một cảnh, gắn camera vào cue **của đúng cảnh đó**. Trong [Căng tức ngực V21](../tao-video-pixel-art-y-khoa/references/mau-nguc-cang-tuc-khi-co-thai-v21.md), các pop mô tuyến 2–4–1 điều khiển zoom vào và nhả ra toàn cảnh; đoạn máu bắt đầu có hai cú nhấn khác. Ghép chữ sau camera, chiếu lại điểm đầu dây chỉ.
+
+## Điều khiển máy bằng biến đổi nhìn thấy
+
+Bám một landmark thật qua cận và lia; chốt điểm đến bằng trạng thái mới cần lộ, không phải tự động dịch máy trên mọi phách. Có thể dùng ease-in/out, đà tới đích đúng hit rồi giữ, hoặc follow liên tục theo mặt trước của dòng/hạt/sóng. Tác động mạnh chỉ punch/rung ngắn nếu cơ chế đọc rõ hơn; thấm, lan, chảy và biến dạng mềm ưu tiên máy ổn định hoặc bám mượt. [Câu hành động và SFX](../rhythmic-sfx-pixel-art/references/hanh-dong-va-sfx.md). Kiểm đủ hình trước–lúc–sau ở cùng landmark.
+
+## Giữ chính vùng biến đổi trong social-safe
+Theo [case V11](../tao-video-pixel-art-y-khoa/references/bai-hoc-v11-hanh-dong-am-camera.md): trước khi render cận, chiếu bbox thật của vùng hoạt động + bộ phận liền kề quan trọng qua camera, overlay UI social và kiểm mọi frame. Không chỉ kiểm tracker center. Reframe/giảm scale trước khi xuất; kick ngắn theo hit rồi settle. Nhịp đi theo cơ chế, không zoom/rung vì thiếu thay đổi vật liệu.

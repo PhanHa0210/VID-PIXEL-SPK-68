@@ -1,0 +1,756 @@
+{
+  "original": true,
+  "selected_seed": 684271,
+  "alternate_seeds": [
+    684277,
+    684289
+  ],
+  "BPM": 150,
+  "key": "C",
+  "bars": 8,
+  "synthesis": "independent original procedural work created in requested seeded VID workflow, no protected reconstruction/sampling",
+  "files": {
+    "source/new-audio/684271/bass.wav": {
+      "sha256": "34a8340e413c2cb2d66c15d42a2a492903486472ac0f51d5a2476cd0a32c3b9f",
+      "sample_rate": 48000,
+      "samples": 614400,
+      "kind": "music stem",
+      "active_in_v4": true
+    },
+    "source/new-audio/684271/drums.wav": {
+      "sha256": "26b4c10a69f42f15533b84be9ec0d396ec8d947d8190eae0e672ee0b0420255e",
+      "sample_rate": 48000,
+      "samples": 614400,
+      "kind": "music stem",
+      "active_in_v4": true
+    },
+    "source/new-audio/684271/harmony.wav": {
+      "sha256": "7e4568f6835f8c8dfda74d9731f58819d6164962fba54d76832f5951b8952f5b",
+      "sample_rate": 48000,
+      "samples": 614400,
+      "kind": "music stem",
+      "active_in_v4": true
+    },
+    "source/new-audio/684271/lead.wav": {
+      "sha256": "df92e595b8a45240b795a8e64d1c33bb4d298c9a2acc7bd9a554271965bb5f86",
+      "sample_rate": 48000,
+      "samples": 614400,
+      "kind": "music stem",
+      "active_in_v4": true
+    },
+    "source/new-audio/684277/bass.wav": {
+      "sha256": "34a8340e413c2cb2d66c15d42a2a492903486472ac0f51d5a2476cd0a32c3b9f",
+      "sample_rate": 48000,
+      "samples": 614400,
+      "kind": "music stem",
+      "active_in_v4": false
+    },
+    "source/new-audio/684277/drums.wav": {
+      "sha256": "d7e2a8e2cd2c9aed08524f22b30f9dcfd3956bd83708f4f7bf3c8fbf30ddc853",
+      "sample_rate": 48000,
+      "samples": 614400,
+      "kind": "music stem",
+      "active_in_v4": false
+    },
+    "source/new-audio/684277/harmony.wav": {
+      "sha256": "7e4568f6835f8c8dfda74d9731f58819d6164962fba54d76832f5951b8952f5b",
+      "sample_rate": 48000,
+      "samples": 614400,
+      "kind": "music stem",
+      "active_in_v4": false
+    },
+    "source/new-audio/684277/lead.wav": {
+      "sha256": "be82fe5a834f60fc2291f0ec0ff543f343af6cc2600bf94c480dfd190d1603de",
+      "sample_rate": 48000,
+      "samples": 614400,
+      "kind": "music stem",
+      "active_in_v4": false
+    },
+    "source/new-audio/684289/bass.wav": {
+      "sha256": "34a8340e413c2cb2d66c15d42a2a492903486472ac0f51d5a2476cd0a32c3b9f",
+      "sample_rate": 48000,
+      "samples": 614400,
+      "kind": "music stem",
+      "active_in_v4": false
+    },
+    "source/new-audio/684289/drums.wav": {
+      "sha256": "582e32a1e283c22cd3eaf8f4634aeae7feee7f14fd87d69a42c5ad4d1a6e4092",
+      "sample_rate": 48000,
+      "samples": 614400,
+      "kind": "music stem",
+      "active_in_v4": false
+    },
+    "source/new-audio/684289/harmony.wav": {
+      "sha256": "7e4568f6835f8c8dfda74d9731f58819d6164962fba54d76832f5951b8952f5b",
+      "sample_rate": 48000,
+      "samples": 614400,
+      "kind": "music stem",
+      "active_in_v4": false
+    },
+    "source/new-audio/684289/lead.wav": {
+      "sha256": "fe7d5e8c83ca8298a008bf387616562266ef3b6cd6f100716751cc98d61718cf",
+      "sample_rate": 48000,
+      "samples": 614400,
+      "kind": "music stem",
+      "active_in_v4": false
+    },
+    "source/new-audio/care-0.wav": {
+      "sha256": "31eec1d2c129467e49538798e12985c4f3b1a8fdba2e705ae5ab23f6179ddbe6",
+      "sample_rate": 48000,
+      "samples": 17760,
+      "kind": "original Foley",
+      "active_in_v4": false
+    },
+    "source/new-audio/compress-0.wav": {
+      "sha256": "093851dbc1831a52521a8b1a58d990dc1fdfdcf066b6bd83b1dd9e507290178f",
+      "sample_rate": 48000,
+      "samples": 12960,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/compress-1.wav": {
+      "sha256": "f95dc939d3f42c61e543af91fc3faa568cbc1152797b9cf826660b09e61f4d53",
+      "sample_rate": 48000,
+      "samples": 12960,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/compress-2.wav": {
+      "sha256": "3528383a3706cae1a7e64d64063e06f08114bca458cf8f3fd773c8288bb71e76",
+      "sample_rate": 48000,
+      "samples": 12960,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/contract-0.wav": {
+      "sha256": "118d072279c7d0dd90de0df292dcc253287c9419d3424c1b9b0f25b6929bc49d",
+      "sample_rate": 48000,
+      "samples": 12960,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/contract-1.wav": {
+      "sha256": "0ef5a780c0c1e636599dea0883b62d3f964382f984942e3ec64c0867827e644e",
+      "sample_rate": 48000,
+      "samples": 12960,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/contract-10.wav": {
+      "sha256": "16cb18c23b5ee15aadb597338e4b937c1681dbd788d9c31bac61bfbbd4a7738e",
+      "sample_rate": 48000,
+      "samples": 12960,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/contract-11.wav": {
+      "sha256": "56a8632745e0495c0139f00dc91df44ce782684f3a53b2db199bfafbdf8ca749",
+      "sample_rate": 48000,
+      "samples": 12960,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/contract-12.wav": {
+      "sha256": "4a075a805544126272f37f2ef7e3643d2c44b3932ab405ed83d46dfcce4b7e21",
+      "sample_rate": 48000,
+      "samples": 12960,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/contract-13.wav": {
+      "sha256": "2b9c342290464eed5fa915789e95a021cb11b64550e5693cfa503c0eadaf690b",
+      "sample_rate": 48000,
+      "samples": 12960,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/contract-14.wav": {
+      "sha256": "2924e993e3ce165403d1e56f53025c31e6a3c680b0ec095819a51fabd9254c40",
+      "sample_rate": 48000,
+      "samples": 12960,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/contract-15.wav": {
+      "sha256": "fab1fea9c43dcc968900cf096aa3a61d422c1cab82ace55974e357400e6296a7",
+      "sample_rate": 48000,
+      "samples": 12960,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/contract-16.wav": {
+      "sha256": "490026b357223e39c750cd0331e5487140641b7bed6a4b7df248173d03be9903",
+      "sample_rate": 48000,
+      "samples": 12960,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/contract-17.wav": {
+      "sha256": "073f1743b1ebe1e26e37d3e6d313df6828c5e0b1e1325760a04fe1055cbe07d1",
+      "sample_rate": 48000,
+      "samples": 12960,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/contract-2.wav": {
+      "sha256": "74eeeec62c4ceee8c60c5f7a5e1b3e00145eecec4808aede5fc4b267fcafd3e1",
+      "sample_rate": 48000,
+      "samples": 12960,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/contract-3.wav": {
+      "sha256": "faeebdf37be63f3308655773d3a46fce521bab17fe64c13a843fcd8f00071aea",
+      "sample_rate": 48000,
+      "samples": 12960,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/contract-4.wav": {
+      "sha256": "e96665ec47f813c5e1d5ea40ab84fbf93edb7437f863bb3b91df39f80b33158b",
+      "sample_rate": 48000,
+      "samples": 12960,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/contract-5.wav": {
+      "sha256": "d32656c5e0c877f4a11928fb8298b9738d4ffae5884974c4d59624282fca5120",
+      "sample_rate": 48000,
+      "samples": 12960,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/contract-6.wav": {
+      "sha256": "5b99e666b4b6a37b840481c0ec1275c4efa9d714e9223308d70ad0681785281f",
+      "sample_rate": 48000,
+      "samples": 12960,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/contract-7.wav": {
+      "sha256": "1c8c7c08bb7c02fbf6bb91f0252f5a936d339f9b1effa12aa4287c1239255ba8",
+      "sample_rate": 48000,
+      "samples": 12960,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/contract-8.wav": {
+      "sha256": "6c3574e584d124ae36212d60254b969c93d6d7c18086df48de082b5448caccea",
+      "sample_rate": 48000,
+      "samples": 12960,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/contract-9.wav": {
+      "sha256": "51c5575d74d079533995c9bc78d62316dbd06b2353a20b90440d4e810384340d",
+      "sample_rate": 48000,
+      "samples": 12960,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/day-0.wav": {
+      "sha256": "9c8c4be55b04f24a4671f18e817c42e68e5582ad88fb0cc0887bd1ece2ac8ef9",
+      "sample_rate": 48000,
+      "samples": 10560,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/day-1.wav": {
+      "sha256": "9c8c4be55b04f24a4671f18e817c42e68e5582ad88fb0cc0887bd1ece2ac8ef9",
+      "sample_rate": 48000,
+      "samples": 10560,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/day-2.wav": {
+      "sha256": "9c8c4be55b04f24a4671f18e817c42e68e5582ad88fb0cc0887bd1ece2ac8ef9",
+      "sample_rate": 48000,
+      "samples": 10560,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/flow-0.wav": {
+      "sha256": "5a4574d143fd7f97abc6f2462b7b8770262ac666ff23ce5c3f5e027a1b283da8",
+      "sample_rate": 48000,
+      "samples": 5760,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/flow-1.wav": {
+      "sha256": "5a4574d143fd7f97abc6f2462b7b8770262ac666ff23ce5c3f5e027a1b283da8",
+      "sample_rate": 48000,
+      "samples": 5760,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/flow-2.wav": {
+      "sha256": "5a4574d143fd7f97abc6f2462b7b8770262ac666ff23ce5c3f5e027a1b283da8",
+      "sample_rate": 48000,
+      "samples": 5760,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/flow-3.wav": {
+      "sha256": "5a4574d143fd7f97abc6f2462b7b8770262ac666ff23ce5c3f5e027a1b283da8",
+      "sample_rate": 48000,
+      "samples": 5760,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/flow-4.wav": {
+      "sha256": "5a4574d143fd7f97abc6f2462b7b8770262ac666ff23ce5c3f5e027a1b283da8",
+      "sample_rate": 48000,
+      "samples": 5760,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/flow-5.wav": {
+      "sha256": "5a4574d143fd7f97abc6f2462b7b8770262ac666ff23ce5c3f5e027a1b283da8",
+      "sample_rate": 48000,
+      "samples": 5760,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/lock-0.wav": {
+      "sha256": "669b1e8132ad63e619acd00f48e48a4f3fd232ac11d0150716ba0ce573ae2851",
+      "sample_rate": 48000,
+      "samples": 4800,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/lock-1.wav": {
+      "sha256": "669b1e8132ad63e619acd00f48e48a4f3fd232ac11d0150716ba0ce573ae2851",
+      "sample_rate": 48000,
+      "samples": 4800,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/menflow-0.wav": {
+      "sha256": "feb7415fd88127eaa4d77e3920a428bf346ed38a42a9bd2df04972fce236d39b",
+      "sample_rate": 48000,
+      "samples": 8160,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/menflow-1.wav": {
+      "sha256": "198be52dcccd24ca0f80f9ee2a7e93ccc48ccaea3330d418c09956c2926b0a6f",
+      "sample_rate": 48000,
+      "samples": 8160,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/menflow-2.wav": {
+      "sha256": "3e5ff640aaef35ce284fa952caae253e2244e71cd7c9dde9da1f3483b4a0b227",
+      "sample_rate": 48000,
+      "samples": 8160,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/menflow-3.wav": {
+      "sha256": "8f6740ecfe5ec8f886d2f3a44cfeed8b8ec55d8c756a3a097837e46f354070cf",
+      "sample_rate": 48000,
+      "samples": 8160,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/menflow-4.wav": {
+      "sha256": "6108c1a077a5ea76918aeb7982e002b9ac12aa6395cc88ee5b517a943958ea59",
+      "sample_rate": 48000,
+      "samples": 8160,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/menflow-5.wav": {
+      "sha256": "5a10a6779f50f4b33fe183588aa97a8d095a90d6db946a0f61ef68cb5420ca08",
+      "sample_rate": 48000,
+      "samples": 8160,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/menflow-6.wav": {
+      "sha256": "35edb6d7e07d6af3b195b70f55f8d321dc684070c5ab42eac09a47f39b24c796",
+      "sample_rate": 48000,
+      "samples": 8160,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/menflow-7.wav": {
+      "sha256": "dac2796d3fe1941154c6ecaf555ec2105d4b90df395db3b63d3cbef1a81694e3",
+      "sample_rate": 48000,
+      "samples": 8160,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/menflow-8.wav": {
+      "sha256": "c17735fae24e9555c5580610cf3d5ec8e491aa2a2a7833a49a4be90af9bb0d26",
+      "sample_rate": 48000,
+      "samples": 8160,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/menflow-9.wav": {
+      "sha256": "e9efbd7c1d10fcd080c44e041cefc4337d7856153ec494d39a86b84c99f8bdb5",
+      "sample_rate": 48000,
+      "samples": 8160,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/pain-0.wav": {
+      "sha256": "94948543da4f1cb32abf252ad331b5f2c71454a24a7672f7d9ed3165c8458013",
+      "sample_rate": 48000,
+      "samples": 12960,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/pain-1.wav": {
+      "sha256": "a82283f1175b77bd1535855f10ffc7f0a9a948aad18fe126ef18dc481a21fa95",
+      "sample_rate": 48000,
+      "samples": 12960,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/pain-2.wav": {
+      "sha256": "0f6bce441df98c0caf51944ab3a1a7f38349016ee79738c142a8bae1bfdf3264",
+      "sample_rate": 48000,
+      "samples": 12960,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/pain-3.wav": {
+      "sha256": "742f813a97b2b7b5bcabe8265d5e9291d9fc642ee1ef4f1cebcd8e3b08c30c5d",
+      "sample_rate": 48000,
+      "samples": 12960,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/pain-4.wav": {
+      "sha256": "68fa449042e23e3ada22cf8de9c7a76f07651c8e60c774d60d3d1d072405a800",
+      "sample_rate": 48000,
+      "samples": 12960,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/pain-5.wav": {
+      "sha256": "0083374bab489abf9e090b9351c7764d4569906fa37ed42962c6000d9273d250",
+      "sample_rate": 48000,
+      "samples": 12960,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/pain-6.wav": {
+      "sha256": "93c3910746c164a17f82d7646ec7004093beaa216fc1b64458afab80c65ee529",
+      "sample_rate": 48000,
+      "samples": 12960,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/pg-0.wav": {
+      "sha256": "5c6c45a6c9cd948cb42c7fe5743272335458ec2d174bfd2c5746de5e6232c282",
+      "sample_rate": 48000,
+      "samples": 7680,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/pg-1.wav": {
+      "sha256": "7daa321f57b8b0cb83b14debc2ba2e891c279248971a9df44b429c1645a80d97",
+      "sample_rate": 48000,
+      "samples": 7680,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/pg-10.wav": {
+      "sha256": "b6df2a202897f735998090fcb0c9f530015e0d011cd017e297c2c0ef701d0eb8",
+      "sample_rate": 48000,
+      "samples": 7680,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/pg-11.wav": {
+      "sha256": "56ff9ae84d13562fdeb0815c5152b795da687a144922c2c645300378bc3200ab",
+      "sample_rate": 48000,
+      "samples": 7680,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/pg-12.wav": {
+      "sha256": "8bea759974e56fafd15e8b0f7b55d0485f3477c29196b5fb1a23265ca4cc5cd1",
+      "sample_rate": 48000,
+      "samples": 7680,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/pg-13.wav": {
+      "sha256": "9e3516fa650bc9a2a3ca11c5eda463b5d551e7fa680e4ad0089eddd382f8efa1",
+      "sample_rate": 48000,
+      "samples": 7680,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/pg-14.wav": {
+      "sha256": "feb4ebc399b3f897739d27ee2c5c4f0b20e69c20da978cdaf7dc69aae692e493",
+      "sample_rate": 48000,
+      "samples": 7680,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/pg-15.wav": {
+      "sha256": "f8b2708f104b2bdc053ca970a73ec84f812626ab838a9c8eec63672974e5196c",
+      "sample_rate": 48000,
+      "samples": 7680,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/pg-16.wav": {
+      "sha256": "dfb53c139e253abfcba7e89f4a26d03bb29d35a9519f2ff8ee9c8e06032e0f8c",
+      "sample_rate": 48000,
+      "samples": 7680,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/pg-17.wav": {
+      "sha256": "1f80cf309a40d9719ebd4a3f186002d68f5d953bcb62c8a1799781a5cb7891fb",
+      "sample_rate": 48000,
+      "samples": 7680,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/pg-18.wav": {
+      "sha256": "b8da71bc9ce40e096559f8ba552b567c736583f6c484f3f8e5d1f398c3a2981e",
+      "sample_rate": 48000,
+      "samples": 7680,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/pg-2.wav": {
+      "sha256": "89a95917abbbcf7a9302d8b2dafefd65c056e372e0617e4810fb2861d655dcee",
+      "sample_rate": 48000,
+      "samples": 7680,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/pg-3.wav": {
+      "sha256": "d126c879dd97fe567d0063ea2f52fa565000f59b450a2ea8ac136593f81c744d",
+      "sample_rate": 48000,
+      "samples": 7680,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/pg-4.wav": {
+      "sha256": "e113f86c14e2367865d0e25540b54fdeb7a0a0ff818a08748aa8d785499f79dc",
+      "sample_rate": 48000,
+      "samples": 7680,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/pg-5.wav": {
+      "sha256": "0f24b672c3b7ce1ad7d608095974b88562aee79e82aa11f40b01453dd2938209",
+      "sample_rate": 48000,
+      "samples": 7680,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/pg-6.wav": {
+      "sha256": "fb605da33f2d3439fdde93aad2a111a6f7f0adb4142397ad9dd0b462f41d5811",
+      "sample_rate": 48000,
+      "samples": 7680,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/pg-7.wav": {
+      "sha256": "5f57137a4c3004bc6ef672636483ac055f4ea556223e9f9c946fba175f65238b",
+      "sample_rate": 48000,
+      "samples": 7680,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/pg-8.wav": {
+      "sha256": "286dade622ab281574b47cc0564ce9ed81dd2d53e90f4ce22934e3472c982162",
+      "sample_rate": 48000,
+      "samples": 7680,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/pg-9.wav": {
+      "sha256": "bba4730eb0bf15c363ec7e63cef0d9d86009859498efd5b991a0afe178128c33",
+      "sample_rate": 48000,
+      "samples": 7680,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/release-0.wav": {
+      "sha256": "757e4d4250d620058446f1c71b149eea76f2cb06c2b295fd963915094154b1b6",
+      "sample_rate": 48000,
+      "samples": 9600,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/release-1.wav": {
+      "sha256": "cacfddfb1c4ea213c544d4726b223ab80c0bf5ea08e96d34ba9cad361d5cc4f7",
+      "sample_rate": 48000,
+      "samples": 9600,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/release-2.wav": {
+      "sha256": "88a3cef72590af32b0a7a2751a73298d3482ce2f020d833694d86658062b456b",
+      "sample_rate": 48000,
+      "samples": 9600,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/release-3.wav": {
+      "sha256": "511479dcc83a1f44833ed25379ea23d09cc4e8e550ca54a3fad08fffa549f949",
+      "sample_rate": 48000,
+      "samples": 9600,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/reveal-0.wav": {
+      "sha256": "7d63ce5c81ff8bb9550244da4cbced92ae86f0cf812aae4e7ca48725828f0541",
+      "sample_rate": 48000,
+      "samples": 9120,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/reveal-1.wav": {
+      "sha256": "7d63ce5c81ff8bb9550244da4cbced92ae86f0cf812aae4e7ca48725828f0541",
+      "sample_rate": 48000,
+      "samples": 9120,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/shed-0.wav": {
+      "sha256": "63c93b780d84772dc0dce3e66c454d67a6b3310743a3fedaa239195f0bcf6d87",
+      "sample_rate": 48000,
+      "samples": 7680,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/shed-1.wav": {
+      "sha256": "57d5aa1a1d0f5c29086dcbddecbf644d0327f991b11529be266a56ea1f4da39c",
+      "sample_rate": 48000,
+      "samples": 7680,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/shed-10.wav": {
+      "sha256": "53a1e20910e9924a08860a216cfc27ce50c2c165bde526661f4661094af40edf",
+      "sample_rate": 48000,
+      "samples": 7680,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/shed-2.wav": {
+      "sha256": "3d59b539ac34908b2d4e5613b401ca5b2dbe7849183d864f89fe6294f3587ad4",
+      "sample_rate": 48000,
+      "samples": 7680,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/shed-3.wav": {
+      "sha256": "a946c90145931c7bcbfbe91d4f725939aebdc2b4ae0e4c7532c3873a2253d723",
+      "sample_rate": 48000,
+      "samples": 7680,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/shed-4.wav": {
+      "sha256": "dcbd69257a20d48224ba1ce35fbc14d86246f72d5928c5805cd820afea2db254",
+      "sample_rate": 48000,
+      "samples": 7680,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/shed-5.wav": {
+      "sha256": "588f836ece90570bd1745b3a77cf53a656b58ae684428aa125a3f797de3df7d4",
+      "sample_rate": 48000,
+      "samples": 7680,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/shed-6.wav": {
+      "sha256": "0748ca75ee81a164e818901b2dfdeb6daf1300821a86b2920984d99f7b4a700f",
+      "sample_rate": 48000,
+      "samples": 7680,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/shed-7.wav": {
+      "sha256": "792731df5accdecf38f7f867f22f7bb044f1e2eebfd730c6e043cd411bcbc1df",
+      "sample_rate": 48000,
+      "samples": 7680,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/shed-8.wav": {
+      "sha256": "79acbe065f4acd4359ea242f385d6e74cec0db7c0940bf1977f1bd22dffa7468",
+      "sample_rate": 48000,
+      "samples": 7680,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/shed-9.wav": {
+      "sha256": "ea4427407d7e6ce1bd5e03db63368f8632bc8738162184dd24ad1d7e9106273a",
+      "sample_rate": 48000,
+      "samples": 7680,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/tape-0.wav": {
+      "sha256": "694e966c2520d060cc6f4cd7765d97bcd62e8c93e17c82edffa0f209a0295e16",
+      "sample_rate": 48000,
+      "samples": 16320,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/tape-1.wav": {
+      "sha256": "5a6af689e85a76b6455206947bb475f83cb62f404187098c90cb33e5ef6f0985",
+      "sample_rate": 48000,
+      "samples": 16320,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/tape-2.wav": {
+      "sha256": "b6d128360bd09706ea0a0b0ad625a095bd5bae88abd5e2e75314f6aa9293023f",
+      "sample_rate": 48000,
+      "samples": 16320,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/tape-3.wav": {
+      "sha256": "5af1c7232c76c15c4a810c348b4a39983da631e99424f644791e3b19d9bfa3d8",
+      "sample_rate": 48000,
+      "samples": 16320,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/tape-4.wav": {
+      "sha256": "30a74d96e3e81a6bf3854a308f36fa896843044bd2a3d1e7ca51c901543e96dd",
+      "sample_rate": 48000,
+      "samples": 16320,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/zoom-0.wav": {
+      "sha256": "25d6fbbb817205dcd322f791bee3e42f900a13d173ac254cd0c86cc635c97b69",
+      "sample_rate": 48000,
+      "samples": 14400,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/zoom-1.wav": {
+      "sha256": "5e6df9956a3011743fea9bc32b89c0b57d4d0c564f1310a5d5125dda4ef1cbcc",
+      "sample_rate": 48000,
+      "samples": 14400,
+      "kind": "original Foley",
+      "active_in_v4": true
+    },
+    "source/new-audio/zoom-2.wav": {
+      "sha256": "9d99ec513d146a954ea3311fb5bf8ceca41193894aae90b6483c677d438497b4",
+      "sample_rate": 48000,
+      "samples": 14400,
+      "kind": "original Foley",
+      "active_in_v4": true
+    }
+  }
+}

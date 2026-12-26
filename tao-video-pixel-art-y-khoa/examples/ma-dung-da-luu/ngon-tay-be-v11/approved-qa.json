@@ -1,0 +1,708 @@
+{
+  "actual_mp4_sha256": "aa3e62f9b4728f021679229185d38f949eb41b53375cac246dc129df90f5d62d",
+  "actual_probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "30/1",
+        "duration": "16.800000",
+        "nb_frames": "504"
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "duration": "16.800000",
+        "nb_frames": "789"
+      }
+    ],
+    "format": {
+      "duration": "16.800000",
+      "size": "3989307"
+    }
+  },
+  "all_frame_social_text_gate": {
+    "count": 772,
+    "frames": 504,
+    "violations": [],
+    "active_target_outside_safe": [],
+    "whole_palm_outside_safe": [],
+    "final_palm_frames": 84
+  },
+  "full_video_and_audio_decode": "PASS",
+  "actual_frame_count": 504,
+  "motion_pairs": [
+    {
+      "start": 142,
+      "end": 150,
+      "event": "ray 1 starts",
+      "changed_pixels": 15790
+    },
+    {
+      "start": 150,
+      "end": 158,
+      "event": "ray 2 starts",
+      "changed_pixels": 8895
+    },
+    {
+      "start": 158,
+      "end": 182,
+      "event": "next 3 begin",
+      "changed_pixels": 15427
+    },
+    {
+      "start": 182,
+      "end": 188,
+      "event": "ray 4",
+      "changed_pixels": 14264
+    },
+    {
+      "start": 188,
+      "end": 194,
+      "event": "ray 5",
+      "changed_pixels": 14973
+    },
+    {
+      "start": 194,
+      "end": 210,
+      "event": "rays settle",
+      "changed_pixels": 11820
+    },
+    {
+      "start": 246,
+      "end": 254,
+      "event": "web1",
+      "changed_pixels": 7104
+    },
+    {
+      "start": 254,
+      "end": 266,
+      "event": "web2",
+      "changed_pixels": 5614
+    },
+    {
+      "start": 266,
+      "end": 290,
+      "event": "web3",
+      "changed_pixels": 8521
+    },
+    {
+      "start": 290,
+      "end": 302,
+      "event": "web4/5",
+      "changed_pixels": 8975
+    },
+    {
+      "start": 302,
+      "end": 318,
+      "event": "web settle",
+      "changed_pixels": 11201
+    },
+    {
+      "start": 338,
+      "end": 350,
+      "event": "first gaps",
+      "changed_pixels": 17489
+    },
+    {
+      "start": 350,
+      "end": 374,
+      "event": "next gap",
+      "changed_pixels": 19130
+    },
+    {
+      "start": 374,
+      "end": 382,
+      "event": "quick last gap",
+      "changed_pixels": 17506
+    },
+    {
+      "start": 382,
+      "end": 411,
+      "event": "five fingers separate",
+      "changed_pixels": 14821
+    }
+  ],
+  "frame_change_mean": 0.05455805962834106,
+  "actual_AAC_loudness": {
+    "input_i": "-17.47",
+    "input_tp": "-1.52",
+    "input_lra": "3.60",
+    "input_thresh": "-27.49",
+    "output_i": "-17.81",
+    "output_tp": "-2.42",
+    "output_lra": "2.20",
+    "output_thresh": "-27.81",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.19"
+  },
+  "source_cue_checks": [
+    {
+      "frame": 18,
+      "cue": "bio__pulse__soft.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -25.47,
+      "sfx_dbfs": -19.38,
+      "sfx_over_bgm_db": 6.1
+    },
+    {
+      "frame": 36,
+      "cue": "bio__pulse__soft.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -21.12,
+      "sfx_dbfs": -19.38,
+      "sfx_over_bgm_db": 1.75
+    },
+    {
+      "frame": 48,
+      "cue": "navigation__lock__firm.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -20.16,
+      "sfx_dbfs": -19.25,
+      "sfx_over_bgm_db": 0.91
+    },
+    {
+      "frame": 88,
+      "cue": "navigation__lock__firm.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -25.2,
+      "sfx_dbfs": -19.25,
+      "sfx_over_bgm_db": 5.95
+    },
+    {
+      "frame": 216,
+      "cue": "navigation__lock__firm.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -20.02,
+      "sfx_dbfs": -19.25,
+      "sfx_over_bgm_db": 0.78
+    },
+    {
+      "frame": 54,
+      "cue": "navigation__accel__soft.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -25.47,
+      "sfx_dbfs": -23.66,
+      "sfx_over_bgm_db": 1.8
+    },
+    {
+      "frame": 102,
+      "cue": "navigation__accel__soft.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -25.61,
+      "sfx_dbfs": -23.06,
+      "sfx_over_bgm_db": 2.56
+    },
+    {
+      "frame": 222,
+      "cue": "navigation__accel__soft.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -25.8,
+      "sfx_dbfs": -23.66,
+      "sfx_over_bgm_db": 2.14
+    },
+    {
+      "frame": 82,
+      "cue": "contact__soft-touch__firm.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -24.48,
+      "sfx_dbfs": -21.09,
+      "sfx_over_bgm_db": 3.4
+    },
+    {
+      "frame": 130,
+      "cue": "contact__soft-touch__firm.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -24.2,
+      "sfx_dbfs": -21.09,
+      "sfx_over_bgm_db": 3.11
+    },
+    {
+      "frame": 246,
+      "cue": "contact__soft-touch__firm.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -25.48,
+      "sfx_dbfs": -21.08,
+      "sfx_over_bgm_db": 4.4
+    },
+    {
+      "frame": 105,
+      "cue": "navigation__tick__firm.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -32.71,
+      "sfx_dbfs": -17.52,
+      "sfx_over_bgm_db": 15.2
+    },
+    {
+      "frame": 141,
+      "cue": "strain__stretch__soft.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -31.5,
+      "sfx_dbfs": -23.52,
+      "sfx_over_bgm_db": 7.99
+    },
+    {
+      "frame": 145,
+      "cue": "bio__pulse__soft.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -21.75,
+      "sfx_dbfs": -12.5,
+      "sfx_over_bgm_db": 9.25
+    },
+    {
+      "frame": 149,
+      "cue": "contact__soft-touch__soft.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -25.02,
+      "sfx_dbfs": -25.84,
+      "sfx_over_bgm_db": -0.82
+    },
+    {
+      "frame": 151,
+      "cue": "navigation__tick__soft.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -27.3,
+      "sfx_dbfs": -32.19,
+      "sfx_over_bgm_db": -4.88
+    },
+    {
+      "frame": 153,
+      "cue": "strain__stretch__soft.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -31.69,
+      "sfx_dbfs": -23.55,
+      "sfx_over_bgm_db": 8.14
+    },
+    {
+      "frame": 157,
+      "cue": "bio__pulse__firm.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -22.02,
+      "sfx_dbfs": -9.31,
+      "sfx_over_bgm_db": 12.72
+    },
+    {
+      "frame": 161,
+      "cue": "contact__soft-touch__soft.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -25.14,
+      "sfx_dbfs": -25.56,
+      "sfx_over_bgm_db": -0.42
+    },
+    {
+      "frame": 163,
+      "cue": "navigation__tick__soft.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -27.5,
+      "sfx_dbfs": -35.69,
+      "sfx_over_bgm_db": -8.19
+    },
+    {
+      "frame": 177,
+      "cue": "strain__stretch__soft.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -32.19,
+      "sfx_dbfs": -23.55,
+      "sfx_over_bgm_db": 8.64
+    },
+    {
+      "frame": 181,
+      "cue": "bio__pulse__soft.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -22.31,
+      "sfx_dbfs": -12.5,
+      "sfx_over_bgm_db": 9.82
+    },
+    {
+      "frame": 185,
+      "cue": "contact__soft-touch__soft.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -26.57,
+      "sfx_dbfs": -15.88,
+      "sfx_over_bgm_db": 10.68
+    },
+    {
+      "frame": 187,
+      "cue": "bio__pulse__soft.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -29.32,
+      "sfx_dbfs": -12.97,
+      "sfx_over_bgm_db": 16.35
+    },
+    {
+      "frame": 191,
+      "cue": "contact__soft-touch__soft.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -20.87,
+      "sfx_dbfs": -12.55,
+      "sfx_over_bgm_db": 8.33
+    },
+    {
+      "frame": 193,
+      "cue": "bio__pulse__firm.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -21.77,
+      "sfx_dbfs": -9.56,
+      "sfx_over_bgm_db": 12.21
+    },
+    {
+      "frame": 197,
+      "cue": "contact__soft-touch__soft.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -25.48,
+      "sfx_dbfs": -25.56,
+      "sfx_over_bgm_db": -0.08
+    },
+    {
+      "frame": 199,
+      "cue": "navigation__tick__soft.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -28.06,
+      "sfx_dbfs": -35.69,
+      "sfx_over_bgm_db": -7.63
+    },
+    {
+      "frame": 144,
+      "cue": "navigation__tick__soft.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -20.21,
+      "sfx_dbfs": -12.94,
+      "sfx_over_bgm_db": 7.28
+    },
+    {
+      "frame": 249,
+      "cue": "contact__slip__soft.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -32.63,
+      "sfx_dbfs": -26.36,
+      "sfx_over_bgm_db": 6.27
+    },
+    {
+      "frame": 253,
+      "cue": "liquid__absorb__soft.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -22.37,
+      "sfx_dbfs": -19.08,
+      "sfx_over_bgm_db": 3.29
+    },
+    {
+      "frame": 257,
+      "cue": "contact__soft-touch__soft.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -26.53,
+      "sfx_dbfs": -22.15,
+      "sfx_over_bgm_db": 4.39
+    },
+    {
+      "frame": 261,
+      "cue": "contact__slip__soft.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -31.89,
+      "sfx_dbfs": -26.39,
+      "sfx_over_bgm_db": 5.5
+    },
+    {
+      "frame": 265,
+      "cue": "liquid__absorb__firm.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -21.97,
+      "sfx_dbfs": -16.63,
+      "sfx_over_bgm_db": 5.34
+    },
+    {
+      "frame": 269,
+      "cue": "contact__soft-touch__soft.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -25.21,
+      "sfx_dbfs": -15.52,
+      "sfx_over_bgm_db": 9.7
+    },
+    {
+      "frame": 285,
+      "cue": "contact__slip__soft.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -30.39,
+      "sfx_dbfs": -26.39,
+      "sfx_over_bgm_db": 4.0
+    },
+    {
+      "frame": 289,
+      "cue": "liquid__absorb__soft.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -21.9,
+      "sfx_dbfs": -19.08,
+      "sfx_over_bgm_db": 2.82
+    },
+    {
+      "frame": 295,
+      "cue": "liquid__absorb__soft.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -28.01,
+      "sfx_dbfs": -19.13,
+      "sfx_over_bgm_db": 8.88
+    },
+    {
+      "frame": 301,
+      "cue": "liquid__absorb__firm.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -22.12,
+      "sfx_dbfs": -16.66,
+      "sfx_over_bgm_db": 5.46
+    },
+    {
+      "frame": 305,
+      "cue": "contact__soft-touch__soft.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -26.84,
+      "sfx_dbfs": -15.52,
+      "sfx_over_bgm_db": 11.33
+    },
+    {
+      "frame": 318,
+      "cue": "contact__slip__soft.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -26.01,
+      "sfx_dbfs": -21.09,
+      "sfx_over_bgm_db": 4.92
+    },
+    {
+      "frame": 336,
+      "cue": "navigation__tick__firm.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -20.32,
+      "sfx_dbfs": -14.79,
+      "sfx_over_bgm_db": 5.53
+    },
+    {
+      "frame": 333,
+      "cue": "strain__stretch__soft.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -30.79,
+      "sfx_dbfs": -23.29,
+      "sfx_over_bgm_db": 7.51
+    },
+    {
+      "frame": 338,
+      "cue": "strain__release__firm.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -23.48,
+      "sfx_dbfs": -11.74,
+      "sfx_over_bgm_db": 11.74
+    },
+    {
+      "frame": 341,
+      "cue": "navigation__tick__firm.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -25.44,
+      "sfx_dbfs": -23.35,
+      "sfx_over_bgm_db": 2.09
+    },
+    {
+      "frame": 343,
+      "cue": "liquid__absorb__soft.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -27.94,
+      "sfx_dbfs": -23.62,
+      "sfx_over_bgm_db": 4.31
+    },
+    {
+      "frame": 345,
+      "cue": "strain__stretch__soft.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -32.87,
+      "sfx_dbfs": -20.76,
+      "sfx_over_bgm_db": 12.12
+    },
+    {
+      "frame": 350,
+      "cue": "strain__release__soft.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -23.67,
+      "sfx_dbfs": -16.14,
+      "sfx_over_bgm_db": 7.53
+    },
+    {
+      "frame": 353,
+      "cue": "navigation__tick__firm.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -25.37,
+      "sfx_dbfs": -29.43,
+      "sfx_over_bgm_db": -4.06
+    },
+    {
+      "frame": 355,
+      "cue": "liquid__absorb__soft.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -27.66,
+      "sfx_dbfs": -24.06,
+      "sfx_over_bgm_db": 3.6
+    },
+    {
+      "frame": 369,
+      "cue": "strain__stretch__soft.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -32.53,
+      "sfx_dbfs": -23.55,
+      "sfx_over_bgm_db": 8.98
+    },
+    {
+      "frame": 374,
+      "cue": "strain__release__soft.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -23.73,
+      "sfx_dbfs": -16.14,
+      "sfx_over_bgm_db": 7.59
+    },
+    {
+      "frame": 377,
+      "cue": "navigation__tick__firm.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -25.4,
+      "sfx_dbfs": -30.42,
+      "sfx_over_bgm_db": -5.02
+    },
+    {
+      "frame": 380,
+      "cue": "strain__release__firm.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -30.43,
+      "sfx_dbfs": -12.11,
+      "sfx_over_bgm_db": 18.32
+    },
+    {
+      "frame": 383,
+      "cue": "navigation__tick__firm.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -21.07,
+      "sfx_dbfs": -23.35,
+      "sfx_over_bgm_db": -2.28
+    },
+    {
+      "frame": 385,
+      "cue": "liquid__absorb__soft.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -21.97,
+      "sfx_dbfs": -24.06,
+      "sfx_over_bgm_db": -2.09
+    },
+    {
+      "frame": 360,
+      "cue": "contact__soft-touch__soft.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -20.51,
+      "sfx_dbfs": -28.87,
+      "sfx_over_bgm_db": -8.36
+    },
+    {
+      "frame": 396,
+      "cue": "liquid__absorb__soft.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -20.9,
+      "sfx_dbfs": -25.81,
+      "sfx_over_bgm_db": -4.91
+    },
+    {
+      "frame": 420,
+      "cue": "navigation__reveal__firm.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -21.12,
+      "sfx_dbfs": -12.42,
+      "sfx_over_bgm_db": 8.7
+    },
+    {
+      "frame": 426,
+      "cue": "bio__pulse__soft.wav",
+      "planned_offset_frames": 0,
+      "bgm_dbfs": -27.14,
+      "sfx_dbfs": -19.38,
+      "sfx_over_bgm_db": 7.76
+    }
+  ],
+  "salient_palm_gate": {
+    "frames": 402,
+    "violations": []
+  },
+  "music": "Original authorized Adventure C 684277 150 BPM 8 bars; stems 25/30/35/30; BGM bus -7dB/SFX +2dB, selective cue boosts and +.5dB mux common; no duck",
+  "manual": "24-frame preflight reviewed; actual decoded contact sheet reviewed separately. Cannot assert continuous subjective playback/listen in current tools.",
+  "V11_specific_qa": {
+    "audio_adts_exact_v10": "31f38cb1816b7e2ce56bc574d9ad70c42bdb682bdf7ea675732a2675fa2b4a62",
+    "same_60_cues": true,
+    "source_renderer_keyframes_rgb_byte_identical_before_after": {
+      "0": "08c078a4ac12ad43920c72115e368f99b59958dccbb98c4216a6fa9eeb490a43",
+      "18": "680514b8d454a35d4c5dcd0ac643d97355a34497012da805ea839d260ed9969e",
+      "36": "389e92399b0468995169b5885fc158d429a1b8961f7884e7eca5bd113e5c9de2",
+      "54": "d0c591f74f51c41748b82eabc367b1ecbc7ac240dbf70ff76cc7d43e03736ab8",
+      "82": "a82a909af8797a1ef2ee6c7ecf242c65818005dd3a9b2efa216ecc9447673deb",
+      "88": "213670adb5df310dd5659b47ae8900413edbc0a08257286c05dffb4b388c4da9",
+      "110": "f4bf5a5f564dd697e5e6a60d0117803debdaeb15e9ea100a0d6d8b29cdc68524",
+      "130": "3c8c3ff7f6e3dd71e1263503053c6a15c5b4acca948d7533ca09013f4f2745e4",
+      "145": "bc99682d782e77d2683b9fe340668c17355557e3472a4114770b61e3ec9f4746",
+      "194": "174a0af62687eaa187b637cdbd4990034bcf870f2750379860895621ac413134",
+      "253": "19b31492853a1f23224ff37ead3e6d0465b5e2f6c4e956d17d517ee122a3f5bf",
+      "265": "99031602472c59d9f2be5b46a7edb13d791c386a33c470ca3d5e31dec1b57a29",
+      "289": "3b4ab6a15d801e4ff9abb6aaeef60b11c3b6e4e2d5afe19b35c1e20bcfba53d3",
+      "301": "b67dba29d682a0126e73f5d2df2f6c9a1198b9f665234845c5362d54873a3a36",
+      "350": "ab5ec4253d5f598e3ceb34febd7733713ff9db5b25073cc425383c124582570f",
+      "380": "dc7d713f94c63991657f3b783cdc44b502efc36e99ccc1b2e3bcb1387b1c99e3",
+      "420": "0bd503246bb6ae9e2726cdaea38f3905951ccf4b7fe31a3fc6dd39b50b65d202",
+      "425": "f5c0be86f0462183a0d4849564640b0dc4d7034cb34a011d4bbca92bae35330d",
+      "458": "44c3bceb4e0e8e6afe1672e8d368e868504a319423919c9b382e5c1e7db239be",
+      "468": "44c3bceb4e0e8e6afe1672e8d368e868504a319423919c9b382e5c1e7db239be",
+      "503": "44c3bceb4e0e8e6afe1672e8d368e868504a319423919c9b382e5c1e7db239be"
+    },
+    "active_flex_frames": [
+      427,
+      428,
+      429,
+      430,
+      431,
+      432,
+      433,
+      434,
+      435,
+      436,
+      437,
+      438,
+      439,
+      440,
+      441,
+      442,
+      443,
+      444,
+      445,
+      446,
+      447,
+      448,
+      449,
+      450,
+      451,
+      452,
+      453,
+      454,
+      455,
+      456,
+      457
+    ],
+    "local_max_tip_displacement_px": 3.226723356107996,
+    "native_screen_est_peak_tip_displacement_px": 4.472238571565684,
+    "maximum_abs_angle_deg": 3.8,
+    "fixed_proximal_and_wrist_each_pose": true,
+    "all_4_gaps_open_each_pose": true,
+    "exact_connected_component_count": 1,
+    "decoded_mean_abs_delta_outside_flex": 0.00567496530229912,
+    "decoded_mean_abs_delta_at_flex": 0.2737035228587963,
+    "scope": "Only final five digits flex/relax, not extension of runtime or early action."
+  },
+  "scratches": {
+    "active_frames": 194,
+    "old_px": 83643,
+    "new_px": 156367,
+    "overlap": 0
+  },
+  "canonical_reproduction_note": "Original approved full technical audit summarized; exact 504-frame detailed evidence remains in independently archived source ZIP. Subjective listening and continuous playback pending."
+}

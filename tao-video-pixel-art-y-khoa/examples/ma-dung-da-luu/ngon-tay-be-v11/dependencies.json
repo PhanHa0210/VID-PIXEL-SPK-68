@@ -1,0 +1,243 @@
+{
+  "base_commit": "9869070d6b855bdacc1806b8118fdcbded74d6f7",
+  "approved": "V11, 2026-12-26",
+  "source_zip_sha256": "a182ec959c6674c19bea87d28dbba00a0c94ddda265858941e84628044cfebef",
+  "mp4_sha256": "aa3e62f9b4728f021679229185d38f949eb41b53375cac246dc129df90f5d62d",
+  "canonical_social_proof_sha256": "76844f187b10f1674b0036df22de96f42faa9ad574475f00ef510d0b499d8563",
+  "approved_audio_adts_sha256": "31f38cb1816b7e2ce56bc574d9ad70c42bdb682bdf7ea675732a2675fa2b4a62",
+  "files": [
+    {
+      "path": "animate.py",
+      "sha256": "a405747305f450fe10912da80e2d8828d52c89d55d9697cc454c01b9ad5e7586"
+    },
+    {
+      "path": "geometry.py",
+      "sha256": "df5a322bd76678e50fe3eef190fd44dd3a58e38476553873c3cf22ff224e0cfd"
+    },
+    {
+      "path": "material.py",
+      "sha256": "e83ee7596efa32b862356f270f1e318ba6b1a4c5a99c45264788187c95e16fe8"
+    },
+    {
+      "path": "apoptosis_fx.py",
+      "sha256": "b0c9bdb3f0f931e90dcdd1652788033b735579d5322181e382e3ec015f7486e4"
+    },
+    {
+      "path": "notch_effect.py",
+      "sha256": "0da842b2f3130d406f31bd1cec2acb006a0489f6bb933eb2673190270c4e908f"
+    },
+    {
+      "path": "final_flex.py",
+      "sha256": "3229ce36b65e6c7e7b5297e7f89d1858fa289e950abebf19d2ef4632a87837bf"
+    },
+    {
+      "path": "render_base.py",
+      "sha256": "17ecc3510cc855faa96f21e61e2ffc3dccc5a288b9ef926d30f6f780bb9b5235"
+    },
+    {
+      "path": "qa_final.py",
+      "sha256": "2d25818a7e456eeaa4127f2ff502ded587ca5ee4eae169ffada2fa61162a0cb7"
+    },
+    {
+      "path": "social_mock.py",
+      "sha256": "3ab270434c0b1adf794392274c0a7fb2f74ca8634f7bd42d2a9241a85aca6e19"
+    },
+    {
+      "path": "audio/mix_final.py",
+      "sha256": "f9e186fb1b140e5ac580909e67239eee1d547ca85b1d54e0a3be15722cd7a6a0"
+    },
+    {
+      "path": "audio/timeline_audio.json",
+      "sha256": "5e64198376d7c01c599068279e53fe652ad061b503561a2cb1ee14dc135c36a1"
+    },
+    {
+      "path": "assets/vong-tranh-thai-style.json",
+      "sha256": "2266254dbf65aabb6cb9c44e0b0775120ff3394cbc55f47818e7f08020071e7a"
+    },
+    {
+      "path": "scripts/component_pixel.py",
+      "sha256": "8bcb9d9e75d4d6ec868ec5a371092d28865e531395a2a6aa93ee85b5f755486b"
+    },
+    {
+      "path": "scripts/kiem-tra-crop.py",
+      "sha256": "2728c946de0bf5da661d1143bf13f38422f1211fc1b4c549801a6d62ed468a82"
+    },
+    {
+      "path": "scripts/pix_gate.py",
+      "sha256": "ba1a8b344da0b3110d4456571870045be6ff1965e204c1ace259af204384e6c0"
+    },
+    {
+      "path": "actual-gap-map.png",
+      "sha256": "065910a64b5635fde935efdeaeffa6167ced7252114419c9f2b246358fd5bc73"
+    },
+    {
+      "path": "HUD-PROVENANCE.json",
+      "sha256": "0674cf1763201a6db8419a9aa7b1f31ac15a378fc2fe7b327c26430e5fa9124d"
+    },
+    {
+      "path": "PIX-Gate-Canonical.json",
+      "sha256": "2cc7f24498384f367f42e90fb7d212b771a5dfd90bff32bfcd3491fa5dd5197e"
+    }
+  ],
+  "dependencies": [
+    {
+      "path": "assets/Nen-Template-03-360x640.png",
+      "repo_path": "tao-video-pixel-art-y-khoa/assets/thu-vien/nen-template-03/Nen-Template-03-360x640.png",
+      "sha256": "31d7e470b4d2ed8badb8bc2e659780f8ab28d22e0068dccc6ccf92b36c9caee0",
+      "git_blob_sha1": "61438571af612f72d7792636ecab4df199bc3e62"
+    },
+    {
+      "path": "assets/Nunito-OFL.txt",
+      "repo_path": "tao-video-pixel-art-y-khoa/assets/Nunito-OFL.txt",
+      "sha256": "eb66088ba8c33d878d85184f42ff4bbc179edc04a7b1052f9cbc1f8913b16ba3",
+      "git_blob_sha1": "b6150b746fa233d62485eaccb2451483e2768f83"
+    },
+    {
+      "path": "assets/Nunito.ttf",
+      "repo_path": "tao-video-pixel-art-y-khoa/assets/Nunito.ttf",
+      "sha256": "bb55a5ca5c2042335b3991af27c4d0705d0ef41cac6164ac737fd8f2a1e85207",
+      "git_blob_sha1": "2ec1f4b0676c83ef33049db87b311171699e9192"
+    },
+    {
+      "path": "assets/thu-vien/tua-nhanh-pixel/ve_thanh_phan.py",
+      "repo_path": "tao-video-pixel-art-y-khoa/assets/thu-vien/tua-nhanh-pixel/ve_thanh_phan.py",
+      "sha256": "553b3c4a9c126cf35e876e6865eda7382639c269b21d794ceed6114402d8a87c",
+      "git_blob_sha1": "c40d0d580bb91dfe139f94fcb45783d1d38a2bb1"
+    },
+    {
+      "path": "audio/assets/action-bank/manifest.json",
+      "repo_path": "rhythmic-sfx-pixel-art/assets/action-bank/manifest.json",
+      "sha256": "9d1585303d93b948dab66ff485c84dfd73db2e1f7d93714397cab555f1414915",
+      "git_blob_sha1": "1b67b97d6fd184293e9f36dd9bb848d8fa7b93f7"
+    },
+    {
+      "path": "audio/assets/action-bank/wav/bio__pulse__firm.wav",
+      "repo_path": "rhythmic-sfx-pixel-art/assets/action-bank/wav/bio__pulse__firm.wav",
+      "sha256": "9e79c0c6f7be141c7ecfc67a8f872e77ea342df500047132803e7348509220f6",
+      "git_blob_sha1": "182086891a26d8a4a02e2282fb9343487d4ec052"
+    },
+    {
+      "path": "audio/assets/action-bank/wav/bio__pulse__soft.wav",
+      "repo_path": "rhythmic-sfx-pixel-art/assets/action-bank/wav/bio__pulse__soft.wav",
+      "sha256": "aa54200981e69090df02a90bb2e20682f0bc418bd0b2c389e1ef63ad85e8d863",
+      "git_blob_sha1": "35b24d02a830680d2e72607ca533ec999f21610d"
+    },
+    {
+      "path": "audio/assets/action-bank/wav/contact__slip__soft.wav",
+      "repo_path": "rhythmic-sfx-pixel-art/assets/action-bank/wav/contact__slip__soft.wav",
+      "sha256": "0af67b023c04adde9882c6c9c5c1a044d738f59efb4ec7a2144662a7d009b051",
+      "git_blob_sha1": "cc84c320b4837357f87f37b99a485c573a840526"
+    },
+    {
+      "path": "audio/assets/action-bank/wav/contact__soft-touch__firm.wav",
+      "repo_path": "rhythmic-sfx-pixel-art/assets/action-bank/wav/contact__soft-touch__firm.wav",
+      "sha256": "0130742ec1405816e19b7956ee599ca0143ba3e850a368df2075ec7afa9b282f",
+      "git_blob_sha1": "d0ba868f737f88f652bc90d57a64712f4d032db9"
+    },
+    {
+      "path": "audio/assets/action-bank/wav/contact__soft-touch__soft.wav",
+      "repo_path": "rhythmic-sfx-pixel-art/assets/action-bank/wav/contact__soft-touch__soft.wav",
+      "sha256": "46322f67f8df5c0d25e1dc2a39af264ba2519bc97e1a9cf4098281127c63009b",
+      "git_blob_sha1": "1621156bb052801d52c197243ea54bcd6ef2c771"
+    },
+    {
+      "path": "audio/assets/action-bank/wav/liquid__absorb__firm.wav",
+      "repo_path": "rhythmic-sfx-pixel-art/assets/action-bank/wav/liquid__absorb__firm.wav",
+      "sha256": "0fb74be978d5d2f0c80148d214aff174ee2713108090e3be84fc30e1a9241baa",
+      "git_blob_sha1": "e12f48dd0c2082a2992eace75b96b75d4d4b144f"
+    },
+    {
+      "path": "audio/assets/action-bank/wav/liquid__absorb__soft.wav",
+      "repo_path": "rhythmic-sfx-pixel-art/assets/action-bank/wav/liquid__absorb__soft.wav",
+      "sha256": "9a864e4758cde46633d5ae3d95319d22ddb814bd1c62406939357a0c02870d31",
+      "git_blob_sha1": "bd1d9a6cbd3fbc9867d48861c1483ddecbfb055d"
+    },
+    {
+      "path": "audio/assets/action-bank/wav/navigation__accel__soft.wav",
+      "repo_path": "rhythmic-sfx-pixel-art/assets/action-bank/wav/navigation__accel__soft.wav",
+      "sha256": "93027c2ae292639ac71477a9842860d7e75058eb24d8f95d413cc682d38e54cc",
+      "git_blob_sha1": "051d6f4748397cdc26edf1f2e7db3dedfc0c98e2"
+    },
+    {
+      "path": "audio/assets/action-bank/wav/navigation__lock__firm.wav",
+      "repo_path": "rhythmic-sfx-pixel-art/assets/action-bank/wav/navigation__lock__firm.wav",
+      "sha256": "e25d9b197dbcae5872e8419d073ccda09cc1af099a7b950f9fd7a0a9163a870e",
+      "git_blob_sha1": "9691434a04d5ab7a6eba9a8d75160f3bd0b7d15f"
+    },
+    {
+      "path": "audio/assets/action-bank/wav/navigation__reveal__firm.wav",
+      "repo_path": "rhythmic-sfx-pixel-art/assets/action-bank/wav/navigation__reveal__firm.wav",
+      "sha256": "f33a72c07081ba240bcc9116446a8565024352a690fedde8ea9adde50d59483a",
+      "git_blob_sha1": "5a38ed2892cbff1ce45ee63b8bfc226ad9441f3b"
+    },
+    {
+      "path": "audio/assets/action-bank/wav/navigation__tick__firm.wav",
+      "repo_path": "rhythmic-sfx-pixel-art/assets/action-bank/wav/navigation__tick__firm.wav",
+      "sha256": "3e8b9d3800e9032d14af58e62271e220c5df2db5378a049105a877dc1c71d289",
+      "git_blob_sha1": "5b89af964e603a367e442f9bc1967051a2becc3d"
+    },
+    {
+      "path": "audio/assets/action-bank/wav/navigation__tick__soft.wav",
+      "repo_path": "rhythmic-sfx-pixel-art/assets/action-bank/wav/navigation__tick__soft.wav",
+      "sha256": "aec93043bc585f78114f47099b23b230ae9e18ab5d0d8295e8bb2689f1a62bd0",
+      "git_blob_sha1": "a563100507a5e21c28788b4d0751fdc55acc9eb2"
+    },
+    {
+      "path": "audio/assets/action-bank/wav/strain__release__firm.wav",
+      "repo_path": "rhythmic-sfx-pixel-art/assets/action-bank/wav/strain__release__firm.wav",
+      "sha256": "7ede373a59118655d098e87b22e3aef7dc92ff3ae79f1a4461433e9e683a06b1",
+      "git_blob_sha1": "8fa2d2305f59076d753c458696c434a394acaf3d"
+    },
+    {
+      "path": "audio/assets/action-bank/wav/strain__release__soft.wav",
+      "repo_path": "rhythmic-sfx-pixel-art/assets/action-bank/wav/strain__release__soft.wav",
+      "sha256": "e8f3ff1108931c428119233fc418546528272486ab24ca342089c573293a94b4",
+      "git_blob_sha1": "df8d61ee39a1bc27e87856697307218c3d2f260c"
+    },
+    {
+      "path": "audio/assets/action-bank/wav/strain__stretch__soft.wav",
+      "repo_path": "rhythmic-sfx-pixel-art/assets/action-bank/wav/strain__stretch__soft.wav",
+      "sha256": "c972e9279de651dead13345803731005f2a10a8a0b4a9ee23c04df20e1bdc52b",
+      "git_blob_sha1": "1641851893b2ad2f3e8552f0105a3e999f6261d5"
+    },
+    {
+      "path": "refs/mask-v6.png",
+      "repo_path": "tao-video-pixel-art-y-khoa/assets/thu-vien/nam-am-dao-v15/mat-cat-nghi-v6/mask-buong-tu-cung-v6.png",
+      "sha256": "cb1d58fa7530d0df12bd5799c253bb37a18cee7429408e2988f8d8d6c5eb21f4",
+      "git_blob_sha1": "66894146d28dbd1765f1b7a593a38630f80ad108"
+    },
+    {
+      "path": "refs/uterus-v6.png",
+      "repo_path": "tao-video-pixel-art-y-khoa/assets/thu-vien/nam-am-dao-v15/mat-cat-tu-cung-am-dao-nghi-360x640.png",
+      "sha256": "88988ab8323f246083e264db10268e07a2b632c2a1fc7980a04dcb2f61c4b3f9",
+      "git_blob_sha1": "b50b8a368a193f46836dda057a60d5994f052cc0"
+    },
+    {
+      "path": "scripts/chu_pixel.py",
+      "repo_path": "tao-video-pixel-art-y-khoa/scripts/chu_pixel.py",
+      "sha256": "eaa5b22485dc73af09fd8a0879e784ef69dc7748f0263fa91b644a0609fe197f",
+      "git_blob_sha1": "2d962742674a2d3f5cecf6283dd54e0d06619765"
+    },
+    {
+      "path": "scripts/chu_pixel_bcs_v10.py",
+      "repo_path": "tao-video-pixel-art-y-khoa/scripts/chu_pixel_bcs_v10.py",
+      "sha256": "37e26811c70402274fc7ff32362ea7e8915d2ae47e64e741a61240a4dd8ea833",
+      "git_blob_sha1": "7d4d73933bd9154e0dd69ab30756587e0cbac6bc"
+    }
+  ],
+  "original_seed": 684277,
+  "seed_generator": "tao-video-pixel-art-y-khoa/examples/ma-dung-da-luu/dau-bung-kinh-v4/generate_bank.py",
+  "generated_stems": {
+    "audio/assets/stems/bass.wav": "34a8340e413c2cb2d66c15d42a2a492903486472ac0f51d5a2476cd0a32c3b9f",
+    "audio/assets/stems/drums.wav": "d7e2a8e2cd2c9aed08524f22b30f9dcfd3956bd83708f4f7bf3c8fbf30ddc853",
+    "audio/assets/stems/harmony.wav": "7e4568f6835f8c8dfda74d9731f58819d6164962fba54d76832f5951b8952f5b",
+    "audio/assets/stems/lead.wav": "be82fe5a834f60fc2291f0ec0ff543f343af6cc2600bf94c480dfd190d1603de",
+    "audio/assets/stems/preset.json": "ef03c72fce495ccbcf866043c9426e28a854d94c242baa445ca92d7980b8a8a8"
+  },
+  "generated_world": "47756e222fe0fd375c3801b3fb681afc386d3da80df7f3cb4f81d1028d08a48c",
+  "pcm_sha256": {
+    "mix.wav": "63be0d5c155250a138478cb4aacf832f405607dbb8d11f2a74c04ab16870e4fd",
+    "bgm.wav": "e71919b57b479b5fe8f9fcce00b5cb0e099cdbbbdce8abbbd04d03ca4478d770",
+    "sfx.wav": "c363cb2b7ef159fdfad8fb0c903ce965d967e5022b15104de1848df04eaa9d93"
+  }
+}

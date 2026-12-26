@@ -48,3 +48,10 @@ Shot list mẫu cho cú đạp dùng hai cú cách một phách, bỏ một phá
 Khi thử riêng các tiếng của câu sóng, dùng score `{"id":"sieu-am-beat"}` với timeline đã biên dịch. Một video đầy đủ có thể bổ sung `events` cho những tiếng ngoài câu hoạt ảnh.
 
 [Shot list sóng 142 BPM](../examples/sieu-am-beat/shot-list.json) · [Shot list cụm đạp 2 + 5](../examples/sieu-am-beat/kick-push-shot-list.json) · [Điểm vào bộ phối](../../rhythmic-sfx-pixel-art/references/quy-trinh.md)
+
+## Chọn tốc độ và khoảng giữ theo vật liệu
+
+Nếu BGM **thực tế** 150 BPM, ở 30 FPS một beat = 12f (0,4s), nửa = 6f (0,2s), một phần tư = 3f (0,1s). Dùng để xếp các nhấn phụ khi diễn biến cho phép; tránh ép tốc độ sinh học hoặc đảo quan hệ nhân quả chỉ để khớp beat. Một cú push ngắn 8–14f ease/đến landmark có thể giữ 4–8f rồi follow tiếp; đây là thử nghiệm khởi điểm, không phải duration bắt buộc. Quan sát trạng thái trước và sau, không rung khi thiếu lý do vật lý. [Hướng dẫn hành động và SFX](../../rhythmic-sfx-pixel-art/references/hanh-dong-va-sfx.md).
+
+## Bài học V11 đã chốt
+[Đối chiếu cụ thể các frame–cue–motion](../../tao-video-pixel-art-y-khoa/references/bai-hoc-v11-hanh-dong-am-camera.md): cue theo 2 nhịp chậm + 3 nhanh, camera move đúng mô đang biến đổi, short kick + settle, không rung cả frame. Thử box geometry thật ở mọi frame; phần chủ thể đang giải thích và đầu chi liền kề phải đọc rõ trong social overlay, không chỉ tâm tracker.

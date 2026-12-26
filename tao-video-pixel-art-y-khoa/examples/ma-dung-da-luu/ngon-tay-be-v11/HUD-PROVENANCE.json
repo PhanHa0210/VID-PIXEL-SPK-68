@@ -1,0 +1,24 @@
+{
+  "component": "tua-nhanh-pixel",
+  "repo_path": "tao-video-pixel-art-y-khoa/assets/thu-vien/tua-nhanh-pixel/ve_thanh_phan.py",
+  "git_blob": "c40d0d580bb91dfe139f94fcb45783d1d38a2bb1",
+  "sha256": "553b3c4a9c126cf35e876e6865eda7382639c269b21d794ceed6114402d8a87c",
+  "approved_reference": "TT survival V8 actual frame 420",
+  "approved_reference_sha256": "5a0224cc6faabb7073a9630ac976a83f417f2ac8669a60909fdfa97761a54a70",
+  "mode": "exact compact top-left, full viewport native scrub; label parameter only, avoid content boxes",
+  "actual_anchors_native": [
+    54,
+    142
+  ],
+  "rendered_frames": [
+    130,
+    194,
+    382
+  ],
+  "local_v10_density": {
+    "asset_unchanged": true,
+    "reference": "TT V8 decoded actual frame 420 from authorized source",
+    "renderer": "first call canonical scrub with .95 strength, second canonical scrub with .87 strength, phase .59 and speed .69, broader bands; clip actual hand alpha+3px and text/HUD. Same profile compact and top-left anchor. No secondary HUD, no canonical file/registry modifications.",
+    "proof": "VID-PX-Ngon-Tay-V10-HUD-Compare-Decoded.png"
+  }
+}

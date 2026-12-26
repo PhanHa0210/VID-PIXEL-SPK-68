@@ -13,3 +13,13 @@ Các biến thể còn lại nằm trong [mã phối đúng V20](../../../exampl
 ## Mẫu 18/12 đã duyệt
 
 [Pop xốp](../mau-da-duyet-18-12/audio/pop-xop.wav) · [Giấy quẫy](../mau-da-duyet-18-12/audio/giay-quay.wav) · [Giọt rơi](../mau-da-duyet-18-12/audio/giot-roi.wav). Foley tổng hợp, tách khỏi nhạc nền. Xem [mốc và cách dùng](../mau-da-duyet-18-12/VID-PX-5-mau-18-12.md).
+
+## Đau bụng kinh V4 · Foley original đã duyệt
+
+[Mã giữ nguyên](../../../examples/ma-dung-da-luu/dau-bung-kinh-v4/audio_new.py) · [bank độc lập, sinh WAV theo mã](../../../examples/ma-dung-da-luu/dau-bung-kinh-v4/generate_bank.py) · [103 cue và sample/frame](../../../examples/ma-dung-da-luu/dau-bung-kinh-v4/timeline_audio.json) · [SHA biến thể](../../../examples/ma-dung-da-luu/dau-bung-kinh-v4/source/new-audio/MANIFEST.json). Nhóm tiếng co cơ thud, squeeze mạch, release, dòng kinh wet pulse + wet tail, mảnh bong, hạt prostaglandin, tế bào dòng máu, khóa/zoom, pain, reveal, day/tape. Foley do code gốc của dự án tạo, không lấy từ nguồn âm bên ngoài. Dùng đúng âm theo hành động, không dùng âm rách hoặc cảnh máu nhiều nếu không phù hợp. Bài V4 nâng FX +2 dB/giảm BGM −5 dB riêng để nghe hit rõ; đo bus/cue/master, tránh clip và không đưa thành mặc định chung.
+
+## Action Foley — 48 dry WAV bổ sung
+
+[Bank 24 vai trò × soft/firm](../../../../rhythmic-sfx-pixel-art/assets/action-bank/README.md) · [Định tuyến hành động](../../../../rhythmic-sfx-pixel-art/references/hanh-dong-va-sfx.md). Dùng đúng chất liệu và mốc biến đổi; giữ kho cũ 384 WAV, toàn bộ mã và seed đã duyệt V4. Không thay preset, không lấy âm từ video mẫu ngoài dự án.
+
+Kho action Foley 48 original: snapshot Library đủ PCM; checkout Git dùng `rhythmic-sfx-pixel-art/assets/action-bank/ensure_bank.py --out wav` trong thư mục bank để tái tạo đủ 48 đúng SHA manifesto, không ghi đè bank cũ.

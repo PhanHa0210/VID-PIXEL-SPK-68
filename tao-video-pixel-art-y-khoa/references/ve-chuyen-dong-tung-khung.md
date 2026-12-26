@@ -34,3 +34,10 @@ Chọn vai trò, vóc dáng, tóc, trang phục và biểu cảm theo [Audience 
 - Xem một vòng chuyển động tại tốc độ thật trên nền đơn, camera đứng yên. Nếu tư thế nghỉ hoặc cực đại nhìn dị, sửa bản vẽ ở tư thế đó trước khi thêm hình trung gian. Nếu phần gập chỉ đọc được nhờ đường vẽ chỉ khớp, sửa đường bao và thứ tự lớp.
 - Xuất 30 fps. Bảng thời gian ghi rõ mỗi khung lấy hình vẽ nào. Có thể giữ một hình qua nhiều khung nếu nhịp tự nhiên. Thêm hình vẽ trung gian khi động tác nhảy cóc. Tua và phát chậm đọc lại cùng chuỗi.
 - Với hai ô minh họa cùng một hành động, ví dụ bé và ảnh siêu âm, dùng chung số khung, thứ tự tư thế và điểm đổi hướng. Kiểm phần chuyển động nằm trọn vùng nhìn ở cả hai ô. Thêm tiếng động ở điểm chạm hoặc kết quả khi động tác đã đọc được bằng hình.
+
+## Thử câu chuyển động theo cơ chế, không nhồi FX
+
+Cho đoạn thử camera đứng yên để kiểm vật chính có **thay đổi trạng thái thực** (co, trượt, tách, dòng chảy, thấm), phản ứng đúng vị trí và kết quả đọc được; sau đó mới thêm lớp vệt, hạt, dư âm và camera. Reaction thứ cấp có thể trễ vài khung theo vật liệu, các hạt lệch pha rồi lắng; đừng cho tất cả bật/camera nảy cùng lúc. Giữ mask, liên kết và tỷ lệ giải phẫu trong giai đoạn cực đại; hình động lực là minh họa, không bịa cơ chế. [Câu hành động–âm và camera](../../rhythmic-sfx-pixel-art/references/hanh-dong-va-sfx.md).
+
+## Mô mềm/thay đổi cục bộ đã chốt V11
+[Source V11](../examples/ma-dung-da-luu/ngon-tay-be-v11/README.md) dùng mask Signed Distance cục bộ 5 ray/4 khe, hạt tế bào chỉ ở phần web thực sự mất (distal→proximal), rim theo bờ lùi và distal flex 5 độc lập với gốc giữ nguyên. Đây là ví dụ dựa đúng sinh học, không ép thực thể khác làm thế. Kiểm bám neo, silhouette nối, khe mở, texture theo mô và projected bbox cả vùng hoạt động.

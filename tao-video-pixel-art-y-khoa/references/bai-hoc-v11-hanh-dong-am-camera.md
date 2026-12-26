@@ -1,0 +1,27 @@
+# Bài học hành động – âm thanh – camera từ bản ngón tay V11 đã chốt (26/12)
+
+Bổ sung cho hướng dẫn [hành động–Foley](../../rhythmic-sfx-pixel-art/references/hanh-dong-va-sfx.md), không thay luật trước. Đọc [asset-first](asset-first-preflight.md) trước mọi art/FX. Mã thực và timeline: [V11](../examples/ma-dung-da-luu/ngon-tay-be-v11/README.md).
+
+## Quy tắc áp dụng cho bài sau
+1. **Cơ chế/động tác trước, nhạc/FX sau.** Nếu nét sơ sài hoặc hoạt ảnh không giải thích được, sửa đúng geometry/vật liệu (mask, contour, neo và texture) trước, không lấy pop, âm to hay cam rung để cứu hình. Đảm bảo có trạng thái trước→đang đổi→sau, và phần thay đổi nằm trên đúng vật thể. Tìm kho mẫu, component registry, bản duyệt trước; gọi code/asset thật, kèm tên/sha; nếu cần thêm chi tiết, adapter riêng, không tự thay mẫu chung.
+2. **Nhịp có câu, không đếm SFX.** Mỗi điểm biến đổi hữu ích có một mốc rõ, nhịp 1–2 rồi cụm nhanh hơn nếu phù hợp; chừa nhịp thở và thời gian đọc. Ở tempo 150 BPM, beat 0,4s, half 0,2s và quarter 0,1s (12/6/3f @30); tempo khác phải tính lại. Chọn anticipation 2–5f trước nếu giúp hiểu, hit đúng biến đổi mục tiêu ≤2f, tail mềm hơn và ngắn ở nơi thật sự còn phản ứng. Không ép mọi hit đủ ba lớp.
+3. **Đúng chất âm, rõ trên nền.** Mô mềm ngưng tụ: pulse/soft touch; mô kẽ thu nhỏ: absorb/slip/release nhẹ, tránh tiếng đập mạnh/rách nếu sinh học không vậy; camera lock/accel chỉ khi máy thực chuyển. Chọn soft/firm, phân tầng có đối chiếu mức bus/gain và headroom, khoảng lặng có chủ đích. Dùng nhạc/FX gốc được cấp quyền; seed mới phải khác nhịp thật và qua duyệt, không mặc định đổi. Chỉ tăng cue khi có hành động tương ứng, không tăng tổng cue hoặc nhạc to để tạo kịch tính. 60 cue ở V11 được chốt; 101 cue/seed 730619 của bản thử bị bác. 60 không phải KPI, seed 684277 không phải nhạc bắt buộc.
+4. **Cam kể chuyện qua điểm neo.** Khóa đúng vùng giải phẫu trước cú push, pan/zoom theo chi tiết nhận ra được. Nhấn 8–14f/pulse hoặc kick ngắn khi vật đổi thật, giữ settle đủ đọc; không lắc camera cả đoạn, không stretch toàn cơ thể, không zoom vô cớ. Không lấy mức zoom lớn làm KPI. Thử đủ cảnh cận/xa trước xuất, trong đầu tay/neo vẫn nhìn thấy.
+5. **Social-safe vùng đang hoạt động thật.** Kiểm chữ, HUD, tác thể chính và **toàn bbox của vùng giải thích/chi liền kề thực sự** ở mọi frame; không chỉ tâm tracker. Cho phép phần bối cảnh có chủ đích ra ngoài. Rà alpha thực, projected bbox và mô phỏng Reels/TikTok theo preset hiện hành; zoom/pan lại trước encode nếu nhô vào UI. V11 dùng x54–275,y142–383 native (chữ master x162–825/y425–1150), không mặc định thay mọi preset; V7 từng có 101/116 frame palm ngoài safe, V8–V11 chỉnh ảnh thật nên 0. 
+6. **HUD kho trước, mở rộng có kiểm.** Giữ đúng module `tua-nhanh-pixel` compact top-left và mốc thời gian đúng nội dung. V11 chỉ dùng scratch trong đoạn tua, hai pass gọi stock (phase shift nếu cần), +86,9% alpha-visible pixels, không xước qua hand alpha+3px, không đổi mẫu chung. Giữ chữ vị trí/label và HUD không chồng nhau, bỏ HUD lúc giải thích sâu.
+7. **Diễn hoạt thật và kết lại.** Với tăng trưởng mềm, morph contour/mask theo vùng sinh học, texture bám mô, không vẽ đường trên ảnh tĩnh; apoptosis minh họa ở chính web đang mất, không ở giữa ngón, không làm như cắt vật. Khi chủ thể đã hình thành, chuyển động kết nhỏ có neo và nhiều phần độc lập; không kéo thêm frame nếu câu chuyện đã kết. Không khẳng định tín hiệu/giai đoạn sinh học không có căn cứ.
+8. **Phân biệt duyệt nghe và kiểm kỹ thuật.** Audit các hit từ timeline, waveform/offset, loudness/peak; silent storyboard, actual decoded proof tại 360, read frame order, full decode + tool PIX. Nghe và playback liên tục chỉ PASS khi nghe/xem thật; nếu thiếu công cụ ghi pending, không giả.
+
+## Ví dụ thực đã triển khai, không công thức universal
+| Đoạn V11 | Hành động/camera thực | Âm đúng lúc |
+|---|---|---|
+| f18,36 | 2 glow túi thai; camera 4/5% nhỏ, giữ hình, rồi lock f48 và move f54 | bio pulse soft, lock/accel; editorial chứ không tiếng túi thai thật |
+| f82–119 | Mầm tay di nhẹ ở gốc–leader theo; lock f88, macro push f102–130 | soft touch đến đích, navigation accent |
+| f144/156/180/186/192 | 2 mầm chậm, 3 nhanh; contour phồng cục bộ + vệt hoạt động; cam theo dải | pulse hit f145/157/181/187/193, chọn anticipation −3f và tail +5f; vài tick nhỏ |
+| f252/264/288/300 | 4 cụm mất mô đúng mask khe, phụ f294 ở vùng 3; focus/cam ở từng vùng, hình phải tự giải thích | absorb hit f253/265/289/295/301, vài slip −3f/contact tail |
+| f336/348/372/378 | 4 khe mở thật, rim bám bờ mô và camera hướng hoạt động; tail f360/396 | release hit f338/350/374/380, tick và absorb tail có chọn |
+| f420–457 | 5 ngón, sparkle; co/nhả nhỏ độc lập, cổ tay neo, không đổi duration | reveal f420, pulse f426; không thêm FX cho flex, để âm thư giãn |
+
+Bản duyệt 504f, 60 cue nguồn original, AAC bit-exact V10; stem 25/30/35/30, Adventure C 684277/150; BGM -7dB, SFX +2dB riêng clip, no duck; master -17,47 LUFS/-1,52dBTP. Dùng đúng 48-Foley bank bổ sung và 15 sample của nó, không phải thêm 48 tiếng vào clip. V11 kỹ thuật: 772 text bbox, 402 palm+adjacent macro, 84 final palm, 0 vi phạm; 31 trạng thái flex, 4 khe mở và 1 silhouette; không tuyên bố nghe/playback liên tục đã pass.
+
+**Kho Foley:** Library đã lưu full 48 WAV; trong Git giữ [generator/manifest và cách phục hồi exact](../../rhythmic-sfx-pixel-art/assets/action-bank/README.md) để tránh nhân các binary. Khi chưa có `wav/`, chạy `ensure_bank.py --out wav` và kiểm 48 SHA; mã dựng V11 tự khôi phục vào workdir.

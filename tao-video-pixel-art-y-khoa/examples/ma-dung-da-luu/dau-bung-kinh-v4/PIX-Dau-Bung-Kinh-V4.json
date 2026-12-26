@@ -1,0 +1,119 @@
+{
+  "technical": {
+    "sha256": "75f20ba1ffbc820a7bd3a118ed1efa224323107813cabb218b53a1e76b880482",
+    "format": "1080x1920 H264 AAC 30fps",
+    "duration": 21.6,
+    "frames": 648,
+    "decode": "pass",
+    "PTS_exact": true
+  },
+  "visual": {
+    "preflight_evidence": "pass",
+    "canonical_V6_exact_sha": "88988ab8323f246083e264db10268e07a2b632c2a1fc7980a04dcb2f61c4b3f9",
+    "body_only_V9": "outside pixels exact",
+    "clinical_scope": "illustrative primary dysmenorrhea; local prostaglandin mediators, contractions can transiently reduce uterine blood flow and cause pain; not all periods severe or all cramps primary; symptom peak usually first 1–2 days, often easing after 2–3; period flow in lumen distinct from blood nourishing muscle",
+    "contraction_cavity_width_rel_at_peaks": [
+      0.5519,
+      0.4479,
+      0.3511,
+      0.4544,
+      0.3765,
+      0.3505,
+      0.4095,
+      0.3511,
+      0.3511,
+      0.4414,
+      0.3505,
+      0.3505,
+      0.3505,
+      0.6428,
+      0.7272,
+      0.8181,
+      0.9026,
+      0.9351
+    ],
+    "vessel_at_peak_vs_release_native_radius": [
+      0.8500000000000001,
+      4.2
+    ],
+    "vessel_centerline_in_tissue": "pass",
+    "vessel_center_screen_safe": "pass",
+    "all_caption_bounds": "pass",
+    "camera_progressive_until_return": "pass",
+    "decoded_samples": 68,
+    "human_review": "PASS visually inspected real decoded 360 sheet and static camera/focus details; exact BG03. Label remains attached to actual vessel throughout push; no caption collision with focus. No real-time playback.",
+    "camera": {
+      "opening_scales": [
+        0.76,
+        0.774,
+        0.794,
+        0.837
+      ],
+      "macro_scales": [
+        3.0,
+        3.25,
+        3.49,
+        3.72
+      ],
+      "damped_shakes": "at 10 selected compression beats, 0–7 frames, less than 5 screen px",
+      "leader_frames": [
+        282,
+        329
+      ]
+    }
+  },
+  "audio": {
+    "peak_dBTP": -1.5,
+    "lufs": -17.9,
+    "decoded_pcm_correlation": 0.9997340729631561,
+    "cues": 103,
+    "cue_frame_sample_match": true,
+    "listening": "not available; metrics only",
+    "bus_comparison": {
+      "V3": {
+        "BGM_LUFS": -21.8,
+        "SFX_LUFS": -22.2,
+        "BGM_gain": 1,
+        "SFX_gain": 1,
+        "BGM_peak_dBFS": -7.2,
+        "SFX_peak_dBFS": -2.5
+      },
+      "V4": {
+        "BGM_LUFS": -26.8,
+        "SFX_LUFS": -20.2,
+        "BGM_gain": 0.5623413251903491,
+        "SFX_gain": 1.2589254117941673,
+        "BGM_peak_dBFS": -12.2,
+        "SFX_peak_dBFS": -0.5,
+        "cue_windows": {
+          "wet1": {
+            "BGM_RMS_dBFS": -29.1,
+            "SFX_RMS_dBFS": -26.8
+          },
+          "wet2": {
+            "BGM_RMS_dBFS": -29.8,
+            "SFX_RMS_dBFS": -25.4
+          },
+          "wet3": {
+            "BGM_RMS_dBFS": -28.4,
+            "SFX_RMS_dBFS": -21.7
+          },
+          "contract": {
+            "BGM_RMS_dBFS": -29.0,
+            "SFX_RMS_dBFS": -17.8
+          },
+          "vessel": {
+            "BGM_RMS_dBFS": -28.3,
+            "SFX_RMS_dBFS": -16.3
+          }
+        }
+      },
+      "exact_103_cues_unchanged": true
+    }
+  },
+  "sources": [
+    "https://www.mayoclinic.org/diseases-conditions/menstrual-cramps/symptoms-causes/syc-20374938",
+    "https://www.nhs.uk/symptoms/period-pain/",
+    "https://best.barnsleyccg.nhs.uk/media/5zekq3u5/period-pain-patient-information-sheet.pdf"
+  ]
+}

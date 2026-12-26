@@ -67,3 +67,10 @@ So sub trắng viền đen với chuẩn Ngày rụng trứng V13; không để 
 ## Cổng cuối PIX
 
 Sau mọi sửa đổi, chạy [pix_gate.py](scripts/pix_gate.py) trên MP4 cuối với report mới (cách dùng ở [quy trình PIX](references/pix-quy-trinh.md)). Ghi trạng thái và bằng chứng thật từng nhóm. Không coi ảnh preview, thông số đo âm hay một vài frame là đã xem/nghe trọn video.
+
+## Kiểm hit chủ đích và đà chuyển động
+
+Đối với các hit khóa (chạm/ép/tách/nhả/giọt/đến đích) đã khai báo, kiểm cùng timeline **độ lệch onset âm và frame biến đổi ≤ 2 frame**; đà trước và đuôi sau được ghi riêng, không tính là lệch. Đo trên bản âm đã giải mã và soi frame trước–lúc–sau; xem khoảng thở, reaction/tail, tính liên tục của landmark, chữ/vùng UI ở đỉnh máy. Có thể dùng [kiểm cue hành động](../rhythmic-sfx-pixel-art/scripts/kiem-tra-cue-hanh-dong.py) với WAV bus độc lập để so RMS hit/bed; chỉ áp ngưỡng nổi cho hit quan trọng, không ép tiếng thấm nhỏ thành hit to. Đây là bằng chứng bổ sung cho PIX, không thay review thẩm mỹ, nghe hay xem phát liên tục. [Hướng dẫn](../rhythmic-sfx-pixel-art/references/hanh-dong-va-sfx.md).
+
+## Cổng bổ sung V11 · social vùng hoạt động
+Render proof có TikTok/Reels overlay, đo all-frame projected bbox/mask vùng mô hoặc vật thể đang thay đổi cùng chi tiết liền kề quan trọng, chữ HUD và motion cue. Không coi tâm neo nằm trong safe là đủ. Chỉnh lại camera khi box vượt, kiểm actual decoded thật. Tham chiếu [bằng chứng V11](../tao-video-pixel-art-y-khoa/references/bai-hoc-v11-hanh-dong-am-camera.md). Subjective playback/listening không tự PASS khi mới kiểm độ dài/peak.
